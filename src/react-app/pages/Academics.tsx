@@ -3,6 +3,8 @@ import Footer from '@/react-app/components/Footer';
 import PageHeader from '@/react-app/components/PageHeader';
 import { Brain, Zap, Leaf, Palette, Cog, Code, Shield, Factory, FlaskConical } from 'lucide-react';
 import { Link } from 'react-router';
+import { useState, useEffect } from 'react'; // Import useState and useEffect
+import ContentLoader from '@/react-app/components/ContentLoader'; // Import ContentLoader
 
 const programs = [
   {
@@ -20,7 +22,7 @@ const programs = [
     name: 'Art and Design Technology',
     degree: 'B.Tech in ADT',
     duration: '4 Years',
-    description: 'Blend creativity with technology in design engineering, digital arts, and architecture. Focus on product design, animation, media, and visual design.',
+    description: 'Blend creativity with design engineering, digital arts, and architecture. Focus on product design, animation, media, and visual design.',
     curriculum: ['Design Engineering', 'Digital Arts', 'Architecture', 'Product Design', 'Animation & Media'],
     careers: ['Design Engineer', 'Digital Artist', 'Architectural Designer', 'Product Designer'],
     color: 'from-coral-500 to-coral-600'
@@ -98,6 +100,17 @@ const programs = [
 ];
 
 export default function AcademicsPage() {
+  const [pageLoading, setPageLoading] = useState(true);
+
+  useEffect(() => {
+    // Simulate data fetching
+    const timer = setTimeout(() => {
+      setPageLoading(false);
+    }, 1500); // Load for 1.5 seconds
+
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
     <div className="min-h-screen bg-gray-50">
       <Header />
@@ -107,95 +120,101 @@ export default function AcademicsPage() {
         backgroundImage="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1600&q=80"
       />
       
-      <section className="py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              SUT offers comprehensive 4-year Bachelor of Technology (B.Tech) degrees and is expanding into graduate and continuing education programs. All programs combine theoretical knowledge with 60% hands-on experience, industry partnerships, and cutting-edge research opportunities, integrating artificial intelligence concepts and practical laboratory work.
-            </p>
-          </div>
-          
-          <div className="grid lg:grid-cols-2 gap-8">
-            {programs.map((program, index) => (
-              <div 
-                key={index}
-                className="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 group"
-              >
-                <div className={`h-2 bg-gradient-to-r ${program.color}`} />
-                <div className="p-8">
-                  <div className="flex items-start justify-between mb-6">
-                    <div className={`inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br ${program.color} rounded-full group-hover:scale-110 transition-transform`}>
-                      <program.icon className="w-8 h-8 text-white" />
+      {pageLoading ? (
+        <ContentLoader />
+      ) : (
+        <section className="py-20">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center mb-16">
+              <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+                SUT offers comprehensive 4-year Bachelor of Technology (B.Tech) degrees and is expanding into graduate and continuing education programs. All programs combine theoretical knowledge with 60% hands-on experience, industry partnerships, and cutting-edge research opportunities, integrating artificial intelligence concepts and practical laboratory work.
+              </p>
+            </div>
+            
+            <div className="grid lg:grid-cols-2 gap-8">
+              {programs.map((program, index) => (
+                <div 
+                  key={index}
+                  className="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 group"
+                >
+                  <div className={`h-2 bg-gradient-to-r ${program.color}`} />
+                  <div className="p-8">
+                    <div className="flex items-start justify-between mb-6">
+                      <div className={`inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br ${program.color} rounded-full group-hover:scale-110 transition-transform`}>
+                        <program.icon className="w-8 h-8 text-white" />
+                      </div>
+                      <div className="text-right">
+                        <p className="text-sm font-semibold text-teal-600">{program.degree}</p>
+                        <p className="text-sm text-gray-600">{program.duration}</p>
+                      </div>
                     </div>
-                    <div className="text-right">
-                      <p className="text-sm font-semibold text-teal-600">{program.degree}</p>
-                      <p className="text-sm text-gray-600">{program.duration}</p>
+                    
+                    <h3 className="text-2xl font-bold text-gray-900 mb-4">{program.name}</h3>
+                    <p className="text-gray-600 mb-6">{program.description}</p>
+                    
+                    <div className="mb-6">
+                      <h4 className="font-semibold text-gray-900 mb-3">Core Curriculum</h4>
+                      <div className="flex flex-wrap gap-2">
+                        {program.curriculum.map((course, idx) => (
+                          <span 
+                            key={idx}
+                            className="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm"
+                          >
+                            {course}
+                          </span>
+                        ))}
+                      </div>
                     </div>
+                    
+                    <div className="mb-6">
+                      <h4 className="font-semibold text-gray-900 mb-3">Career Paths</h4>
+                      <div className="flex flex-wrap gap-2">
+                        {program.careers.map((career, idx) => (
+                          <span 
+                            key={idx}
+                            className="bg-teal-100 text-teal-700 px-3 py-1 rounded-full text-sm font-medium"
+                          >
+                            {career}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                    
+                    <Link to="/admissions" className={`w-full bg-gradient-to-r ${program.color} hover:opacity-90 text-white px-6 py-3 rounded-full font-semibold transition-all transform hover:scale-105 text-center`}>
+                      Apply Now
+                    </Link>
                   </div>
-                  
-                  <h3 className="text-2xl font-bold text-gray-900 mb-4">{program.name}</h3>
-                  <p className="text-gray-600 mb-6">{program.description}</p>
-                  
-                  <div className="mb-6">
-                    <h4 className="font-semibold text-gray-900 mb-3">Core Curriculum</h4>
-                    <div className="flex flex-wrap gap-2">
-                      {program.curriculum.map((course, idx) => (
-                        <span 
-                          key={idx}
-                          className="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm"
-                        >
-                          {course}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                  
-                  <div className="mb-6">
-                    <h4 className="font-semibold text-gray-900 mb-3">Career Paths</h4>
-                    <div className="flex flex-wrap gap-2">
-                      {program.careers.map((career, idx) => (
-                        <span 
-                          key={idx}
-                          className="bg-teal-100 text-teal-700 px-3 py-1 rounded-full text-sm font-medium"
-                        >
-                          {career}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                  
-                  <Link to="/admissions" className={`w-full bg-gradient-to-r ${program.color} hover:opacity-90 text-white px-6 py-3 rounded-full font-semibold transition-all transform hover:scale-105 text-center`}>
-                    Apply Now
-                  </Link>
                 </div>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
       
-      <section className="py-20 bg-gradient-to-br from-teal-600 to-purple-600 text-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-4xl font-bold mb-6">Why Choose SUT Programs?</h2>
-          <div className="grid md:grid-cols-3 gap-8 mb-10">
-            <div>
-              <div className="text-4xl font-bold mb-2">100%</div>
-              <p className="text-teal-100">Industry Collaboration</p>
+      {!pageLoading && (
+        <section className="py-20 bg-gradient-to-br from-teal-600 to-purple-600 text-white">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 className="text-4xl font-bold mb-6">Why Choose SUT Programs?</h2>
+            <div className="grid md:grid-cols-3 gap-8 mb-10">
+              <div>
+                <div className="text-4xl font-bold mb-2">100%</div>
+                <p className="text-teal-100">Industry Collaboration</p>
+              </div>
+              <div>
+                <div className="text-4xl font-bold mb-2">50+</div>
+                <p className="text-teal-100">Research Labs</p>
+              </div>
+              <div>
+                <div className="text-4xl font-bold mb-2">95%</div>
+                <p className="text-teal-100">Placement Rate</p>
+              </div>
             </div>
-            <div>
-              <div className="text-4xl font-bold mb-2">50+</div>
-              <p className="text-teal-100">Research Labs</p>
-            </div>
-            <div>
-              <div className="text-4xl font-bold mb-2">95%</div>
-              <p className="text-teal-100">Placement Rate</p>
-            </div>
+            <Link to="/admissions" className="bg-white text-teal-600 hover:bg-gray-100 px-10 py-4 rounded-full font-semibold transition-all transform hover:scale-105 shadow-lg">
+              Apply Now
+            </Link>
           </div>
-          <Link to="/admissions" className="bg-white text-teal-600 hover:bg-gray-100 px-10 py-4 rounded-full font-semibold transition-all transform hover:scale-105 shadow-lg">
-            Apply Now
-          </Link>
-        </div>
-      </section>
+        </section>
+      )}
       
       <Footer />
     </div>
