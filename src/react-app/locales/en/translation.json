@@ -54,39 +54,5 @@
     "data_science_description": "Transform data into insights using statistics and ML.",
     "learn_more": "Learn More",
     "view_all_programs": "View All Programs"
-  },
-  "footer": {
-    "quick_links_title": "Quick Links",
-    "about_us": "About Us",
-    "admissions": "Admissions",
-    "academic_programs": "Academic Programs",
-    "research": "Research",
-    "innovation_center": "Innovation Center",
-    "resources_title": "Resources",
-    "leadership": "Leadership",
-    "faculty": "Faculty",
-    "partnerships": "Partnerships",
-    "events": "Events",
-    "registrar": "Registrar",
-    "campus_life_title": "Campus Life",
-    "student_life": "Student Life",
-    "sports_clubs": "Sports & Clubs",
-    "housing": "Housing",
-    "facilities": "Facilities",
-    "contact_us_title": "Contact Us",
-    "address": "Badr City, Cairo Governorate, Egypt",
-    "phone": "+20 15 5555 0515",
-    "email": "info@sut.edu.eg",
-    "copyright": "© 2025 Elsewedy University of Technology. All rights reserved."
-  },
-  "admission_criteria": {
-    "title": "Admission Criteria",
-    "subtitle": "We seek motivated students ready to excel in a technology-driven environment.",
-    "item1": "High school diploma or equivalent",
-    "item2": "Minimum 75% in science and mathematics",
-    "item3": "Entrance assessment (technical aptitude test & interview)",
-    "item4": "Personal statement demonstrating passion for technology",
-    "item5": "Two letters of recommendation",
-    "learn_more_button": "Learn More About Admissions"
   }
 }
