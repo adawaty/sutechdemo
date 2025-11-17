@@ -8,7 +8,7 @@ const leaders = [
     name: 'Ms. Hanan ElRihany',
     title: 'CEO of Elsewedy Edtech',
     bio: 'Ms. ElRihany leads Elsewedy Edtech with a vision to transform education through innovative technology and strategic partnerships, driving the university towards global recognition.',
-    image: '/images/hanan.jpg', // Updated to local path
+    image: 'https://mocha-cdn.com/019a915a-43ad-79d8-862b-c0b82303a1b2/hanan.jpg',
     email: 'h.elrihany@sut.edu.eg',
     qualifications: [
       'MBA, Harvard Business School',
@@ -24,7 +24,7 @@ const leaders = [
     name: 'Prof. Ahmed Hassan',
     title: 'President',
     bio: 'Professor Hassan brings extensive academic and leadership experience, guiding the university\'s academic excellence and strategic growth as its President.',
-    image: '/images/ahmed.jpg', // Updated to local path
+    image: 'https://mocha-cdn.com/019a915a-43ad-79d8-862b-c0b82303a1b2/ahmed.jpg',
     email: 'a.hassan@sut.edu.eg',
     qualifications: [
       'Ph.D. in Engineering, University of Cambridge',
@@ -41,7 +41,7 @@ const leaders = [
     name: 'Ms. Shimae Khamis',
     title: 'Secretary General',
     bio: 'Ms. Khamis oversees the administrative and operational functions of the university, ensuring smooth and efficient processes across all departments.',
-    image: '/images/shimae.jpg', // Updated to local path
+    image: 'https://mocha-cdn.com/019a915a-43ad-79d8-862b-c0b82303a1b2/shimae.jpg',
     email: 's.khamis@sut.edu.eg',
     qualifications: [
       'M.A. in Public Administration',
