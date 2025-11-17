@@ -1,0 +1,26 @@
+{
+  "header": {
+    "about": "About",
+    "academics": "Academics",
+    "admissions": "Admissions",
+    "registrar": "Registrar",
+    "innovation": "Innovation",
+    "events": "Events",
+    "partners": "Partners",
+    "leadership": "Leadership",
+    "academic_team": "Academic Team",
+    "contact": "Contact",
+    "search": "Search"
+  },
+  "hero": {
+    "highlight": "60% Practical Training",
+    "title": "Egypt's First Polytechnic University",
+    "subtitle": "AI-Driven, Hands-On Education for Global Careers",
+    "apply_now": "Apply Now",
+    "request_information": "Request Information",
+    "visit_campus": "Visit Campus"
+  },
+  "language_switcher": {
+    "select_language": "Select Language"
+  }
+}

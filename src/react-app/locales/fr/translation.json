@@ -1,0 +1,26 @@
+{
+  "header": {
+    "about": "À propos",
+    "academics": "Programmes académiques",
+    "admissions": "Admissions",
+    "registrar": "Registraire",
+    "innovation": "Innovation",
+    "events": "Événements",
+    "partners": "Partenaires",
+    "leadership": "Direction",
+    "academic_team": "Équipe académique",
+    "contact": "Contact",
+    "search": "Rechercher"
+  },
+  "hero": {
+    "highlight": "60% Formation Pratique",
+    "title": "Première Université Polytechnique d'Égypte",
+    "subtitle": "Éducation axée sur l'IA et pratique pour des carrières mondiales",
+    "apply_now": "Postuler maintenant",
+    "request_information": "Demander des informations",
+    "visit_campus": "Visiter le campus"
+  },
+  "language_switcher": {
+    "select_language": "Sélectionner la langue"
+  }
+}

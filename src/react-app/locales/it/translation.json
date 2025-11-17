@@ -1,0 +1,26 @@
+{
+  "header": {
+    "about": "Chi siamo",
+    "academics": "Accademici",
+    "admissions": "Ammissioni",
+    "registrar": "Segreteria",
+    "innovation": "Innovazione",
+    "events": "Eventi",
+    "partners": "Partner",
+    "leadership": "Leadership",
+    "academic_team": "Team Accademico",
+    "contact": "Contatti",
+    "search": "Cerca"
+  },
+  "hero": {
+    "highlight": "60% Formazione Pratica",
+    "title": "Prima Università Politecnica dell'Egitto",
+    "subtitle": "Istruzione basata sull'IA e pratica per carriere globali",
+    "apply_now": "Candidati ora",
+    "request_information": "Richiedi informazioni",
+    "visit_campus": "Visita il campus"
+  },
+  "language_switcher": {
+    "select_language": "Seleziona lingua"
+  }
+}

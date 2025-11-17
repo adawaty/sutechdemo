@@ -1,0 +1,26 @@
+{
+  "header": {
+    "about": "عن الجامعة",
+    "academics": "البرامج الأكاديمية",
+    "admissions": "القبول",
+    "registrar": "شؤون الطلاب",
+    "innovation": "الابتكار",
+    "events": "الفعاليات",
+    "partners": "الشركاء",
+    "leadership": "القيادة",
+    "academic_team": "الفريق الأكاديمي",
+    "contact": "اتصل بنا",
+    "search": "بحث"
+  },
+  "hero": {
+    "highlight": "60% تدريب عملي",
+    "title": "أول جامعة بوليتكنيك في مصر",
+    "subtitle": "تعليم قائم على الذكاء الاصطناعي وتطبيقي لمهن عالمية",
+    "apply_now": "قدم الآن",
+    "request_information": "طلب معلومات",
+    "visit_campus": "زيارة الحرم الجامعي"
+  },
+  "language_switcher": {
+    "select_language": "اختر اللغة"
+  }
+}
