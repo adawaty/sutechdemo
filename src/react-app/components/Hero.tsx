@@ -55,23 +55,23 @@ export default function Hero() {
           <div className="relative h-full flex items-center justify-center text-center px-4">
             <div className="max-w-5xl">
               <div className="inline-block bg-white/10 backdrop-blur-md border border-white/20 px-6 py-2 rounded-full mb-6 animate-fade-in">
-                <span className="text-teal-200 font-semibold text-sm">{{t('hero.highlight')}}</span>
+                <span className="text-teal-200 font-semibold text-sm">{t('hero.highlight')}</span>
               </div>
               <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 animate-fade-in">
-                {{t('hero.title')}}
+                {t('hero.title')}
               </h1>
               <p className="text-xl md:text-3xl text-white/95 mb-10 font-light">
-                {{t('hero.subtitle')}}
+                {t('hero.subtitle')}
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link to="/admissions" className="inline-block bg-gradient-to-r from-teal-500 to-teal-600 hover:from-teal-600 hover:to-teal-700 text-white px-10 py-4 rounded-full font-semibold transition-all transform hover:scale-105 shadow-2xl">
-                  {{t('hero.apply_now')}}
+                  {t('hero.apply_now')}
                 </Link>
                 <Link to="/contact" className="inline-block bg-white/10 backdrop-blur-md hover:bg-white/20 border-2 border-white/50 text-white px-10 py-4 rounded-full font-semibold transition-all transform hover:scale-105">
-                  {{t('hero.request_information')}}
+                  {t('hero.request_information')}
                 </Link>
                 <Link to="/campus-life" className="inline-block bg-white/10 backdrop-blur-md hover:bg-white/20 border-2 border-white/50 text-white px-10 py-4 rounded-full font-semibold transition-all transform hover:scale-105">
-                  {{t('hero.visit_campus')}}
+                  {t('hero.visit_campus')}
                 </Link>
               </div>
             </div>

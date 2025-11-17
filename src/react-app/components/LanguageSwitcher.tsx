@@ -1,4 +1,3 @@
-import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { Globe } from 'lucide-react';
 
@@ -20,7 +19,7 @@ export default function LanguageSwitcher() {
     <div className="relative group">
       <button className="flex items-center space-x-1 text-gray-700 hover:text-teal-600 transition-colors p-2">
         <Globe className="w-5 h-5" />
-        <span className="hidden sm:inline-block">{{t('language_switcher.select_language')}}</span>
+        <span className="hidden sm:inline-block">{t('language_switcher.select_language')}</span>
       </button>
       <div className="absolute top-full right-0 w-40 bg-white rounded-lg shadow-xl py-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-2 transition-all duration-300 z-50">
         {languages.map((lang) => (
