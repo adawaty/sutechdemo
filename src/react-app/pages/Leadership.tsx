@@ -5,7 +5,7 @@ import TeamMemberCard from '@/react-app/components/TeamMemberCard';
 
 // Import local images
 import hananImage from '@/react-app/assets/hanan.jpg';
-import ahmedImage from '@/react/app/assets/ahmed.jpg'; // Corrected path
+import ahmedImage from '@/react-app/assets/ahmed.jpg'; // Corrected path
 import shimaeImage from '@/react-app/assets/shimae.jpg';
 
 const leaders = [
