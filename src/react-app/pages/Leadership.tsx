@@ -5,14 +5,14 @@ import TeamMemberCard from '@/react-app/components/TeamMemberCard';
 
 // Import local images
 import hananImage from '@/react-app/assets/hanan.jpg';
-import ahmedImage from '@/react-app/assets/ahmed.jpg';
+import ahmedImage from '@/react/app/assets/ahmed.jpg'; // Corrected path
 import shimaeImage from '@/react-app/assets/shimae.jpg';
 
 const leaders = [
   {
     name: 'Ms. Hanan ElRihany',
-    title: 'CEO of Elsewedy Edtech',
-    bio: 'Ms. ElRihany leads Elsewedy Edtech with a vision to transform education through innovative technology and strategic partnerships, driving the university towards global recognition.',
+    title: 'CEO of Elsewedy ED Tech',
+    bio: 'Ms. ElRihany leads Elsewedy ED Tech with a vision to transform education through innovative technology and strategic partnerships, driving the university towards global recognition.',
     image: hananImage,
     email: 'h.elrihany@sut.edu.eg',
     qualifications: [
@@ -26,9 +26,9 @@ const leaders = [
     ]
   },
   {
-    name: 'Prof. Ahmed Hassan',
+    name: 'Prof. Ahmed Hassan Yousef',
     title: 'President',
-    bio: 'Professor Hassan brings extensive academic and leadership experience, guiding the university\'s academic excellence and strategic growth as its President.',
+    bio: 'Prof. Ahmed Hassan Yousef is an accomplished academic leader with extensive experience in informatics, software engineering, and educational innovation. He previously held the position of Vice President at Egypt University of Informatics and served as Dean of Information Technology and Computer Science at Nile University. Prof. Yousef is also a recognized professor at Ain Shams University and actively involved with industry and academic committees, ensuring the university\'s programs align with both national and international standards.',
     image: ahmedImage,
     email: 'a.hassan@sut.edu.eg',
     qualifications: [
@@ -43,9 +43,9 @@ const leaders = [
     ]
   },
   {
-    name: 'Ms. Shimae Khamis',
+    name: 'Mrs. Shimae Khamis',
     title: 'Secretary General',
-    bio: 'Ms. Khamis oversees the administrative and operational functions of the university, ensuring smooth and efficient processes across all departments.',
+    bio: 'Mrs. Shimae Khamis is responsible for governance and administrative excellence at the university and plays a prominent role in promoting new academic programs and student life initiatives. Mrs. Khamis has a background with Newgiza University and actively supports outreach and operational leadership across university functions.',
     image: shimaeImage,
     email: 's.khamis@sut.edu.eg',
     qualifications: [
@@ -56,6 +56,20 @@ const leaders = [
       'Organizational Management',
       'Higher Education Administration'
     ]
+  },
+  {
+    name: 'Eng. Ahmed ElSewedy',
+    title: 'Chairman of the University’s Board of Trustees',
+    bio: 'Eng. Ahmed ElSewedy is the Chairman of the University’s Board of Trustees, bringing significant industry leadership and strategic vision to SUT.',
+    image: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=800&q=80', // Placeholder image
+    email: 'a.elsewedy@sut.edu.eg',
+  },
+  {
+    name: 'Eng. Wael Hamdy',
+    title: 'Senior Vice President of Elsewedy Electric',
+    bio: 'Eng. Wael Hamdy serves as the Senior Vice President of Elsewedy Electric, contributing valuable industrial expertise and strategic direction to the university.',
+    image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=800&q=80', // Placeholder image
+    email: 'w.hamdy@sut.edu.eg',
   },
   {
     name: 'Dr. Ahmed Radwan',
