@@ -1,62 +1,64 @@
 import { ChevronRight, Brain, Zap, Leaf, Palette, Cog } from 'lucide-react';
 import { Link } from 'react-router';
+import { useTranslation } from 'react-i18next'; // Import useTranslation
 
 const programsOverview = [
   {
     icon: Brain,
-    name: 'AI & Computer Engineering',
-    description: 'Master AI, machine learning, and software engineering.',
+    nameKey: 'academic_programs_overview.ai_ce_name',
+    descriptionKey: 'academic_programs_overview.ai_ce_description',
     link: '/academics',
     color: 'from-teal-500 to-teal-600'
   },
   {
     icon: Palette,
-    name: 'Art & Design Technology',
-    description: 'Blend creativity with design engineering and digital arts.',
+    nameKey: 'academic_programs_overview.art_design_name',
+    descriptionKey: 'academic_programs_overview.art_design_description',
     link: '/academics',
     color: 'from-coral-500 to-coral-600'
   },
   {
     icon: Zap,
-    name: 'Electrical Engineering',
-    description: 'Innovate in power systems, electronics, and control.',
+    nameKey: 'academic_programs_overview.electrical_eng_name',
+    descriptionKey: 'academic_programs_overview.electrical_eng_description',
     link: '/academics',
     color: 'from-blue-500 to-blue-600'
   },
   {
     icon: Leaf,
-    name: 'Environment & Sustainability',
-    description: 'Develop solutions for a greener, sustainable future.',
+    nameKey: 'academic_programs_overview.env_sustain_name',
+    descriptionKey: 'academic_programs_overview.env_sustain_description',
     link: '/academics',
     color: 'from-green-500 to-green-600'
   },
   {
     icon: Cog,
-    name: 'Mechanical Engineering & Robotics',
-    description: 'Design mechanical systems, robotics, and automation solutions.',
+    nameKey: 'academic_programs_overview.mech_robotics_name',
+    descriptionKey: 'academic_programs_overview.mech_robotics_description',
     link: '/academics',
     color: 'from-indigo-500 to-indigo-600'
   },
   {
     icon: Brain, // Reusing Brain for Data Science & Analytics as Database was unused
-    name: 'Data Science & Analytics',
-    description: 'Transform data into insights using statistics and ML.',
+    nameKey: 'academic_programs_overview.data_science_name',
+    descriptionKey: 'academic_programs_overview.data_science_description',
     link: '/academics',
     color: 'from-pink-500 to-pink-600'
   }
 ];
 
 export default function AcademicProgramsOverview() {
+  const { t } = useTranslation(); // Initialize useTranslation
+
   return (
     <section className="py-20 bg-gradient-to-br from-pink-50 via-teal-50 to-blue-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-            Our Academic Programs
+            {t('academic_programs_overview.title')}
           </h2>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            Explore our diverse range of over 19 specialized engineering and technology programs designed for the future, 
-            integrating AI-driven learning and extensive practical experience in advanced facilities like IoT labs.
+            {t('academic_programs_overview.subtitle')}
           </p>
         </div>
 
@@ -73,11 +75,11 @@ export default function AcademicProgramsOverview() {
                   <program.icon className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-3 group-hover:text-teal-600 transition-colors">
-                  {program.name}
+                  {t(program.nameKey)}
                 </h3>
-                <p className="text-gray-600 mb-6">{program.description}</p>
+                <p className="text-gray-600 mb-6">{t(program.descriptionKey)}</p>
                 <span className="text-teal-600 font-semibold hover:text-teal-700 flex items-center group-hover:translate-x-2 transition-transform">
-                  Learn More
+                  {t('academic_programs_overview.learn_more')}
                   <ChevronRight className="w-5 h-5 ml-1" />
                 </span>
               </div>
@@ -87,7 +89,7 @@ export default function AcademicProgramsOverview() {
 
         <div className="text-center mt-12">
           <Link to="/academics" className="inline-block bg-gradient-to-r from-teal-600 to-purple-600 hover:from-teal-700 hover:to-purple-700 text-white px-10 py-4 rounded-full font-semibold transition-all transform hover:scale-105 shadow-lg">
-            View All Programs
+            {t('academic_programs_overview.view_all_programs')}
           </Link>
         </div>
       </div>

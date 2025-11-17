@@ -9,10 +9,10 @@ export default function LanguageSwitcher() {
   };
 
   const languages = [
-    { code: 'en', name: 'English' },
-    { code: 'ar', name: 'العربية' },
-    { code: 'fr', name: 'Français' },
-    { code: 'it', name: 'Italiano' },
+    { code: 'en', name: 'English', flag: '🇬🇧' }, // UK flag for English
+    { code: 'ar', name: 'العربية', flag: '🇪🇬' }, // Egypt flag for Arabic
+    { code: 'fr', name: 'Français', flag: '🇫🇷' }, // France flag for French
+    { code: 'it', name: 'Italiano', flag: '🇮🇹' }, // Italy flag for Italian
   ];
 
   return (
@@ -26,9 +26,10 @@ export default function LanguageSwitcher() {
           <button
             key={lang.code}
             onClick={() => changeLanguage(lang.code)}
-            className="block w-full text-left px-4 py-2 text-gray-700 hover:bg-teal-50 hover:text-teal-600 transition-colors"
+            className="block w-full text-left px-4 py-2 text-gray-700 hover:bg-teal-50 hover:text-teal-600 transition-colors flex items-center space-x-2"
           >
-            {lang.name}
+            <span className="text-lg">{lang.flag}</span> {/* Display flag */}
+            <span>{lang.name}</span>
           </button>
         ))}
       </div>

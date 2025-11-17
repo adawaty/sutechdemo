@@ -22,5 +22,37 @@
   },
   "language_switcher": {
     "select_language": "Select Language"
+  },
+  "quick_access": {
+    "title": "Quick Access",
+    "subtitle": "Navigate quickly to key sections of our university",
+    "academics_title": "Academics",
+    "academics_description": "Explore our diverse B.Tech programs",
+    "admissions_title": "Admissions",
+    "admissions_description": "Apply now and start your journey",
+    "student_life_title": "Student Life",
+    "student_life_description": "Discover a vibrant campus community",
+    "innovation_title": "Innovation",
+    "innovation_description": "Explore our research and innovation center",
+    "events_title": "Events",
+    "events_description": "Check out upcoming university events"
+  },
+  "academic_programs_overview": {
+    "title": "Our Academic Programs",
+    "subtitle": "Explore our diverse range of over 19 specialized engineering and technology programs designed for the future, integrating AI-driven learning and extensive practical experience in advanced facilities like IoT labs.",
+    "ai_ce_name": "AI & Computer Engineering",
+    "ai_ce_description": "Master AI, machine learning, and software engineering.",
+    "art_design_name": "Art & Design Technology",
+    "art_design_description": "Blend creativity with design engineering and digital arts.",
+    "electrical_eng_name": "Electrical Engineering",
+    "electrical_eng_description": "Innovate in power systems, electronics, and control.",
+    "env_sustain_name": "Environment & Sustainability",
+    "env_sustain_description": "Develop solutions for a greener, sustainable future.",
+    "mech_robotics_name": "Mechanical Engineering & Robotics",
+    "mech_robotics_description": "Design mechanical systems, robotics, and automation solutions.",
+    "data_science_name": "Data Science & Analytics",
+    "data_science_description": "Transform data into insights using statistics and ML.",
+    "learn_more": "Learn More",
+    "view_all_programs": "View All Programs"
   }
 }

@@ -22,5 +22,37 @@
   },
   "language_switcher": {
     "select_language": "Seleziona lingua"
+  },
+  "quick_access": {
+    "title": "Accesso Rapido",
+    "subtitle": "Naviga rapidamente alle sezioni chiave della nostra università",
+    "academics_title": "Accademici",
+    "academics_description": "Esplora i nostri diversi programmi B.Tech",
+    "admissions_title": "Ammissioni",
+    "admissions_description": "Candidati ora e inizia il tuo percorso",
+    "student_life_title": "Vita Studentesca",
+    "student_life_description": "Scopri una vivace comunità universitaria",
+    "innovation_title": "Innovazione",
+    "innovation_description": "Esplora il nostro centro di ricerca e innovazione",
+    "events_title": "Eventi",
+    "events_description": "Scopri i prossimi eventi universitari"
+  },
+  "academic_programs_overview": {
+    "title": "I Nostri Programmi Accademici",
+    "subtitle": "Esplora la nostra vasta gamma di oltre 19 programmi di ingegneria e tecnologia specializzati, progettati per il futuro, integrando l'apprendimento basato sull'IA e una vasta esperienza pratica in strutture avanzate come i laboratori IoT.",
+    "ai_ce_name": "Ingegneria AI e Informatica",
+    "ai_ce_description": "Padroneggia l'IA, l'apprendimento automatico e l'ingegneria del software.",
+    "art_design_name": "Tecnologia dell'Arte e del Design",
+    "art_design_description": "Fondi creatività con ingegneria del design e arti digitali.",
+    "electrical_eng_name": "Ingegneria Elettrica",
+    "electrical_eng_description": "Innova nei sistemi di alimentazione, elettronica e controllo.",
+    "env_sustain_name": "Ambiente e Sostenibilità",
+    "env_sustain_description": "Sviluppa soluzioni per un futuro più verde e sostenibile.",
+    "mech_robotics_name": "Ingegneria Meccanica e Robotica",
+    "mech_robotics_description": "Progetta sistemi meccanici, robotica e soluzioni di automazione.",
+    "data_science_name": "Scienza dei Dati e Analisi",
+    "data_science_description": "Trasforma i dati in intuizioni utilizzando statistiche e ML.",
+    "learn_more": "Scopri di più",
+    "view_all_programs": "Visualizza tutti i programmi"
   }
 }

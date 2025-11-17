@@ -22,5 +22,37 @@
   },
   "language_switcher": {
     "select_language": "اختر اللغة"
+  },
+  "quick_access": {
+    "title": "وصول سريع",
+    "subtitle": "انتقل بسرعة إلى الأقسام الرئيسية في جامعتنا",
+    "academics_title": "الأكاديميات",
+    "academics_description": "استكشف برامج البكالوريوس المتنوعة لدينا",
+    "admissions_title": "القبول",
+    "admissions_description": "قدم الآن وابدأ رحلتك",
+    "student_life_title": "الحياة الطلابية",
+    "student_life_description": "اكتشف مجتمعًا جامعيًا نابضًا بالحياة",
+    "innovation_title": "الابتكار",
+    "innovation_description": "استكشف مركزنا للبحث والابتكار",
+    "events_title": "الفعاليات",
+    "events_description": "اطلع على فعاليات الجامعة القادمة"
+  },
+  "academic_programs_overview": {
+    "title": "برامجنا الأكاديمية",
+    "subtitle": "استكشف مجموعتنا المتنوعة التي تضم أكثر من 19 برنامجًا هندسيًا وتقنيًا متخصصًا مصممًا للمستقبل، مع دمج التعلم القائم على الذكاء الاصطناعي والخبرة العملية الواسعة في المرافق المتقدمة مثل مختبرات إنترنت الأشياء.",
+    "ai_ce_name": "هندسة الذكاء الاصطناعي والحاسوب",
+    "ai_ce_description": "إتقان الذكاء الاصطناعي، تعلم الآلة، ومعالجة اللغة الطبيعية، وهندسة البرمجيات.",
+    "art_design_name": "تكنولوجيا الفن والتصميم",
+    "art_design_description": "امزج الإبداع مع هندسة التصميم والفنون الرقمية.",
+    "electrical_eng_name": "الهندسة الكهربائية",
+    "electrical_eng_description": "ابتكر في أنظمة الطاقة والإلكترونيات والتحكم.",
+    "env_sustain_name": "البيئة والاستدامة",
+    "env_sustain_description": "طور حلولاً لمستقبل أكثر خضرة واستدامة.",
+    "mech_robotics_name": "الهندسة الميكانيكية والروبوتات",
+    "mech_robotics_description": "صمم أنظمة ميكانيكية وروبوتات وحلول أتمتة.",
+    "data_science_name": "علم البيانات والتحليلات",
+    "data_science_description": "حول البيانات إلى رؤى باستخدام الإحصاءات وتعلم الآلة.",
+    "learn_more": "تعلم المزيد",
+    "view_all_programs": "عرض جميع البرامج"
   }
 }

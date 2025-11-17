@@ -22,5 +22,37 @@
   },
   "language_switcher": {
     "select_language": "Sélectionner la langue"
+  },
+  "quick_access": {
+    "title": "Accès Rapide",
+    "subtitle": "Naviguez rapidement vers les sections clés de notre université",
+    "academics_title": "Académiques",
+    "academics_description": "Explorez nos divers programmes de B.Tech",
+    "admissions_title": "Admissions",
+    "admissions_description": "Postulez maintenant et commencez votre parcours",
+    "student_life_title": "Vie Étudiante",
+    "student_life_description": "Découvrez une communauté universitaire dynamique",
+    "innovation_title": "Innovation",
+    "innovation_description": "Explorez notre centre de recherche et d'innovation",
+    "events_title": "Événements",
+    "events_description": "Consultez les événements universitaires à venir"
+  },
+  "academic_programs_overview": {
+    "title": "Nos Programmes Académiques",
+    "subtitle": "Explorez notre gamme diversifiée de plus de 19 programmes d'ingénierie et de technologie spécialisés conçus pour l'avenir, intégrant l'apprentissage axé sur l'IA et une vaste expérience pratique dans des installations avancées comme les laboratoires IoT.",
+    "ai_ce_name": "Ingénierie IA et Informatique",
+    "ai_ce_description": "Maîtrisez l'IA, l'apprentissage automatique et l'ingénierie logicielle.",
+    "art_design_name": "Technologie de l'Art et du Design",
+    "art_design_description": "Mélangez la créativité avec l'ingénierie de conception et les arts numériques.",
+    "electrical_eng_name": "Ingénierie Électrique",
+    "electrical_eng_description": "Innovez dans les systèmes d'alimentation, l'électronique et le contrôle.",
+    "env_sustain_name": "Environnement et Durabilité",
+    "env_sustain_description": "Développez des solutions pour un avenir plus vert et durable.",
+    "mech_robotics_name": "Ingénierie Mécanique et Robotique",
+    "mech_robotics_description": "Concevez des systèmes mécaniques, des solutions de robotique et d'automatisation.",
+    "data_science_name": "Science des Données et Analyse",
+    "data_science_description": "Transformez les données en informations à l'aide de statistiques et d'apprentissage automatique.",
+    "learn_more": "En savoir plus",
+    "view_all_programs": "Voir tous les programmes"
   }
 }
