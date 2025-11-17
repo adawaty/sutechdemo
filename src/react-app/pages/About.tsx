@@ -2,7 +2,7 @@ import Header from '@/react-app/components/Header';
 import Footer from '@/react-app/components/Footer';
 import PageHeader from '@/react-app/components/PageHeader';
 import { Link } from 'react-router';
-import { Award, Users, Globe, TrendingUp, BookOpen, Lightbulb, Cpu, Zap, Target } from 'lucide-react';
+import { Award, Globe, Lightbulb, Cpu, Zap, Target } from 'lucide-react';
 
 export default function AboutPage() {
   return (
@@ -21,12 +21,9 @@ export default function AboutPage() {
               <div className="inline-block bg-gradient-to-r from-teal-600 to-purple-600 text-white px-4 py-2 rounded-full mb-4 font-semibold text-sm">
                 Pioneering Polytechnic Education in Egypt
               </div>
-              <h2 className="text-4xl font-bold text-gray-900 mb-6">Who We Are</h2>
+              <h2 className="text-4xl font-bold text-gray-900 mb-6">Who We Are: Overview & History</h2>
               <p className="text-lg text-gray-600 mb-6">
-                Elsewedy University of Technology (SUT) is Egypt's first polytechnic university, 
-                established to bridge the gap between academic education and industry needs. We deliver 
-                business-relevant, hands-on, AI-driven education that prepares graduates for successful 
-                global careers.
+                Elsewedy University of Technology (SUT) operates in Cairo, Egypt as a private institution offering a global-standard polytechnic education. Established as Egypt’s first polytechnic university, SUT introduced the “B.Tech” degree, and its growth is marked by tie-ups with globally reputed institutions (notably Amity University, Dubai). We deliver business-relevant, hands-on, AI-driven education that prepares graduates for successful global careers.
               </p>
               <p className="text-gray-600 mb-6">
                 Accredited by NAQAAE and recognized internationally, SUT offers 4-year B.Tech programs 
@@ -48,6 +45,34 @@ export default function AboutPage() {
                 alt="SUT Campus"
                 className="relative rounded-2xl shadow-2xl"
               />
+            </div>
+          </div>
+
+          <div className="mb-20">
+            <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">Our Vision & Mission</h2>
+            <div className="grid md:grid-cols-2 gap-12">
+              <div className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all group">
+                <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-teal-500 to-teal-600 rounded-full mb-6 group-hover:scale-110 transition-transform">
+                  <Lightbulb className="w-8 h-8 text-white" />
+                </div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4">Our Vision</h3>
+                <p className="text-gray-600">
+                  To empower graduates with practical AI-driven skills, innovation mindsets, and business acumen, 
+                  ensuring seamless entry into both regional and international workforce.
+                </p>
+              </div>
+              <div className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all group">
+                <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-full mb-6 group-hover:scale-110 transition-transform">
+                  <Target className="w-8 h-8 text-white" />
+                </div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4">Our Mission</h3>
+                <p className="text-gray-600">
+                  To transform Egypt's higher education landscape by delivering polytechnic programs 
+                  that combine rigorous academics with extensive practical experience, AI integration, 
+                  and strong industry connections—producing graduates who are immediately ready to 
+                  contribute to Egypt's and the world's technological advancement.
+                </p>
+              </div>
             </div>
           </div>
           
@@ -144,47 +169,12 @@ export default function AboutPage() {
               </div>
             </div>
           </div>
-          
-          <div className="grid md:grid-cols-2 gap-12 items-center">
-            <div className="relative order-2 md:order-1">
-              <div className="absolute -inset-4 bg-gradient-to-r from-purple-400 to-teal-400 rounded-2xl opacity-20 blur-xl"></div>
-              <img 
-                src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=800&q=80"
-                alt="Research"
-                className="relative rounded-2xl shadow-2xl"
-              />
-            </div>
-            
-            <div className="order-1 md:order-2">
-              <h2 className="text-4xl font-bold text-gray-900 mb-6">Our Mission</h2>
-              <p className="text-lg text-gray-600 mb-6">
-                To transform Egypt's higher education landscape by delivering polytechnic programs 
-                that combine rigorous academics with extensive practical experience, AI integration, 
-                and strong industry connections—producing graduates who are immediately ready to 
-                contribute to Egypt's and the world's technological advancement.
-              </p>
-              <ul className="space-y-4">
-                <li className="flex items-start space-x-3">
-                  <BookOpen className="w-6 h-6 text-teal-600 flex-shrink-0 mt-1" />
-                  <span className="text-gray-600">Business-relevant curriculum designed with industry input and updated continuously</span>
-                </li>
-                <li className="flex items-start space-x-3">
-                  <Users className="w-6 h-6 text-purple-600 flex-shrink-0 mt-1" />
-                  <span className="text-gray-600">International faculty bringing global best practices and diverse perspectives</span>
-                </li>
-                <li className="flex items-start space-x-3">
-                  <TrendingUp className="w-6 h-6 text-coral-600 flex-shrink-0 mt-1" />
-                  <span className="text-gray-600">Innovation centers and entrepreneurship programs fostering startup creation</span>
-                </li>
-              </ul>
-            </div>
-          </div>
         </div>
       </section>
       
       <section className="py-20 bg-gradient-to-br from-teal-600 to-purple-600 text-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-4xl font-bold mb-6">Why Choose SUT?</h2>
+          <h2 className="text-4xl font-bold mb-6">Why Choose SUT Programs?</h2>
           <p className="text-xl mb-8 opacity-90">
             Join Egypt's first polytechnic university and experience education that bridges 
             the gap between classroom learning and industry success
@@ -193,7 +183,7 @@ export default function AboutPage() {
             <Link to="/admissions" className="bg-white text-teal-600 hover:bg-gray-100 px-10 py-4 rounded-full font-semibold transition-all transform hover:scale-105 shadow-lg">
               Apply Now
             </Link>
-            <Link to="/programs" className="bg-white/20 hover:bg-white/30 backdrop-blur-sm border-2 border-white/50 text-white px-10 py-4 rounded-full font-semibold transition-all transform hover:scale-105">
+            <Link to="/academics" className="bg-white/20 hover:bg-white/30 backdrop-blur-sm border-2 border-white/50 text-white px-10 py-4 rounded-full font-semibold transition-all transform hover:scale-105">
               View Programs
             </Link>
           </div>

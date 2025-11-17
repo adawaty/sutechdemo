@@ -131,9 +131,8 @@ export default function ContactPage() {
                   <div>
                     <h3 className="font-semibold text-gray-900 mb-1">Address</h3>
                     <p className="text-gray-600">
-                      Polytechnic Technology University<br />
-                      Technology District, Innovation Campus<br />
-                      City, State 12345
+                      Elsewedy University of Technology<br />
+                      Badr City, Cairo Governorate, Egypt
                     </p>
                   </div>
                 </div>
@@ -145,9 +144,7 @@ export default function ContactPage() {
                   <div>
                     <h3 className="font-semibold text-gray-900 mb-1">Phone</h3>
                     <p className="text-gray-600">
-                      Main: +1 (555) 123-4567<br />
-                      Admissions: +1 (555) 123-4568<br />
-                      International: +1 (555) 123-4569
+                      Main: +20 15 5555 0515
                     </p>
                   </div>
                 </div>
@@ -159,9 +156,8 @@ export default function ContactPage() {
                   <div>
                     <h3 className="font-semibold text-gray-900 mb-1">Email</h3>
                     <p className="text-gray-600">
-                      General: info@ptu.edu<br />
-                      Admissions: admissions@ptu.edu<br />
-                      Research: research@ptu.edu
+                      General: info@sut.edu.eg<br />
+                      Admissions: admissions@sut.edu.eg
                     </p>
                   </div>
                 </div>
@@ -190,9 +186,9 @@ export default function ContactPage() {
                     className="w-full h-full object-cover"
                   />
                 </div>
-                <button className="w-full mt-4 bg-teal-600 hover:bg-teal-700 text-white px-6 py-3 rounded-full font-semibold transition-all">
+                <a href="/campus-life" className="w-full mt-4 bg-teal-600 hover:bg-teal-700 text-white px-6 py-3 rounded-full font-semibold transition-all text-center inline-block">
                   View Interactive Map
-                </button>
+                </a>
               </div>
             </div>
           </div>

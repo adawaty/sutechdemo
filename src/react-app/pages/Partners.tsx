@@ -2,6 +2,7 @@ import Header from '@/react-app/components/Header';
 import Footer from '@/react-app/components/Footer';
 import PageHeader from '@/react-app/components/PageHeader';
 import { Building2, Globe, Handshake, TrendingUp } from 'lucide-react';
+import { Link } from 'react-router';
 
 const industryPartners = [
   {
@@ -72,10 +73,15 @@ const academicPartners = [
     name: 'University of Toronto',
     country: 'Canada',
     programs: 'AI Research, Student Mobility'
+  },
+  {
+    name: 'Amity University, Dubai',
+    country: 'UAE',
+    programs: 'Collaborative Programs, Student Exchange'
   }
 ];
 
-export default function PartnershipsPage() {
+export default function PartnersPage() {
   return (
     <div className="min-h-screen bg-gray-50">
       <Header />
@@ -125,7 +131,7 @@ export default function PartnershipsPage() {
             <h2 className="text-4xl font-bold text-gray-900 mb-4 text-center">Industry Partners</h2>
             <p className="text-lg text-gray-600 text-center mb-12 max-w-3xl mx-auto">
               We collaborate with leading companies to provide students with real-world experience 
-              and cutting-edge research opportunities
+              and cutting-edge research opportunities.
             </p>
             
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -157,7 +163,7 @@ export default function PartnershipsPage() {
             <h2 className="text-4xl font-bold text-gray-900 mb-4 text-center">Academic Partners</h2>
             <p className="text-lg text-gray-600 text-center mb-12 max-w-3xl mx-auto">
               Our global network of university partnerships enables student exchange, joint research, 
-              and collaborative degree programs
+              and collaborative degree programs, notably with Amity University, Dubai.
             </p>
             
             <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
@@ -191,16 +197,16 @@ export default function PartnershipsPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl font-bold mb-6">Become a Partner</h2>
           <p className="text-xl mb-8 opacity-90">
-            Interested in partnering with PTU? We welcome collaboration opportunities 
+            Interested in partnering with SUT? We welcome collaboration opportunities 
             with industry leaders and academic institutions worldwide.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button className="bg-white text-teal-600 hover:bg-gray-100 px-8 py-3 rounded-full font-semibold transition-all transform hover:scale-105 shadow-lg">
+            <Link to="/contact" className="bg-white text-teal-600 hover:bg-gray-100 px-8 py-3 rounded-full font-semibold transition-all transform hover:scale-105 shadow-lg">
               Industry Partnerships
-            </button>
-            <button className="bg-white/20 hover:bg-white/30 backdrop-blur-sm text-white px-8 py-3 rounded-full font-semibold transition-all transform hover:scale-105">
+            </Link>
+            <Link to="/contact" className="bg-white/20 hover:bg-white/30 backdrop-blur-sm text-white px-8 py-3 rounded-full font-semibold transition-all transform hover:scale-105">
               Academic Collaborations
-            </button>
+            </Link>
           </div>
         </div>
       </section>

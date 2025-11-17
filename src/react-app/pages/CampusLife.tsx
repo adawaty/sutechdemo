@@ -1,7 +1,8 @@
 import Header from '@/react-app/components/Header';
 import Footer from '@/react-app/components/Footer';
 import PageHeader from '@/react-app/components/PageHeader';
-import { Users, Trophy, Music, Heart, BookOpen, Coffee } from 'lucide-react';
+import { Users, Trophy, Music, Heart, BookOpen, Coffee, Activity } from 'lucide-react';
+import { Link } from 'react-router';
 
 const clubs = [
   { name: 'Robotics Club', category: 'Technical', members: '120+' },
@@ -70,10 +71,12 @@ export default function CampusLifePage() {
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">Experience PTU Life</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">Experience SUT Life</h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              Beyond academics, PTU offers a rich campus experience with diverse activities, 
-              state-of-the-art facilities, and a supportive community that fosters personal growth.
+              Beyond academics, SUT offers a rich campus experience with diverse activities, 
+              state-of-the-art facilities, and a supportive community that fosters personal growth. 
+              The campus houses modern academic buildings, labs, innovation and entrepreneurship centers, 
+              sports fields, and recreational spaces designed for collaborative learning and personal growth.
             </p>
           </div>
           
@@ -105,7 +108,8 @@ export default function CampusLifePage() {
             <h2 className="text-4xl font-bold text-gray-900 mb-8 text-center">Student Clubs & Organizations</h2>
             <p className="text-lg text-gray-600 text-center mb-12 max-w-3xl mx-auto">
               Join one of our 50+ student clubs and organizations to pursue your passions, 
-              develop leadership skills, and build lasting friendships.
+              develop leadership skills, and build lasting friendships. Sports and extracurriculars are integral, 
+              with clubs, organizations, and events fostering a vibrant university community.
             </p>
             
             <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
@@ -124,35 +128,35 @@ export default function CampusLifePage() {
           
           <div className="grid md:grid-cols-2 gap-12 items-center mb-20">
             <div>
-              <h2 className="text-4xl font-bold text-gray-900 mb-6">Cultural Events</h2>
+              <h2 className="text-4xl font-bold text-gray-900 mb-6">Cultural Events & Activities</h2>
               <p className="text-lg text-gray-600 mb-6">
-                PTU's calendar is filled with exciting cultural events, technical festivals, 
+                SUT's calendar is filled with exciting cultural events, technical festivals, 
                 sports competitions, and guest lectures throughout the year.
               </p>
               <ul className="space-y-4">
                 <li className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-teal-600 rounded-full mt-2 flex-shrink-0" />
+                  <Activity className="w-6 h-6 text-teal-600 flex-shrink-0 mt-1" />
                   <div>
                     <p className="font-semibold text-gray-900">TechFest</p>
                     <p className="text-gray-600">Annual technical symposium with competitions and workshops</p>
                   </div>
                 </li>
                 <li className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-purple-600 rounded-full mt-2 flex-shrink-0" />
+                  <Activity className="w-6 h-6 text-purple-600 flex-shrink-0 mt-1" />
                   <div>
                     <p className="font-semibold text-gray-900">Cultural Fest</p>
                     <p className="text-gray-600">Showcase of music, dance, drama, and arts</p>
                   </div>
                 </li>
                 <li className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-coral-600 rounded-full mt-2 flex-shrink-0" />
+                  <Activity className="w-6 h-6 text-coral-600 flex-shrink-0 mt-1" />
                   <div>
                     <p className="font-semibold text-gray-900">Sports Week</p>
                     <p className="text-gray-600">Inter-department tournaments and athletic competitions</p>
                   </div>
                 </li>
                 <li className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 flex-shrink-0" />
+                  <Activity className="w-6 h-6 text-blue-600 flex-shrink-0 mt-1" />
                   <div>
                     <p className="font-semibold text-gray-900">Industry Talks</p>
                     <p className="text-gray-600">Guest lectures from industry leaders and innovators</p>
@@ -179,9 +183,9 @@ export default function CampusLifePage() {
             Join a diverse and inclusive community of students, faculty, and staff 
             committed to excellence, innovation, and personal growth.
           </p>
-          <button className="bg-white text-teal-600 hover:bg-gray-100 px-10 py-4 rounded-full font-semibold transition-all transform hover:scale-105 shadow-lg">
+          <Link to="/contact" className="bg-white text-teal-600 hover:bg-gray-100 px-10 py-4 rounded-full font-semibold transition-all transform hover:scale-105 shadow-lg">
             Schedule a Campus Visit
-          </button>
+          </Link>
         </div>
       </section>
       

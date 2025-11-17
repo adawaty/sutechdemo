@@ -1,7 +1,8 @@
 import Header from '@/react-app/components/Header';
 import Footer from '@/react-app/components/Footer';
 import PageHeader from '@/react-app/components/PageHeader';
-import { Calendar, FileText, DollarSign, GraduationCap, CheckCircle, Clock } from 'lucide-react';
+import { Calendar, FileText, DollarSign, GraduationCap, CheckCircle, Clock, User } from 'lucide-react';
+import { Link } from 'react-router';
 
 const admissionSteps = [
   {
@@ -62,7 +63,7 @@ export default function AdmissionsPage() {
             <h2 className="text-4xl font-bold text-gray-900 mb-4">Admission Process</h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
               Our comprehensive admission process ensures we select motivated students 
-              who are ready to excel in our rigorous technology programs
+              who are ready to excel in our rigorous technology programs. Prospective students can apply through an online portal.
             </p>
           </div>
           
@@ -143,7 +144,7 @@ export default function AdmissionsPage() {
             </div>
           </div>
           
-          <div className="bg-gradient-to-br from-coral-50 to-purple-50 rounded-2xl p-12">
+          <div className="bg-gradient-to-br from-coral-50 to-purple-50 rounded-2xl p-12 mb-20">
             <div className="grid md:grid-cols-3 gap-8 mb-8">
               <div className="text-center">
                 <DollarSign className="w-12 h-12 text-teal-600 mx-auto mb-4" />
@@ -156,7 +157,7 @@ export default function AdmissionsPage() {
                 <GraduationCap className="w-12 h-12 text-purple-600 mx-auto mb-4" />
                 <h3 className="text-xl font-bold text-gray-900 mb-2">Scholarships</h3>
                 <p className="text-3xl font-bold text-purple-600 mb-2">Up to 75%</p>
-                <p className="text-gray-600">merit-based awards</p>
+                <p className="text-gray-600">merit-based awards, including a broad range of options for those in financial difficulty.</p>
               </div>
               
               <div className="text-center">
@@ -168,9 +169,27 @@ export default function AdmissionsPage() {
             </div>
             
             <div className="text-center">
-              <button className="bg-gradient-to-r from-teal-600 to-purple-600 hover:from-teal-700 hover:to-purple-700 text-white px-10 py-4 rounded-full font-semibold transition-all transform hover:scale-105 shadow-lg text-lg">
+              <Link to="/admissions" className="bg-gradient-to-r from-teal-600 to-purple-600 hover:from-teal-700 hover:to-purple-700 text-white px-10 py-4 rounded-full font-semibold transition-all transform hover:scale-105 shadow-lg text-lg">
                 Apply Now
-              </button>
+              </Link>
+            </div>
+          </div>
+
+          <div className="bg-gradient-to-br from-teal-50 to-purple-50 rounded-2xl p-12">
+            <h2 className="text-4xl font-bold text-gray-900 mb-8 text-center">For Current Students</h2>
+            <p className="text-lg text-gray-600 text-center mb-8 max-w-3xl mx-auto">
+              Current students have access to a dedicated portal for course information, academic records, 
+              transcripts, schedules, and registrar policies.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <a href="#" className="bg-teal-600 hover:bg-teal-700 text-white px-8 py-3 rounded-full font-semibold transition-all flex items-center justify-center space-x-2">
+                <User className="w-5 h-5" />
+                <span>Student Portal</span>
+              </a>
+              <Link to="/registrar" className="border-2 border-teal-600 text-teal-600 hover:bg-teal-50 px-8 py-3 rounded-full font-semibold transition-all flex items-center justify-center space-x-2">
+                <FileText className="w-5 h-5" />
+                <span>Registrar Services</span>
+              </Link>
             </div>
           </div>
         </div>
@@ -183,12 +202,12 @@ export default function AdmissionsPage() {
             Our admissions team is here to help you through every step of the application process
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button className="bg-teal-600 hover:bg-teal-700 text-white px-8 py-3 rounded-full font-semibold transition-all">
+            <Link to="/contact" className="bg-teal-600 hover:bg-teal-700 text-white px-8 py-3 rounded-full font-semibold transition-all">
               Contact Admissions
-            </button>
-            <button className="border-2 border-teal-600 text-teal-600 hover:bg-teal-50 px-8 py-3 rounded-full font-semibold transition-all">
+            </Link>
+            <Link to="/campus-life" className="border-2 border-teal-600 text-teal-600 hover:bg-teal-50 px-8 py-3 rounded-full font-semibold transition-all">
               Schedule Campus Visit
-            </button>
+            </Link>
           </div>
         </div>
       </section>

@@ -1,5 +1,6 @@
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { useState, useEffect } from 'react';
+import { Link } from 'react-router';
 
 const slides = [
   {
@@ -69,12 +70,15 @@ export default function Hero() {
                 {slide.subtitle}
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="/admissions" className="inline-block bg-gradient-to-r from-teal-500 to-teal-600 hover:from-teal-600 hover:to-teal-700 text-white px-10 py-4 rounded-full font-semibold transition-all transform hover:scale-105 shadow-2xl">
+                <Link to="/admissions" className="inline-block bg-gradient-to-r from-teal-500 to-teal-600 hover:from-teal-600 hover:to-teal-700 text-white px-10 py-4 rounded-full font-semibold transition-all transform hover:scale-105 shadow-2xl">
                   Apply Now
-                </a>
-                <a href="/programs" className="inline-block bg-white/10 backdrop-blur-md hover:bg-white/20 border-2 border-white/50 text-white px-10 py-4 rounded-full font-semibold transition-all transform hover:scale-105">
-                  Explore Programs
-                </a>
+                </Link>
+                <Link to="/contact" className="inline-block bg-white/10 backdrop-blur-md hover:bg-white/20 border-2 border-white/50 text-white px-10 py-4 rounded-full font-semibold transition-all transform hover:scale-105">
+                  Request Information
+                </Link>
+                <Link to="/campus-life" className="inline-block bg-white/10 backdrop-blur-md hover:bg-white/20 border-2 border-white/50 text-white px-10 py-4 rounded-full font-semibold transition-all transform hover:scale-105">
+                  Visit Campus
+                </Link>
               </div>
             </div>
           </div>

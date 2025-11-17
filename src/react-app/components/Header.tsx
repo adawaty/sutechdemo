@@ -42,11 +42,12 @@ export default function Header() {
                 </div>
               )}
             </div>
+            <Link to="/academics" className="text-gray-700 hover:text-teal-600 transition-colors">Academics</Link>
             <Link to="/admissions" className="text-gray-700 hover:text-teal-600 transition-colors">Admissions</Link>
-            <Link to="/programs" className="text-gray-700 hover:text-teal-600 transition-colors">Programs</Link>
-            <Link to="/research" className="text-gray-700 hover:text-teal-600 transition-colors">Research</Link>
-            <Link to="/partnerships" className="text-gray-700 hover:text-teal-600 transition-colors">Partnerships</Link>
-            <Link to="/campus-life" className="text-gray-700 hover:text-teal-600 transition-colors">Campus Life</Link>
+            <Link to="/registrar" className="text-gray-700 hover:text-teal-600 transition-colors">Registrar</Link>
+            <Link to="/innovation" className="text-gray-700 hover:text-teal-600 transition-colors">Innovation</Link>
+            <Link to="/events" className="text-gray-700 hover:text-teal-600 transition-colors">Events</Link>
+            <Link to="/partners" className="text-gray-700 hover:text-teal-600 transition-colors">Partners</Link>
             <Link to="/contact" className="text-gray-700 hover:text-teal-600 transition-colors">Contact</Link>
             <button className="p-2 hover:bg-gray-100 rounded-full transition-colors">
               <Search className="w-5 h-5 text-gray-700" />
@@ -68,11 +69,12 @@ export default function Header() {
             <Link to="/about" className="block text-gray-700 hover:text-teal-600 transition-colors">About SUT</Link>
             <Link to="/leadership" className="block pl-4 text-gray-600 hover:text-teal-600 transition-colors">Leadership</Link>
             <Link to="/academic-team" className="block pl-4 text-gray-600 hover:text-teal-600 transition-colors">Academic Team</Link>
+            <Link to="/academics" className="block text-gray-700 hover:text-teal-600 transition-colors">Academics</Link>
             <Link to="/admissions" className="block text-gray-700 hover:text-teal-600 transition-colors">Admissions</Link>
-            <Link to="/programs" className="block text-gray-700 hover:text-teal-600 transition-colors">Programs</Link>
-            <Link to="/research" className="block text-gray-700 hover:text-teal-600 transition-colors">Research</Link>
-            <Link to="/partnerships" className="block text-gray-700 hover:text-teal-600 transition-colors">Partnerships</Link>
-            <Link to="/campus-life" className="block text-gray-700 hover:text-teal-600 transition-colors">Campus Life</Link>
+            <Link to="/registrar" className="block text-gray-700 hover:text-teal-600 transition-colors">Registrar</Link>
+            <Link to="/innovation" className="block text-gray-700 hover:text-teal-600 transition-colors">Innovation</Link>
+            <Link to="/events" className="block text-gray-700 hover:text-teal-600 transition-colors">Events</Link>
+            <Link to="/partners" className="block text-gray-700 hover:text-teal-600 transition-colors">Partners</Link>
             <Link to="/contact" className="block text-gray-700 hover:text-teal-600 transition-colors">Contact</Link>
           </nav>
         </div>

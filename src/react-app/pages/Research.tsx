@@ -2,6 +2,7 @@ import Header from '@/react-app/components/Header';
 import Footer from '@/react-app/components/Footer';
 import PageHeader from '@/react-app/components/PageHeader';
 import { Microscope, Rocket, Lightbulb, Award } from 'lucide-react';
+import { Link } from 'react-router';
 
 const researchCenters = [
   {
@@ -51,6 +52,22 @@ const researchCenters = [
     funding: '$2.2M',
     publications: '95+ papers',
     image: 'https://images.unsplash.com/photo-1579154204601-01588f351e67?w=800&q=80'
+  },
+  {
+    name: 'Industrial Safety & Environmental Research',
+    description: 'Research on safety protocols, risk management, and environmental protection in industrial settings.',
+    focus: ['Occupational Safety', 'Risk Assessment', 'Environmental Regulations', 'Hazard Management'],
+    funding: '$1.5M',
+    publications: '70+ papers',
+    image: 'https://images.unsplash.com/photo-1581092911881-019232391122?w=800&q=80'
+  },
+  {
+    name: 'Chemical Engineering Research Unit',
+    description: 'Advanced research in chemical processes, materials, and sustainable chemical technologies.',
+    focus: ['Process Design', 'Catalysis', 'Green Chemistry', 'Biochemical Engineering'],
+    funding: '$1.9M',
+    publications: '85+ papers',
+    image: 'https://images.unsplash.com/photo-1532187863566-249267f2174d?w=800&q=80'
   }
 ];
 
@@ -97,7 +114,8 @@ export default function ResearchPage() {
             <h2 className="text-4xl font-bold text-gray-900 mb-4">Research Excellence</h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
               PTU's research programs drive innovation and technological advancement, 
-              addressing global challenges and creating solutions for tomorrow's world.
+              addressing global challenges and creating solutions for tomorrow's world. 
+              We encourage publication and further academic growth through grants, research programs, and workshops.
             </p>
           </div>
           
@@ -189,9 +207,9 @@ export default function ResearchPage() {
               <p className="text-teal-100">Research Funding</p>
             </div>
           </div>
-          <button className="bg-white text-teal-600 hover:bg-gray-100 px-10 py-4 rounded-full font-semibold transition-all transform hover:scale-105 shadow-lg">
+          <Link to="/innovation" className="bg-white text-teal-600 hover:bg-gray-100 px-10 py-4 rounded-full font-semibold transition-all transform hover:scale-105 shadow-lg">
             Explore Research Opportunities
-          </button>
+          </Link>
         </div>
       </section>
       

@@ -1,4 +1,5 @@
 import { Mail, Phone, MapPin, Facebook, Twitter, Instagram, Linkedin, Youtube } from 'lucide-react';
+import { Link } from 'react-router';
 
 export default function Footer() {
   return (
@@ -8,30 +9,32 @@ export default function Footer() {
           <div>
             <h3 className="text-xl font-bold mb-4">Quick Links</h3>
             <ul className="space-y-2">
-              <li><a href="/about" className="text-gray-300 hover:text-white transition-colors">About Us</a></li>
-              <li><a href="/admissions" className="text-gray-300 hover:text-white transition-colors">Admissions</a></li>
-              <li><a href="/programs" className="text-gray-300 hover:text-white transition-colors">Academic Programs</a></li>
-              <li><a href="/research" className="text-gray-300 hover:text-white transition-colors">Research</a></li>
+              <li><Link to="/about" className="text-gray-300 hover:text-white transition-colors">About Us</Link></li>
+              <li><Link to="/admissions" className="text-gray-300 hover:text-white transition-colors">Admissions</Link></li>
+              <li><Link to="/academics" className="text-gray-300 hover:text-white transition-colors">Academic Programs</Link></li>
+              <li><Link to="/research" className="text-gray-300 hover:text-white transition-colors">Research</Link></li>
+              <li><Link to="/innovation" className="text-gray-300 hover:text-white transition-colors">Innovation Center</Link></li>
             </ul>
           </div>
 
           <div>
             <h3 className="text-xl font-bold mb-4">Resources</h3>
             <ul className="space-y-2">
-              <li><a href="/leadership" className="text-gray-300 hover:text-white transition-colors">Leadership</a></li>
-              <li><a href="/academic-team" className="text-gray-300 hover:text-white transition-colors">Faculty</a></li>
-              <li><a href="/partnerships" className="text-gray-300 hover:text-white transition-colors">Partnerships</a></li>
-              <li><a href="/contact" className="text-gray-300 hover:text-white transition-colors">Contact</a></li>
+              <li><Link to="/leadership" className="text-gray-300 hover:text-white transition-colors">Leadership</Link></li>
+              <li><Link to="/academic-team" className="text-gray-300 hover:text-white transition-colors">Faculty</Link></li>
+              <li><Link to="/partners" className="text-gray-300 hover:text-white transition-colors">Partnerships</Link></li>
+              <li><Link to="/events" className="text-gray-300 hover:text-white transition-colors">Events</Link></li>
+              <li><Link to="/registrar" className="text-gray-300 hover:text-white transition-colors">Registrar</Link></li>
             </ul>
           </div>
 
           <div>
             <h3 className="text-xl font-bold mb-4">Campus Life</h3>
             <ul className="space-y-2">
-              <li><a href="/campus-life" className="text-gray-300 hover:text-white transition-colors">Student Life</a></li>
-              <li><a href="/campus-life" className="text-gray-300 hover:text-white transition-colors">Sports & Clubs</a></li>
-              <li><a href="/campus-life" className="text-gray-300 hover:text-white transition-colors">Housing</a></li>
-              <li><a href="/campus-life" className="text-gray-300 hover:text-white transition-colors">Facilities</a></li>
+              <li><Link to="/campus-life" className="text-gray-300 hover:text-white transition-colors">Student Life</Link></li>
+              <li><Link to="/campus-life" className="text-gray-300 hover:text-white transition-colors">Sports & Clubs</Link></li>
+              <li><Link to="/campus-life" className="text-gray-300 hover:text-white transition-colors">Housing</Link></li>
+              <li><Link to="/campus-life" className="text-gray-300 hover:text-white transition-colors">Facilities</Link></li>
             </ul>
           </div>
 
