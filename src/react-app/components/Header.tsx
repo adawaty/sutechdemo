@@ -29,7 +29,7 @@ export default function Header() {
                 <ChevronDown className="w-4 h-4" />
               </button>
               {aboutDropdown && (
-                <div className="absolute top-full left-0 mt-2 w-48 bg-white rounded-lg shadow-xl py-2 animate-fade-in">
+                <div className="absolute top-full left-0 w-48 bg-white rounded-lg shadow-xl py-2 animate-fade-in">
                   <Link to="/about" className="block px-4 py-2 text-gray-700 hover:bg-teal-50 hover:text-teal-600 transition-colors">
                     About SUT
                   </Link>
@@ -48,7 +48,6 @@ export default function Header() {
             <Link to="/innovation" className="text-gray-700 hover:text-teal-600 transition-colors">Innovation</Link>
             <Link to="/events" className="text-gray-700 hover:text-teal-600 transition-colors">Events</Link>
             <Link to="/partners" className="text-gray-700 hover:text-teal-600 transition-colors">Partners</Link>
-            <Link to="/contact" className="text-gray-700 hover:text-teal-600 transition-colors">Contact</Link>
             <button className="p-2 hover:bg-gray-100 rounded-full transition-colors">
               <Search className="w-5 h-5 text-gray-700" />
             </button>
