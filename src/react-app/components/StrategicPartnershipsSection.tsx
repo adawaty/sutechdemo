@@ -1,27 +1,32 @@
 import { Building2, Globe, Handshake } from 'lucide-react';
 import { Link } from 'react-router';
+import partnerLogo1 from '@/react-app/assets/unnamed(097).png'; // New image import
+import partnerLogo2 from '@/react-app/assets/unnamed(402).png'; // New image import
+import partnerLogo3 from '@/react-app/assets/unnamed(875).png'; // New image import
+import featuredStory1Image from '@/react-app/assets/unnamed(875).png'; // New image import
+import featuredStory2Image from '@/react-app/assets/unnamed(097).png'; // New image import
 
 const partnerLogos = [
-  'https://images.unsplash.com/photo-1599305445671-ac291c95aaa9?w=100&q=80', // TechCorp Global
-  'https://images.unsplash.com/photo-1620288627223-53302f4e8c74?w=100&q=80', // InnovateAI
-  'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=100&q=80', // GreenEnergy Solutions
-  'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=100&q=80', // DataDynamics
-  'https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=100&q=80', // RoboTech Industries
-  'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=100&q=80', // CloudSystems Inc
-  'https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=100&q=80', // Generic Partner 1
-  'https://images.unsplash.com/photo-1504384308090-c894fd24153e?w=100&q=80', // Generic Partner 2
+  partnerLogo1, // TechCorp Global
+  partnerLogo2, // InnovateAI
+  partnerLogo3, // GreenEnergy Solutions
+  'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=100&q=80', // DataDynamics (keeping placeholder)
+  'https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=100&q=80', // RoboTech Industries (keeping placeholder)
+  'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=100&q=80', // CloudSystems Inc (keeping placeholder)
+  'https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=100&q=80', // Generic Partner 1 (keeping placeholder)
+  'https://images.unsplash.com/photo-1504384308090-c894fd24153e?w=100&q=80', // Generic Partner 2 (keeping placeholder)
 ];
 
 const featuredStories = [
   {
     title: 'Tech Innovation Alliance',
     description: 'Collaborating with leading technology companies to drive digital transformation and create innovative solutions for the future.',
-    image: 'https://images.unsplash.com/photo-1517245381811-70287700b10f?w=400&q=80'
+    image: featuredStory1Image
   },
   {
     title: 'Global Market Expansion',
     description: 'Strategic partnerships enabling seamless entry into new markets and establishing strong international presence worldwide.',
-    image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=400&q=80'
+    image: featuredStory2Image
   }
 ];
 

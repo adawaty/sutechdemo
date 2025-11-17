@@ -37,7 +37,7 @@ export default function EventsPage() {
       <PageHeader 
         title="Events"
         subtitle="Discover upcoming conferences, workshops, and campus activities"
-        backgroundImage="https://images.unsplash.com/photo-1511578314322-379afb476865?w=1600&q=80"
+        pageType="events" // Added pageType prop
       />
       
       <section className="py-20">

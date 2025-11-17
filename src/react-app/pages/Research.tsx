@@ -3,6 +3,16 @@ import Footer from '@/react-app/components/Footer';
 import PageHeader from '@/react-app/components/PageHeader';
 import { Microscope, Rocket, Lightbulb, Award } from 'lucide-react';
 import { Link } from 'react-router';
+// import researchHeaderBg from '@/react-app/assets/unnamed(458).png'; // Removed unused import
+import researchCenterAI from '@/react-app/assets/unnamed(402).png'; // New image import
+import researchCenterEnergy from '@/react-app/assets/unnamed(963).png'; // New image import
+import researchCenterRobotics from '@/react-app/assets/unnamed(458).png'; // New image import
+import researchCenterMaterials from '@/react-app/assets/unnamed(507).png'; // New image import
+import researchCenterCybersecurity from '@/react-app/assets/unnamed(402).png'; // New image import
+import researchCenterBiomedical from '@/react-app/assets/unnamed(565).png'; // New image import
+import researchCenterIndustrial from '@/react-app/assets/unnamed(097).png'; // New image import
+import researchCenterChemical from '@/react-app/assets/unnamed(458).png'; // New image import
+
 
 const researchCenters = [
   {
@@ -11,7 +21,7 @@ const researchCenters = [
     focus: ['Neural Networks', 'Computer Vision', 'NLP', 'Reinforcement Learning'],
     funding: '$2.5M',
     publications: '150+ papers',
-    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80'
+    image: researchCenterAI // Using new image
   },
   {
     name: 'Sustainable Energy Laboratory',
@@ -19,7 +29,7 @@ const researchCenters = [
     focus: ['Solar Energy', 'Wind Power', 'Energy Storage', 'Smart Grids'],
     funding: '$3.2M',
     publications: '120+ papers',
-    image: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&q=80'
+    image: researchCenterEnergy // Using new image
   },
   {
     name: 'Robotics & Automation Institute',
@@ -27,7 +37,7 @@ const researchCenters = [
     focus: ['Autonomous Robots', 'Industrial Automation', 'Human-Robot Interaction', 'Drones'],
     funding: '$2.8M',
     publications: '100+ papers',
-    image: 'https://images.unsplash.com/photo-1561557944-6e7860d1a7eb?w=800&q=80'
+    image: researchCenterRobotics // Using new image
   },
   {
     name: 'Advanced Materials Research Center',
@@ -35,7 +45,7 @@ const researchCenters = [
     focus: ['Nanomaterials', 'Composites', 'Biomaterials', 'Smart Materials'],
     funding: '$2.0M',
     publications: '90+ papers',
-    image: 'https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&q=80'
+    image: researchCenterMaterials // Using new image
   },
   {
     name: 'Cybersecurity Research Lab',
@@ -43,7 +53,7 @@ const researchCenters = [
     focus: ['Network Security', 'Cryptography', 'Blockchain', 'Threat Detection'],
     funding: '$1.8M',
     publications: '80+ papers',
-    image: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80'
+    image: researchCenterCybersecurity // Using new image
   },
   {
     name: 'Biomedical Engineering Research Group',
@@ -51,7 +61,7 @@ const researchCenters = [
     focus: ['Medical Devices', 'Tissue Engineering', 'Bioimaging', 'Healthcare AI'],
     funding: '$2.2M',
     publications: '95+ papers',
-    image: 'https://images.unsplash.com/photo-1579154204601-01588f351e67?w=800&q=80'
+    image: researchCenterBiomedical // Using new image
   },
   {
     name: 'Industrial Safety & Environmental Research',
@@ -59,7 +69,7 @@ const researchCenters = [
     focus: ['Occupational Safety', 'Risk Assessment', 'Environmental Regulations', 'Hazard Management'],
     funding: '$1.5M',
     publications: '70+ papers',
-    image: 'https://images.unsplash.com/photo-1581092911881-019232391122?w=800&q=80'
+    image: researchCenterIndustrial // Using new image
   },
   {
     name: 'Chemical Engineering Research Unit',
@@ -67,7 +77,7 @@ const researchCenters = [
     focus: ['Process Design', 'Catalysis', 'Green Chemistry', 'Biochemical Engineering'],
     funding: '$1.9M',
     publications: '85+ papers',
-    image: 'https://images.unsplash.com/photo-1532187863566-249267f2174d?w=800&q=80'
+    image: researchCenterChemical // Using new image
   }
 ];
 
@@ -105,7 +115,7 @@ export default function ResearchPage() {
       <PageHeader 
         title="Research & Innovation"
         subtitle="Advancing knowledge through cutting-edge research"
-        backgroundImage="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=1600&q=80"
+        pageType="research" // Added pageType prop
       />
       
       <section className="py-20">

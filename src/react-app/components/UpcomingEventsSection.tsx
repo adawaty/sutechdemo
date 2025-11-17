@@ -1,5 +1,8 @@
 import { Calendar, MapPin } from 'lucide-react';
 import { Link } from 'react-router';
+import eventTechImage from '@/react-app/assets/unnamed(605).png'; // New image import
+import eventAIWorkshopImage from '@/react-app/assets/unnamed(458).png'; // New image import
+import eventSustainableImage from '@/react-app/assets/unnamed(963).png'; // New image import
 
 const events = [
   {
@@ -8,7 +11,7 @@ const events = [
     time: '9:00 AM - 5:00 PM',
     location: 'SUT Convention Center',
     description: 'Join industry leaders for keynotes, workshops, and networking opportunities in the latest technology trends.',
-    image: 'https://images.unsplash.com/photo-1531051059500-00157901797f?w=400&q=80'
+    image: eventTechImage
   },
   {
     title: 'AI & Robotics Workshop',
@@ -16,7 +19,7 @@ const events = [
     time: '10:00 AM - 4:00 PM',
     location: 'Innovation Lab 3',
     description: 'Hands-on workshop exploring the fundamentals of AI and robotics.',
-    image: 'https://images.unsplash.com/photo-1518770660439-4636190af367?w=400&q=80'
+    image: eventAIWorkshopImage
   },
   {
     title: 'Sustainable Design Seminar',
@@ -24,7 +27,7 @@ const events = [
     time: '2:00 PM - 5:00 PM',
     location: 'Auditorium A',
     description: 'A seminar on sustainable design principles and practices.',
-    image: 'https://images.unsplash.com/photo-1509062522246-f7849677e53d?w=400&q=80'
+    image: eventSustainableImage
   }
 ];
 

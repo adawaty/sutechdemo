@@ -1,6 +1,7 @@
 import { Mail, Phone, MapPin, Facebook, Twitter, Instagram, Linkedin } from 'lucide-react';
 import { useState } from 'react';
 import { Link } from 'react-router';
+import campusMapImage from '@/react-app/assets/unnamed(014).png'; // New image import
 
 export default function HomepageContactSection() {
   const [email, setEmail] = useState('');
@@ -41,7 +42,7 @@ export default function HomepageContactSection() {
             </ul>
             <div className="mt-8 aspect-video bg-gray-800 rounded-xl overflow-hidden">
               <img 
-                src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=800&q=80"
+                src={campusMapImage}
                 alt="Campus Map"
                 className="w-full h-full object-cover opacity-70"
               />

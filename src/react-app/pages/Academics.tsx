@@ -117,7 +117,7 @@ export default function AcademicsPage() {
       <PageHeader 
         title="Academic Programs"
         subtitle="Innovative B.Tech programs designed for the future"
-        backgroundImage="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1600&q=80"
+        pageType="academics" // Added pageType prop
       />
       
       {pageLoading ? (

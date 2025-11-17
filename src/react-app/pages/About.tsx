@@ -3,6 +3,7 @@ import Footer from '@/react-app/components/Footer';
 import PageHeader from '@/react-app/components/PageHeader';
 import { Link } from 'react-router';
 import { Award, Globe, Lightbulb, Cpu, Zap, Target } from 'lucide-react';
+import aboutCampusImage from '@/react-app/assets/unnamed(286).png'; // New image import
 
 export default function AboutPage() {
   return (
@@ -11,7 +12,7 @@ export default function AboutPage() {
       <PageHeader 
         title="About SUT"
         subtitle="Egypt's pioneering polytechnic university: Innovate. Educate. Lead."
-        backgroundImage="https://images.unsplash.com/photo-1562774053-701939374585?w=1600&q=80"
+        pageType="about" // Added pageType prop
       />
       
       <section className="py-20">
@@ -39,7 +40,7 @@ export default function AboutPage() {
             <div className="relative">
               <div className="absolute -inset-4 bg-gradient-to-r from-teal-400 to-purple-400 rounded-2xl opacity-20 blur-xl"></div>
               <img 
-                src="https://mocha-cdn.com/019a915a-43ad-79d8-862b-c0b82303a1b2/screenshotresized-sut.edu.eg-.png"
+                src={aboutCampusImage}
                 alt="SUT Campus"
                 className="relative rounded-2xl shadow-2xl"
               />

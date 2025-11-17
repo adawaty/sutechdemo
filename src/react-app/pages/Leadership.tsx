@@ -5,8 +5,13 @@ import TeamMemberCard from '@/react-app/components/TeamMemberCard';
 
 // Import local images
 import hananImage from '@/react-app/assets/hanan.jpg';
-import ahmedImage from '@/react-app/assets/ahmed.jpg'; // Corrected path
+import ahmedImage from '@/react-app/assets/ahmed.jpg'; 
 import shimaeImage from '@/react-app/assets/shimae.jpg';
+// import leadershipHeaderBg from '@/react-app/assets/unnamed(875).png'; // Removed unused import
+import leaderPlaceholder1 from '@/react-app/assets/unnamed(565).png'; // New placeholder image
+import leaderPlaceholder2 from '@/react-app/assets/unnamed(460).png'; // New placeholder image
+import leaderPlaceholder3 from '@/react-app/assets/unnamed(402).png'; // New placeholder image
+
 
 const leaders = [
   {
@@ -61,21 +66,21 @@ const leaders = [
     name: 'Eng. Ahmed ElSewedy',
     title: 'Chairman of the University’s Board of Trustees',
     bio: 'Eng. Ahmed ElSewedy is the Chairman of the University’s Board of Trustees, bringing significant industry leadership and strategic vision to SUT.',
-    image: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=800&q=80', // Placeholder image
+    image: leaderPlaceholder1, // Using new placeholder image
     email: 'a.elsewedy@sut.edu.eg',
   },
   {
     name: 'Eng. Wael Hamdy',
     title: 'Senior Vice President of Elsewedy Electric',
     bio: 'Eng. Wael Hamdy serves as the Senior Vice President of Elsewedy Electric, contributing valuable industrial expertise and strategic direction to the university.',
-    image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=800&q=80', // Placeholder image
+    image: leaderPlaceholder2, // Using new placeholder image
     email: 'w.hamdy@sut.edu.eg',
   },
   {
     name: 'Dr. Ahmed Radwan',
     title: 'Dean of Arts and Design',
     bio: 'Dr. Radwan leads the Faculty of Arts and Design, fostering creativity and innovation in design engineering, digital arts, and architectural studies.',
-    image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=800&q=80', // Placeholder image
+    image: leaderPlaceholder3, // Using new placeholder image
     email: 'a.radwan@sut.edu.eg',
     qualifications: [
       'Ph.D. in Design, Royal College of Art',
@@ -92,7 +97,7 @@ const leaders = [
     name: 'Dr. Mohamed Sobh',
     title: 'Dean of Engineering and Computer Science',
     bio: 'Dr. Sobh is at the helm of the Engineering and Computer Science faculty, driving advancements in AI, software engineering, and various engineering disciplines.',
-    image: 'https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=800&q=80', // Placeholder image
+    image: 'https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=800&q=80', // Keeping existing placeholder
     email: 'm.sobh@sut.edu.eg',
     qualifications: [
       'Ph.D. in Computer Science, Stanford University',
@@ -114,7 +119,7 @@ export default function LeadershipPage() {
       <PageHeader 
         title="Leadership Team"
         subtitle="Meet the visionaries driving SUT's excellence and innovation"
-        backgroundImage="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1600&q=80"
+        pageType="leadership" // Added pageType prop
       />
       
       <section className="py-20">

@@ -2,22 +2,26 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router';
 import { useTranslation } from 'react-i18next'; // Import useTranslation
+import heroSlide1 from '@/react-app/assets/unnamed(995).png'; // New image import
+import heroSlide2 from '@/react-app/assets/unnamed(854).png'; // New image import
+import heroSlide3 from '@/react-app/assets/unnamed(286).png'; // New image import
+import heroSlide4 from '@/react-app/assets/unnamed(014).png'; // New image import
 
 const slides = [
   {
-    image: 'https://mocha-cdn.com/019a915a-43ad-79d8-862b-c0b82303a1b2/screenshotresized-sut.edu.eg-.png',
+    image: heroSlide1,
     translationKey: 'hero.slide1'
   },
   {
-    image: 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1600&q=80',
+    image: heroSlide2,
     translationKey: 'hero.slide2'
   },
   {
-    image: 'https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1600&q=80',
+    image: heroSlide3,
     translationKey: 'hero.slide3'
   },
   {
-    image: 'https://images.unsplash.com/photo-1562774053-701939374585?w=1600&q=80',
+    image: heroSlide4,
     translationKey: 'hero.slide4'
   }
 ];

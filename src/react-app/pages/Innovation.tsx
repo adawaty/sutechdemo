@@ -10,7 +10,7 @@ export default function InnovationPage() {
       <PageHeader 
         title="Innovation Center"
         subtitle="Fostering entrepreneurship and groundbreaking ideas"
-        backgroundImage="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1600&q=80"
+        pageType="innovation" // Added pageType prop
       />
       
       <section className="py-20">

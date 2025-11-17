@@ -3,6 +3,7 @@ import Footer from '@/react-app/components/Footer';
 import PageHeader from '@/react-app/components/PageHeader';
 import { Users, Trophy, Music, Heart, BookOpen, Coffee, Activity } from 'lucide-react';
 import { Link } from 'react-router';
+import campusLifeEventsImage from '@/react-app/assets/unnamed(563).png'; // New image import
 
 const clubs = [
   { name: 'Robotics Club', category: 'Technical', members: '120+' },
@@ -65,7 +66,7 @@ export default function CampusLifePage() {
       <PageHeader 
         title="Campus Life"
         subtitle="A vibrant community where learning meets living"
-        backgroundImage="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1600&q=80"
+        pageType="campus-life" // Added pageType prop
       />
       
       <section className="py-20">
@@ -167,7 +168,7 @@ export default function CampusLifePage() {
             
             <div className="relative">
               <img 
-                src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=800&q=80"
+                src={campusLifeEventsImage}
                 alt="Campus Events"
                 className="rounded-2xl shadow-2xl"
               />

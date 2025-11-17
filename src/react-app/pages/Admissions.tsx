@@ -54,7 +54,7 @@ export default function AdmissionsPage() {
       <PageHeader 
         title="Admissions"
         subtitle="Join the next generation of technology leaders"
-        backgroundImage="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1600&q=80"
+        pageType="admissions" // Added pageType prop
       />
       
       <section className="py-20">

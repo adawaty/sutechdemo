@@ -1,5 +1,6 @@
 import { Lightbulb, Rocket, Users, Award } from 'lucide-react';
 import { Link } from 'react-router';
+import innovationImage from '@/react-app/assets/unnamed(875).png'; // New image import
 
 export default function InnovationCenterSection() {
   return (
@@ -61,7 +62,7 @@ export default function InnovationCenterSection() {
 
           <div className="relative">
             <img 
-              src="https://images.unsplash.com/photo-1557804506-669a67965da0?w=800&q=80"
+              src={innovationImage}
               alt="Innovation Center"
               className="rounded-2xl shadow-2xl"
             />

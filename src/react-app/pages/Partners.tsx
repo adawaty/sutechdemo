@@ -3,65 +3,71 @@ import Footer from '@/react-app/components/Footer';
 import PageHeader from '@/react-app/components/PageHeader';
 import { Building2, Globe, Handshake, TrendingUp } from 'lucide-react';
 import { Link } from 'react-router';
+// import partnersHeaderBg from '@/react-app/assets/unnamed(875).png'; // Removed unused import
+import partnerLogoCapgemini from '@/react-app/assets/unnamed(402).png'; // New image import
+import partnerLogoExxonMobil from '@/react-app/assets/unnamed(458).png'; // New image import
+import partnerLogoAfreximbank from '@/react-app/assets/unnamed(097).png'; // New image import
+import partnerLogoIARS from '@/react-app/assets/unnamed(963).png'; // New image import
+
 
 const industryPartners = [
   {
     name: 'Capgemini Egypt',
-    logo: 'https://images.unsplash.com/photo-1599305445671-ac291c95aaa9?w=400&q=80', // Placeholder
+    logo: partnerLogoCapgemini, // Using new image
     description: 'Strategic partner focusing on practical training and technology workshops.',
     partnership: 'Practical Training & Workshops'
   },
   {
     name: 'ExxonMobil Egypt',
-    logo: 'https://images.unsplash.com/photo-1620288627223-53302f4e8c74?w=400&q=80', // Placeholder
+    logo: partnerLogoExxonMobil, // Using new image
     description: 'Collaborating on state-of-the-art labs and internship programs.',
     partnership: 'Lab Sponsorship & Internships'
   },
   {
     name: 'Afreximbank',
-    logo: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=400&q=80', // Placeholder
+    logo: partnerLogoAfreximbank, // Using new image
     description: 'Partnership targeting skills for intra-African trade and sustainable development goals.',
     partnership: 'Sustainable Development Initiatives'
   },
   {
     name: 'International Academy for Research and Advanced Studies (IARS)',
-    logo: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&q=80', // Placeholder
+    logo: partnerLogoIARS, // Using new image
     description: 'Collaboration to enhance research and advanced studies.',
     partnership: 'Research & Advanced Studies'
   },
   {
     name: 'TechCorp Global',
-    logo: 'https://images.unsplash.com/photo-1599305445671-ac291c95aaa9?w=400&q=80',
+    logo: 'https://images.unsplash.com/photo-1599305445671-ac291c95aaa9?w=400&q=80', // Keeping placeholder
     description: 'Leading technology company providing internships and research collaboration',
     partnership: 'Research & Internships'
   },
   {
     name: 'InnovateAI',
-    logo: 'https://images.unsplash.com/photo-1620288627223-53302f4e8c74?w=400&q=80',
+    logo: 'https://images.unsplash.com/photo-1620288627223-53302f4e8c74?w=400&q=80', // Keeping placeholder
     description: 'AI solutions provider offering joint development programs',
     partnership: 'Joint Research'
   },
   {
     name: 'GreenEnergy Solutions',
-    logo: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=400&q=80',
+    logo: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=400&q=80', // Keeping placeholder
     description: 'Renewable energy leader supporting sustainability research',
     partnership: 'Sustainability Projects'
   },
   {
     name: 'DataDynamics',
-    logo: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&q=80',
+    logo: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&q=80', // Keeping placeholder
     description: 'Data analytics firm providing student training programs',
     partnership: 'Training & Development'
   },
   {
     name: 'RoboTech Industries',
-    logo: 'https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400&q=80',
+    logo: 'https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400&q=80', // Keeping placeholder
     description: 'Robotics manufacturer offering hands-on project opportunities',
     partnership: 'Capstone Projects'
   },
   {
     name: 'CloudSystems Inc',
-    logo: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=400&q=80',
+    logo: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=400&q=80', // Keeping placeholder
     description: 'Cloud infrastructure provider supporting digital transformation',
     partnership: 'Infrastructure Support'
   }
@@ -112,7 +118,7 @@ export default function PartnersPage() {
       <PageHeader 
         title="Partnerships"
         subtitle="Collaborating with industry and academia to drive innovation and global impact"
-        backgroundImage="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1600&q=80"
+        pageType="partners" // Added pageType prop
       />
       
       <section className="py-20">

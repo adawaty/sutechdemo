@@ -3,6 +3,8 @@ import Header from '@/react-app/components/Header';
 import Footer from '@/react-app/components/Footer';
 import PageHeader from '@/react-app/components/PageHeader';
 import { Mail, Phone, MapPin, Clock } from 'lucide-react';
+import { Link } from 'react-router'; // This import is used, keeping it.
+import contactMapImage from '@/react-app/assets/unnamed(014).png'; // New image import
 
 export default function ContactPage() {
   const [formData, setFormData] = useState({
@@ -26,7 +28,7 @@ export default function ContactPage() {
       <PageHeader 
         title="Contact Us"
         subtitle="Get in touch with our team"
-        backgroundImage="https://images.unsplash.com/photo-1423666639041-f56000c27a9a?w=1600&q=80"
+        pageType="contact" // Added pageType prop
       />
       
       <section className="py-20">
@@ -181,14 +183,14 @@ export default function ContactPage() {
                 <h3 className="text-2xl font-bold text-gray-900 mb-4">Campus Map</h3>
                 <div className="aspect-video bg-gray-200 rounded-xl overflow-hidden">
                   <img 
-                    src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=800&q=80"
+                    src={contactMapImage}
                     alt="Campus Map"
                     className="w-full h-full object-cover"
                   />
                 </div>
-                <a href="/campus-life" className="w-full mt-4 bg-teal-600 hover:bg-teal-700 text-white px-6 py-3 rounded-full font-semibold transition-all text-center inline-block">
+                <Link to="/campus-life" className="w-full mt-4 bg-teal-600 hover:bg-teal-700 text-white px-6 py-3 rounded-full font-semibold transition-all text-center inline-block">
                   View Interactive Map
-                </a>
+                </Link>
               </div>
             </div>
           </div>

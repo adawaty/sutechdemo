@@ -1,4 +1,5 @@
 import { Play } from 'lucide-react';
+import campusImage from '@/react-app/assets/unnamed(854).png'; // New image import
 
 export default function Campus() {
   return (
@@ -23,7 +24,7 @@ export default function Campus() {
           <div className="relative group">
             <div className="aspect-video bg-gradient-to-br from-gray-700 to-gray-900 rounded-2xl overflow-hidden shadow-2xl">
               <img
-                src="https://images.unsplash.com/photo-1562774053-701939374585?w=800&q=80"
+                src={campusImage}
                 alt="Campus"
                 className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity"
               />

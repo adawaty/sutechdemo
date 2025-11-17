@@ -1,25 +1,28 @@
 import { Link } from 'react-router';
+import newsAIImage from '@/react-app/assets/unnamed(402).png'; // New image import
+import newsPartnershipImage from '@/react-app/assets/unnamed(875).png'; // New image import
+import newsResearchImage from '@/react-app/assets/unnamed(963).png'; // New image import
 
 const newsItems = [
   {
     date: 'March 15, 2025',
     title: 'SUT Launches New AI-Driven Programs',
     description: 'Elsewedy University of Technology unveils cutting-edge educational programs in Artificial Intelligence and Data Science.',
-    image: 'https://images.unsplash.com/photo-1517245381811-70287700b10f?w=400&q=80',
+    image: newsAIImage,
     link: '#'
   },
   {
     date: 'March 12, 2025',
     title: 'Strategic Partnership with Global Tech Leader',
     description: 'SUT announces a new collaboration with TechCorp Global for student internships and joint research projects.',
-    image: 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=400&q=80',
+    image: newsPartnershipImage,
     link: '#'
   },
   {
     date: 'March 10, 2025',
     title: 'Research Grant Awarded for Sustainable Energy',
     description: 'Our Sustainable Energy Laboratory receives a significant grant to develop innovative renewable energy solutions.',
-    image: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?w=400&q=80',
+    image: newsResearchImage,
     link: '#'
   }
 ];

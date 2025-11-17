@@ -1,30 +1,31 @@
 import { Quote, ChevronLeft, ChevronRight } from 'lucide-react';
 import { useState } from 'react';
+import testimonialAhmedImage from '@/react-app/assets/unnamed(565).png'; // New image import
 
 const testimonials = [
   {
     quote: "SUT's hands-on approach and AI integration prepared me perfectly for my career. I felt ready to contribute from day one!",
     author: 'Ahmed Zaki',
     title: 'Software Engineer, TechCorp Global',
-    image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80'
+    image: testimonialAhmedImage // Using new image
   },
   {
     quote: "The faculty at SUT are truly exceptional. Their industry experience and dedication to student success are unmatched.",
     author: 'Laila Hassan',
     title: 'Data Scientist, InnovateAI',
-    image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80'
+    image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80' // Keeping existing
   },
   {
     quote: "The Innovation Center helped me launch my startup. The mentorship and resources were invaluable.",
     author: 'Omar Sharif',
     title: 'Founder, GreenTech Solutions',
-    image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&q=80'
+    image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&q=80' // Keeping existing
   },
   {
     quote: "Campus life at SUT is vibrant and inclusive. I made lifelong friends and developed leadership skills through various clubs.",
     author: 'Nour El-Sherif',
     title: 'Environmental Engineer',
-    image: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=100&q=80'
+    image: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=100&q=80' // Keeping existing
   }
 ];
 

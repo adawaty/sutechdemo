@@ -3,13 +3,21 @@ import Footer from '@/react-app/components/Footer';
 import PageHeader from '@/react-app/components/PageHeader';
 import TeamMemberCard from '@/react-app/components/TeamMemberCard';
 
+// Import local images for academic team placeholders
+// import academicTeamHeaderBg from '@/react-app/assets/unnamed(097).png'; // Removed unused import
+import teamMember1 from '@/react-app/assets/unnamed(565).png';
+import teamMember2 from '@/react-app/assets/unnamed(460).png';
+import teamMember3 from '@/react-app/assets/unnamed(402).png';
+import teamMember4 from '@/react-app/assets/unnamed(963).png';
+
+
 const academicTeam = [
   {
     name: 'Dr. Robert Thompson',
     title: 'Professor & Head',
     department: 'AI & Computer Engineering',
     bio: 'Leading expert in artificial intelligence and machine learning with over 100 peer-reviewed publications. Dr. Thompson directs cutting-edge research in deep learning and natural language processing.',
-    image: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=800&q=80',
+    image: teamMember1, // Using new image
     email: 'r.thompson@ptu.edu',
     qualifications: [
       'Ph.D. in Computer Science, Stanford',
@@ -27,7 +35,7 @@ const academicTeam = [
     title: 'Associate Professor',
     department: 'Electrical Engineering',
     bio: 'Renowned researcher in power systems and renewable energy. Professor Martinez has secured over $5M in research grants and leads several international collaborative projects.',
-    image: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=800&q=80',
+    image: teamMember2, // Using new image
     email: 'l.martinez@ptu.edu',
     qualifications: [
       'Ph.D. in Electrical Engineering, Caltech',
@@ -45,7 +53,7 @@ const academicTeam = [
     title: 'Professor',
     department: 'Environmental Engineering',
     bio: 'Pioneer in sustainable engineering solutions with expertise in water treatment and environmental remediation. His innovations have been implemented in projects across three continents.',
-    image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=800&q=80',
+    image: teamMember3, // Using new image
     email: 'a.hassan@ptu.edu',
     qualifications: [
       'Ph.D. in Environmental Engineering, UC Berkeley',
@@ -63,7 +71,7 @@ const academicTeam = [
     title: 'Associate Professor',
     department: 'Design & Architecture',
     bio: 'Award-winning designer and educator specializing in sustainable architecture and urban design. Her work has been featured in leading architecture publications worldwide.',
-    image: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=800&q=80',
+    image: teamMember4, // Using new image
     email: 'j.lee@ptu.edu',
     qualifications: [
       'Ph.D. in Architecture, Harvard GSD',
@@ -81,7 +89,7 @@ const academicTeam = [
     title: 'Assistant Professor',
     department: 'Robotics & Automation',
     bio: 'Emerging leader in robotics research with focus on autonomous systems and human-robot interaction. His work has applications in manufacturing, healthcare, and service industries.',
-    image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=800&q=80', // Keeping existing placeholder
     email: 'm.johnson@ptu.edu',
     qualifications: [
       'Ph.D. in Robotics, Carnegie Mellon',
@@ -99,7 +107,7 @@ const academicTeam = [
     title: 'Professor',
     department: 'Data Science & Analytics',
     bio: 'Leading data scientist with expertise in big data analytics and statistical modeling. Professor Wang has collaborated with Fortune 500 companies on data-driven innovation projects.',
-    image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=800&q=80', // Keeping existing placeholder
     email: 's.wang@ptu.edu',
     qualifications: [
       'Ph.D. in Statistics, Oxford University',
@@ -117,7 +125,7 @@ const academicTeam = [
     title: 'Associate Professor',
     department: 'Cybersecurity',
     bio: 'Cybersecurity expert with extensive experience in network security and cryptography. Dr. Ramirez advises government agencies and corporations on security strategy.',
-    image: 'https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=800&q=80', // Keeping existing placeholder
     email: 'c.ramirez@ptu.edu',
     qualifications: [
       'Ph.D. in Computer Security, Cambridge',
@@ -135,7 +143,7 @@ const academicTeam = [
     title: 'Assistant Professor',
     department: 'Materials Science',
     bio: 'Materials scientist focused on nanomaterials and advanced composites. Her research has led to several patents and commercial applications in aerospace and electronics.',
-    image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=800&q=80', // Keeping existing placeholder
     email: 'e.brown@ptu.edu',
     qualifications: [
       'Ph.D. in Materials Science, MIT',
@@ -153,7 +161,7 @@ const academicTeam = [
     title: 'Professor',
     department: 'Biomedical Engineering',
     bio: 'Biomedical engineer specializing in medical devices and tissue engineering. His innovations have improved patient outcomes in cardiovascular and orthopedic applications.',
-    image: 'https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=800&q=80', // Keeping existing placeholder
     email: 'y.tanaka@ptu.edu',
     qualifications: [
       'Ph.D. in Biomedical Engineering, Johns Hopkins',
@@ -175,7 +183,7 @@ export default function AcademicTeamPage() {
       <PageHeader 
         title="Academic Team"
         subtitle="World-class faculty advancing knowledge and innovation"
-        backgroundImage="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1600&q=80"
+        pageType="academic-team" // Added pageType prop
       />
       
       <section className="py-20">

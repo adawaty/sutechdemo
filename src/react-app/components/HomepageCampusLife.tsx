@@ -1,20 +1,23 @@
 import { Users, BookOpen } from 'lucide-react';
 import { Link } from 'react-router';
+import campusLifeImage from '@/react-app/assets/unnamed(095).png'; // New image import
 
 const studentActivities = [
-  '150+ Student Organizations',
-  'Cultural Events & Festivals',
-  'Leadership Programs',
-  'Community Service Projects',
-  'International Exchange'
+  'Student Government & Leadership Programs',
+  'Technical Clubs (Robotics, AI/ML, Coding)',
+  'Cultural & Arts Societies (Drama, Music, Photography)',
+  'Sports Teams & Intramural Leagues',
+  'Community Service & Volunteer Groups',
+  'Entrepreneurship & Innovation Challenges'
 ];
 
 const campusFacilities = [
-  'Modern Library & Study Spaces',
-  'State-of-the-Art Laboratories',
-  'Fitness Center & Sports Complex',
-  'Student Housing & Dining',
-  'Innovation & Technology Centers'
+  'State-of-the-Art Library & Digital Learning Hub',
+  'Modern Sports Complex (Gym, Courts, Fields)',
+  'Student Union & Recreational Lounges',
+  'On-Campus Dormitories & Dining Halls',
+  'Advanced Laboratories & Workshops',
+  'Innovation & Entrepreneurship Centers'
 ];
 
 export default function HomepageCampusLife() {
@@ -34,7 +37,7 @@ export default function HomepageCampusLife() {
         <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
           <div className="relative">
             <img 
-              src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=800&q=80"
+              src={campusLifeImage}
               alt="Campus Life"
               className="rounded-2xl shadow-2xl"
             />
@@ -44,7 +47,7 @@ export default function HomepageCampusLife() {
           <div>
             <h3 className="text-3xl font-bold text-gray-900 mb-6">Student Activities</h3>
             <ul className="space-y-3 mb-8">
-              {studentActivities.map((activity, index) => (
+              {studentActivities.map((activity: string, index: number) => (
                 <li key={index} className="flex items-start space-x-3 text-gray-700">
                   <Users className="w-5 h-5 text-teal-600 flex-shrink-0 mt-1" />
                   <span>{activity}</span>
@@ -54,7 +57,7 @@ export default function HomepageCampusLife() {
             
             <h3 className="text-3xl font-bold text-gray-900 mb-6">Campus Facilities</h3>
             <ul className="space-y-3 mb-8">
-              {campusFacilities.map((facility, index) => (
+              {campusFacilities.map((facility: string, index: number) => (
                 <li key={index} className="flex items-start space-x-3 text-gray-700">
                   <BookOpen className="w-5 h-5 text-purple-600 flex-shrink-0 mt-1" />
                   <span>{facility}</span>

@@ -11,7 +11,7 @@ export default function RegistrarPage() {
       <PageHeader 
         title="Registrar's Office"
         subtitle="Your essential resource for academic records and policies"
-        backgroundImage="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1600&q=80"
+        pageType="registrar" // Added pageType prop
       />
       
       <section className="py-20">

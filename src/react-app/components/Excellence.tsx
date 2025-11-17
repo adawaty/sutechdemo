@@ -1,5 +1,6 @@
 import { Award, Users, Lightbulb } from 'lucide-react';
 import { useTranslation } from 'react-i18next'; // Import useTranslation
+import excellenceImage from '@/react-app/assets/unnamed(095).png'; // New image import
 
 export default function Excellence() {
   const { t } = useTranslation(); // Initialize useTranslation
@@ -50,7 +51,7 @@ export default function Excellence() {
 
         <div className="aspect-video max-w-4xl mx-auto rounded-2xl overflow-hidden shadow-2xl">
           <img
-            src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1200&q=80"
+            src={excellenceImage}
             alt={t('excellence.image_alt')}
             className="w-full h-full object-cover"
           />
