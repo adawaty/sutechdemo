@@ -54,5 +54,39 @@
     "data_science_description": "Transformez les données en informations à l'aide de statistiques et d'apprentissage automatique.",
     "learn_more": "En savoir plus",
     "view_all_programs": "Voir tous les programmes"
+  },
+  "footer": {
+    "quick_links_title": "Liens Rapides",
+    "about_us": "À propos de nous",
+    "admissions": "Admissions",
+    "academic_programs": "Programmes Académiques",
+    "research": "Recherche",
+    "innovation_center": "Centre d'Innovation",
+    "resources_title": "Ressources",
+    "leadership": "Direction",
+    "faculty": "Corps Professoral",
+    "partnerships": "Partenariats",
+    "events": "Événements",
+    "registrar": "Registraire",
+    "campus_life_title": "Vie du Campus",
+    "student_life": "Vie Étudiante",
+    "sports_clubs": "Sports & Clubs",
+    "housing": "Logement",
+    "facilities": "Installations",
+    "contact_us_title": "Contactez-nous",
+    "address": "Badr City, Gouvernorat du Caire, Égypte",
+    "phone": "+20 15 5555 0515",
+    "email": "info@sut.edu.eg",
+    "copyright": "© 2025 Elsewedy University of Technology. Tous droits réservés."
+  },
+  "admission_criteria": {
+    "title": "Critères d'Admission",
+    "subtitle": "Nous recherchons des étudiants motivés prêts à exceller dans un environnement axé sur la technologie.",
+    "item1": "Diplôme d'études secondaires ou équivalent",
+    "item2": "Minimum 75% en sciences et mathématiques",
+    "item3": "Évaluation d'entrée (test d'aptitude technique et entretien)",
+    "item4": "Déclaration personnelle démontrant une passion pour la technologie",
+    "item5": "Deux lettres de recommandation",
+    "learn_more_button": "En savoir plus sur les admissions"
   }
 }
