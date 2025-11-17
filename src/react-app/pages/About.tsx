@@ -10,7 +10,7 @@ export default function AboutPage() {
       <Header />
       <PageHeader 
         title="About SUT"
-        subtitle="Egypt's first and leading polytechnic university"
+        subtitle="Egypt's pioneering polytechnic university: Innovate. Educate. Lead."
         backgroundImage="https://images.unsplash.com/photo-1562774053-701939374585?w=1600&q=80"
       />
       
@@ -19,16 +19,14 @@ export default function AboutPage() {
           <div className="grid md:grid-cols-2 gap-12 items-center mb-20">
             <div>
               <div className="inline-block bg-gradient-to-r from-teal-600 to-purple-600 text-white px-4 py-2 rounded-full mb-4 font-semibold text-sm">
-                Pioneering Polytechnic Education in Egypt
+                Egypt's First Polytechnic University
               </div>
-              <h2 className="text-4xl font-bold text-gray-900 mb-6">Who We Are: Overview & History</h2>
+              <h2 className="text-4xl font-bold text-gray-900 mb-6">Who We Are: Bridging Education and Industry</h2>
               <p className="text-lg text-gray-600 mb-6">
-                Elsewedy University of Technology (SUT) operates in Cairo, Egypt as a private institution offering a global-standard polytechnic education. Established as Egypt’s first polytechnic university, SUT introduced the “B.Tech” degree, and its growth is marked by tie-ups with globally reputed institutions (notably Amity University, Dubai). We deliver business-relevant, hands-on, AI-driven education that prepares graduates for successful global careers.
+                Elsewedy University of Technology (SUT) is Egypt’s pioneering polytechnic university, offering a global-standard education that uniquely blends rigorous theory with unmatched practical experience. Established to transform higher education, SUT introduced the "B.Tech" degree, preparing graduates for successful global careers through business-relevant, hands-on, and AI-driven learning.
               </p>
               <p className="text-gray-600 mb-6">
-                Accredited by NAQAAE and recognized internationally, SUT offers 4-year B.Tech programs 
-                that integrate 60% practical training with AI tools and real-world industry projects. 
-                Our graduates don't just learn theory—they build, innovate, and solve real problems.
+                Accredited by NAQAAE and recognized internationally, our 4-year B.Tech programs integrate 60% practical training, cutting-edge AI tools, and real-world industry projects. Our growth is marked by strategic tie-ups with globally reputed institutions like Amity University, Dubai, ensuring our curriculum is aligned with international standards and industry demands.
               </p>
               <Link 
                 to="/leadership"
@@ -58,7 +56,7 @@ export default function AboutPage() {
                 <h3 className="text-2xl font-bold text-gray-900 mb-4">Our Vision</h3>
                 <p className="text-gray-600">
                   To empower graduates with practical AI-driven skills, innovation mindsets, and business acumen, 
-                  ensuring seamless entry into both regional and international workforce.
+                  ensuring seamless entry into both regional and international workforce and leading Egypt's technological future.
                 </p>
               </div>
               <div className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all group">
@@ -86,7 +84,7 @@ export default function AboutPage() {
                 <h3 className="text-2xl font-bold text-gray-900 mb-4">AI-Driven Learning</h3>
                 <p className="text-gray-600">
                   Market-leading adoption of AI tools across all programs, preparing students for 
-                  the technology-driven future of work
+                  the technology-driven future of work and enhancing productivity.
                 </p>
               </div>
               
@@ -97,7 +95,7 @@ export default function AboutPage() {
                 <h3 className="text-2xl font-bold text-gray-900 mb-4">Hands-On Experience</h3>
                 <p className="text-gray-600">
                   60% practical training through industry projects, internships, and state-of-the-art 
-                  labs with real-world applications
+                  labs with real-world applications, ensuring immediate job readiness.
                 </p>
               </div>
               
@@ -108,7 +106,7 @@ export default function AboutPage() {
                 <h3 className="text-2xl font-bold text-gray-900 mb-4">Industry Alignment</h3>
                 <p className="text-gray-600">
                   100+ partnerships with leading companies ensuring our curriculum meets current 
-                  and future industry demands
+                  and future industry demands, providing unparalleled career opportunities.
                 </p>
               </div>
             </div>
@@ -120,7 +118,7 @@ export default function AboutPage() {
               <h3 className="text-2xl font-bold mb-4">Accredited Excellence</h3>
               <p className="text-teal-50">
                 Fully accredited by NAQAAE with international recognition, ensuring our degrees 
-                are valued worldwide
+                are valued worldwide and provide a strong foundation for global careers.
               </p>
             </div>
             
@@ -129,7 +127,7 @@ export default function AboutPage() {
               <h3 className="text-2xl font-bold mb-4">Global Perspective</h3>
               <p className="text-purple-50">
                 International faculty, study abroad programs, and global partnerships preparing 
-                students for worldwide careers
+                students for worldwide careers and fostering a diverse learning environment.
               </p>
             </div>
             
@@ -138,7 +136,7 @@ export default function AboutPage() {
               <h3 className="text-2xl font-bold mb-4">Innovation Hub</h3>
               <p className="text-coral-50">
                 Dedicated innovation centers where students transform ideas into market-ready 
-                solutions and startups
+                solutions and startups, supported by mentorship and resources.
               </p>
             </div>
           </div>
@@ -176,8 +174,7 @@ export default function AboutPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl font-bold mb-6">Why Choose SUT Programs?</h2>
           <p className="text-xl mb-8 opacity-90">
-            Join Egypt's first polytechnic university and experience education that bridges 
-            the gap between classroom learning and industry success
+            Compared to other private universities in Egypt, SUT uniquely positions itself as Egypt's first polytechnic university. We emphasize a hands-on, industry-driven education model combining practical training with theoretical studies, underpinned by partnerships with major industrial players. Graduates are equipped to enter the job market immediately, benefiting from extensive part-time or freelance work opportunities during their studies. With more than 19 specialized programs, advanced facilities like IoT labs, and an educational model aligned with global standards, SUT provides a distinctive edge in employability and technical skill development, surpassing many traditional private universities in Egypt.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link to="/admissions" className="bg-white text-teal-600 hover:bg-gray-100 px-10 py-4 rounded-full font-semibold transition-all transform hover:scale-105 shadow-lg">

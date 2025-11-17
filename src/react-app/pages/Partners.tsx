@@ -6,6 +6,30 @@ import { Link } from 'react-router';
 
 const industryPartners = [
   {
+    name: 'Capgemini Egypt',
+    logo: 'https://images.unsplash.com/photo-1599305445671-ac291c95aaa9?w=400&q=80', // Placeholder
+    description: 'Strategic partner focusing on practical training and technology workshops.',
+    partnership: 'Practical Training & Workshops'
+  },
+  {
+    name: 'ExxonMobil Egypt',
+    logo: 'https://images.unsplash.com/photo-1620288627223-53302f4e8c74?w=400&q=80', // Placeholder
+    description: 'Collaborating on state-of-the-art labs and internship programs.',
+    partnership: 'Lab Sponsorship & Internships'
+  },
+  {
+    name: 'Afreximbank',
+    logo: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=400&q=80', // Placeholder
+    description: 'Partnership targeting skills for intra-African trade and sustainable development goals.',
+    partnership: 'Sustainable Development Initiatives'
+  },
+  {
+    name: 'International Academy for Research and Advanced Studies (IARS)',
+    logo: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&q=80', // Placeholder
+    description: 'Collaboration to enhance research and advanced studies.',
+    partnership: 'Research & Advanced Studies'
+  },
+  {
     name: 'TechCorp Global',
     logo: 'https://images.unsplash.com/photo-1599305445671-ac291c95aaa9?w=400&q=80',
     description: 'Leading technology company providing internships and research collaboration',
@@ -45,6 +69,11 @@ const industryPartners = [
 
 const academicPartners = [
   {
+    name: 'Amity University, Dubai',
+    country: 'UAE',
+    programs: 'Internationally aligned curriculum, expanded educational opportunities, collaborative programs, student exchange'
+  },
+  {
     name: 'Massachusetts Institute of Technology',
     country: 'United States',
     programs: 'Student Exchange, Research Collaboration'
@@ -73,11 +102,6 @@ const academicPartners = [
     name: 'University of Toronto',
     country: 'Canada',
     programs: 'AI Research, Student Mobility'
-  },
-  {
-    name: 'Amity University, Dubai',
-    country: 'UAE',
-    programs: 'Collaborative Programs, Student Exchange'
   }
 ];
 
@@ -87,7 +111,7 @@ export default function PartnersPage() {
       <Header />
       <PageHeader 
         title="Partnerships"
-        subtitle="Collaborating with industry and academia to drive innovation"
+        subtitle="Collaborating with industry and academia to drive innovation and global impact"
         backgroundImage="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1600&q=80"
       />
       
@@ -130,8 +154,9 @@ export default function PartnersPage() {
           <div className="mb-20">
             <h2 className="text-4xl font-bold text-gray-900 mb-4 text-center">Industry Partners</h2>
             <p className="text-lg text-gray-600 text-center mb-12 max-w-3xl mx-auto">
-              We collaborate with leading companies to provide students with real-world experience 
-              and cutting-edge research opportunities.
+              We collaborate with leading companies like Capgemini Egypt, ExxonMobil Egypt, Afreximbank, and IARS 
+              to provide students with practical training, cutting-edge research, and real-world experience 
+              aligned with modern industry demands.
             </p>
             
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -162,8 +187,9 @@ export default function PartnersPage() {
           <div className="mb-20">
             <h2 className="text-4xl font-bold text-gray-900 mb-4 text-center">Academic Partners</h2>
             <p className="text-lg text-gray-600 text-center mb-12 max-w-3xl mx-auto">
-              Our global network of university partnerships enables student exchange, joint research, 
-              and collaborative degree programs, notably with Amity University, Dubai.
+              Our global network of university partnerships, notably with Amity University, Dubai, 
+              enables student exchange, joint research, and collaborative degree programs, ensuring 
+              internationally aligned curriculum and expanded educational opportunities.
             </p>
             
             <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
@@ -198,7 +224,7 @@ export default function PartnersPage() {
           <h2 className="text-4xl font-bold mb-6">Become a Partner</h2>
           <p className="text-xl mb-8 opacity-90">
             Interested in partnering with SUT? We welcome collaboration opportunities 
-            with industry leaders and academic institutions worldwide.
+            with industry leaders and academic institutions worldwide to drive innovation and growth.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link to="/contact" className="bg-white text-teal-600 hover:bg-gray-100 px-8 py-3 rounded-full font-semibold transition-all transform hover:scale-105 shadow-lg">

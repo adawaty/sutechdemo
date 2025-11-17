@@ -55,8 +55,8 @@ export default function AcademicProgramsOverview() {
             Our Academic Programs
           </h2>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            Explore our diverse range of engineering and technology programs designed for the future, 
-            integrating AI-driven learning and practical experience.
+            Explore our diverse range of over 19 specialized engineering and technology programs designed for the future, 
+            integrating AI-driven learning and extensive practical experience in advanced facilities like IoT labs.
           </p>
         </div>
 

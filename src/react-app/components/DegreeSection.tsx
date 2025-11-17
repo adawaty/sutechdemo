@@ -71,31 +71,31 @@ export default function DegreeSection() {
                   <li className="flex items-start space-x-3">
                     <div className="w-2 h-2 bg-teal-400 rounded-full mt-2 flex-shrink-0"></div>
                     <span className="text-white/90">
-                      <strong className="text-white">Industry-Designed Curriculum:</strong> Developed with input from 100+ leading companies
+                      <strong className="text-white">Industry-Designed Curriculum:</strong> Developed with input from 100+ leading companies, ensuring business-relevant skills.
                     </span>
                   </li>
                   <li className="flex items-start space-x-3">
                     <div className="w-2 h-2 bg-purple-400 rounded-full mt-2 flex-shrink-0"></div>
                     <span className="text-white/90">
-                      <strong className="text-white">AI-First Approach:</strong> Every student learns to leverage AI tools from day one
+                      <strong className="text-white">AI-First Approach:</strong> Every student learns to leverage AI tools from day one, enhancing productivity and innovation.
                     </span>
                   </li>
                   <li className="flex items-start space-x-3">
                     <div className="w-2 h-2 bg-teal-400 rounded-full mt-2 flex-shrink-0"></div>
                     <span className="text-white/90">
-                      <strong className="text-white">Real Projects:</strong> Work on actual industry challenges, not just case studies
+                      <strong className="text-white">Real Projects:</strong> Work on actual industry challenges, not just case studies, gaining invaluable practical experience.
                     </span>
                   </li>
                   <li className="flex items-start space-x-3">
                     <div className="w-2 h-2 bg-purple-400 rounded-full mt-2 flex-shrink-0"></div>
                     <span className="text-white/90">
-                      <strong className="text-white">International Standards:</strong> Faculty trained globally, curriculum benchmarked internationally
+                      <strong className="text-white">International Standards:</strong> Faculty trained globally, curriculum benchmarked internationally for world-class education.
                     </span>
                   </li>
                   <li className="flex items-start space-x-3">
                     <div className="w-2 h-2 bg-teal-400 rounded-full mt-2 flex-shrink-0"></div>
                     <span className="text-white/90">
-                      <strong className="text-white">Guaranteed Internships:</strong> Every student completes industry internships before graduation
+                      <strong className="text-white">Guaranteed Internships:</strong> Every student completes industry internships before graduation, ensuring job readiness.
                     </span>
                   </li>
                 </ul>
