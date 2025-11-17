@@ -3,15 +3,7 @@ import Footer from '@/react-app/components/Footer';
 import PageHeader from '@/react-app/components/PageHeader';
 import { Users, Trophy, Music, Heart, BookOpen, Coffee, Activity } from 'lucide-react';
 import { Link } from 'react-router';
-import campusLifeEventsImage from '@/react-app/assets/unnamed(563).png'; // Existing image import for events
-
-// New image imports for facilities
-import libraryImage from '@/react-app/assets/unnamed(507).png'; // Suitable for library/study area
-import sportsComplexImage from '@/react-app/assets/unnamed(095).png'; // Suitable for sports/student activity
-import studentCenterImage from '@/react-app/assets/unnamed(097).png'; // Suitable for student gathering/collaboration
-import healthWellnessImage from '@/react-app/assets/unnamed(565).png'; // Suitable for individual focus/wellness
-import dormitoriesImage from '@/react-app/assets/unnamed(286).png'; // Suitable for modern building/housing
-import auditoriumImage from '@/react-app/assets/unnamed(605).png'; // Suitable for lecture hall/event
+import campusLifeEventsImage from '@/react-app/assets/unnamed(563).png'; // New image import
 
 const clubs = [
   { name: 'Robotics Club', category: 'Technical', members: '120+' },
@@ -23,10 +15,7 @@ const clubs = [
   { name: 'Dance Team', category: 'Cultural', members: '70+' },
   { name: 'Entrepreneurship Cell', category: 'Professional', members: '100+' },
   { name: 'Environmental Club', category: 'Social', members: '85+' },
-  { name: 'Literary Society',
-    category: 'Cultural',
-    members: '65+'
-  },
+  { name: 'Literary Society', category: 'Cultural', members: '65+' },
   { name: 'Sports Committee', category: 'Sports', members: '180+' },
   { name: 'Debate Club', category: 'Academic', members: '75+' }
 ];
@@ -36,37 +25,37 @@ const facilities = [
     icon: BookOpen,
     name: 'Modern Library',
     description: '100,000+ books, digital resources, and 24/7 study spaces',
-    image: libraryImage // Using new local image
+    image: 'https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=800&q=80'
   },
   {
     icon: Trophy,
     name: 'Sports Complex',
     description: 'Olympic-size pool, basketball courts, gym, and athletic facilities',
-    image: sportsComplexImage // Using new local image
+    image: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80'
   },
   {
     icon: Coffee,
     name: 'Student Center',
     description: 'Cafeterias, lounges, and collaborative spaces for student activities',
-    image: studentCenterImage // Using new local image
+    image: 'https://images.unsplash.com/photo-1567521464027-f127ff144326?w=800&q=80'
   },
   {
     icon: Heart,
     name: 'Health & Wellness',
     description: 'Medical center, counseling services, and fitness programs',
-    image: healthWellnessImage // Using new local image
+    image: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&q=80'
   },
   {
     icon: Users,
     name: 'Dormitories',
     description: 'Modern on-campus housing with study rooms and common areas',
-    image: dormitoriesImage // Using new local image
+    image: 'https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=800&q=80'
   },
   {
     icon: Music,
     name: 'Auditorium',
     description: '1,000-seat venue for concerts, lectures, and cultural events',
-    image: auditoriumImage // Using new local image
+    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80'
   }
 ];
 
