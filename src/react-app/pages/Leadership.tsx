@@ -3,12 +3,17 @@ import Footer from '@/react-app/components/Footer';
 import PageHeader from '@/react-app/components/PageHeader';
 import TeamMemberCard from '@/react-app/components/TeamMemberCard';
 
+// Import local images
+import hananImage from '@/react-app/assets/hanan.jpg';
+import ahmedImage from '@/react-app/assets/ahmed.jpg';
+import shimaeImage from '@/react-app/assets/shimae.jpg';
+
 const leaders = [
   {
     name: 'Ms. Hanan ElRihany',
     title: 'CEO of Elsewedy Edtech',
     bio: 'Ms. ElRihany leads Elsewedy Edtech with a vision to transform education through innovative technology and strategic partnerships, driving the university towards global recognition.',
-    image: 'https://mocha-cdn.com/019a915a-43ad-79d8-862b-c0b82303a1b2/hanan.jpg',
+    image: hananImage,
     email: 'h.elrihany@sut.edu.eg',
     qualifications: [
       'MBA, Harvard Business School',
@@ -24,7 +29,7 @@ const leaders = [
     name: 'Prof. Ahmed Hassan',
     title: 'President',
     bio: 'Professor Hassan brings extensive academic and leadership experience, guiding the university\'s academic excellence and strategic growth as its President.',
-    image: 'https://mocha-cdn.com/019a915a-43ad-79d8-862b-c0b82303a1b2/ahmed.jpg',
+    image: ahmedImage,
     email: 'a.hassan@sut.edu.eg',
     qualifications: [
       'Ph.D. in Engineering, University of Cambridge',
@@ -41,7 +46,7 @@ const leaders = [
     name: 'Ms. Shimae Khamis',
     title: 'Secretary General',
     bio: 'Ms. Khamis oversees the administrative and operational functions of the university, ensuring smooth and efficient processes across all departments.',
-    image: 'https://mocha-cdn.com/019a915a-43ad-79d8-862b-c0b82303a1b2/shimae.jpg',
+    image: shimaeImage,
     email: 's.khamis@sut.edu.eg',
     qualifications: [
       'M.A. in Public Administration',
