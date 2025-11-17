@@ -3,7 +3,6 @@ import Footer from '@/react-app/components/Footer';
 import PageHeader from '@/react-app/components/PageHeader';
 import { Building2, Globe, Handshake, TrendingUp } from 'lucide-react';
 import { Link } from 'react-router';
-import { useTranslation } from 'react-i18next';
 
 const industryPartners = [
   {
@@ -107,13 +106,12 @@ const academicPartners = [
 ];
 
 export default function PartnersPage() {
-  const { t } = useTranslation();
   return (
     <div className="min-h-screen bg-gray-50">
       <Header />
       <PageHeader 
-        titleKey="pageHeader.partnerships.title"
-        subtitleKey="pageHeader.partnerships.subtitle"
+        title="Partnerships"
+        subtitle="Collaborating with industry and academia to drive innovation and global impact"
         backgroundImage="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1600&q=80"
       />
       
@@ -125,7 +123,7 @@ export default function PartnersPage() {
                 <Building2 className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-3xl font-bold text-gray-900 mb-2">50+</h3>
-              <p className="text-gray-600">{t('strategicPartnershipsSection.activePartners')}</p>
+              <p className="text-gray-600">Industry Partners</p>
             </div>
             
             <div className="text-center p-6 bg-white rounded-2xl shadow-lg">
@@ -133,7 +131,7 @@ export default function PartnersPage() {
                 <Globe className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-3xl font-bold text-gray-900 mb-2">30+</h3>
-              <p className="text-gray-600">{t('strategicPartnershipsSection.countries')}</p>
+              <p className="text-gray-600">Global Universities</p>
             </div>
             
             <div className="text-center p-6 bg-white rounded-2xl shadow-lg">
@@ -141,7 +139,7 @@ export default function PartnersPage() {
                 <Handshake className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-3xl font-bold text-gray-900 mb-2">200+</h3>
-              <p className="text-gray-600">{t('strategicPartnershipsSection.collaborations')}</p>
+              <p className="text-gray-600">Active Collaborations</p>
             </div>
             
             <div className="text-center p-6 bg-white rounded-2xl shadow-lg">
@@ -149,14 +147,16 @@ export default function PartnersPage() {
                 <TrendingUp className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-3xl font-bold text-gray-900 mb-2">$15M+</h3>
-              <p className="text-gray-600">{t('strategicPartnershipsSection.jointProjectsValue')}</p>
+              <p className="text-gray-600">Joint Projects Value</p>
             </div>
           </div>
           
           <div className="mb-20">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4 text-center">{t('partnersPage.industryPartnersTitle')}</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-4 text-center">Industry Partners</h2>
             <p className="text-lg text-gray-600 text-center mb-12 max-w-3xl mx-auto">
-              {t('partnersPage.industryPartnersSubtitle')}
+              We collaborate with leading companies like Capgemini Egypt, ExxonMobil Egypt, Afreximbank, and IARS 
+              to provide students with practical training, cutting-edge research, and real-world experience 
+              aligned with modern industry demands.
             </p>
             
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -185,18 +185,20 @@ export default function PartnersPage() {
           </div>
           
           <div className="mb-20">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4 text-center">{t('partnersPage.academicPartnersTitle')}</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-4 text-center">Academic Partners</h2>
             <p className="text-lg text-gray-600 text-center mb-12 max-w-3xl mx-auto">
-              {t('partnersPage.academicPartnersSubtitle')}
+              Our global network of university partnerships, notably with Amity University, Dubai, 
+              enables student exchange, joint research, and collaborative degree programs, ensuring 
+              internationally aligned curriculum and expanded educational opportunities.
             </p>
             
             <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
               <table className="w-full">
                 <thead className="bg-gradient-to-r from-teal-600 to-purple-600 text-white">
                   <tr>
-                    <th className="px-6 py-4 text-left font-semibold">{t('partnersPage.academicPartners.tableHeader.university')}</th>
-                    <th className="px-6 py-4 text-left font-semibold">{t('partnersPage.academicPartners.tableHeader.country')}</th>
-                    <th className="px-6 py-4 text-left font-semibold">{t('partnersPage.academicPartners.tableHeader.collaborationPrograms')}</th>
+                    <th className="px-6 py-4 text-left font-semibold">University</th>
+                    <th className="px-6 py-4 text-left font-semibold">Country</th>
+                    <th className="px-6 py-4 text-left font-semibold">Collaboration Programs</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -219,16 +221,17 @@ export default function PartnersPage() {
       
       <section className="py-20 bg-gradient-to-br from-teal-600 to-purple-600 text-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-4xl font-bold mb-6">{t('partnersPage.becomePartnerTitle')}</h2>
+          <h2 className="text-4xl font-bold mb-6">Become a Partner</h2>
           <p className="text-xl mb-8 opacity-90">
-            {t('partnersPage.becomePartnerSubtitle')}
+            Interested in partnering with SUT? We welcome collaboration opportunities 
+            with industry leaders and academic institutions worldwide to drive innovation and growth.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link to="/contact" className="bg-white text-teal-600 hover:bg-gray-100 px-8 py-3 rounded-full font-semibold transition-all transform hover:scale-105 shadow-lg">
-              {t('partnersPage.industryPartnerships')}
+              Industry Partnerships
             </Link>
             <Link to="/contact" className="bg-white/20 hover:bg-white/30 backdrop-blur-sm text-white px-8 py-3 rounded-full font-semibold transition-all transform hover:scale-105">
-              {t('partnersPage.academicCollaborations')}
+              Academic Collaborations
             </Link>
           </div>
         </div>

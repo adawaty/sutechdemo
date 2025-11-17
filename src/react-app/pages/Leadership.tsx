@@ -2,11 +2,10 @@ import Header from '@/react-app/components/Header';
 import Footer from '@/react-app/components/Footer';
 import PageHeader from '@/react-app/components/PageHeader';
 import TeamMemberCard from '@/react-app/components/TeamMemberCard';
-import { useTranslation } from 'react-i18next';
 
 // Import local images
 import hananImage from '@/react-app/assets/hanan.jpg';
-import ahmedImage from '@/react-app/assets/ahmed.jpg'; 
+import ahmedImage from '@/react-app/assets/ahmed.jpg'; // Corrected path
 import shimaeImage from '@/react-app/assets/shimae.jpg';
 
 const leaders = [
@@ -109,13 +108,12 @@ const leaders = [
 ];
 
 export default function LeadershipPage() {
-  const { t } = useTranslation();
   return (
     <div className="min-h-screen bg-gray-50">
       <Header />
       <PageHeader 
-        titleKey="pageHeader.leadershipTeam.title"
-        subtitleKey="pageHeader.leadershipTeam.subtitle"
+        title="Leadership Team"
+        subtitle="Meet the visionaries driving SUT's excellence and innovation"
         backgroundImage="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1600&q=80"
       />
       
@@ -123,7 +121,9 @@ export default function LeadershipPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              {t('leadershipPage.introText')}
+              Our leadership team brings together decades of experience in academia, research, and industry. 
+              They are committed to advancing SUT's mission of delivering world-class polytechnic education 
+              and fostering innovation that shapes the future.
             </p>
           </div>
           

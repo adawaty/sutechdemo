@@ -2,7 +2,6 @@ import Header from '@/react-app/components/Header';
 import Footer from '@/react-app/components/Footer';
 import PageHeader from '@/react-app/components/PageHeader';
 import TeamMemberCard from '@/react-app/components/TeamMemberCard';
-import { useTranslation } from 'react-i18next';
 
 const academicTeam = [
   {
@@ -170,13 +169,12 @@ const academicTeam = [
 ];
 
 export default function AcademicTeamPage() {
-  const { t } = useTranslation();
   return (
     <div className="min-h-screen bg-gray-50">
       <Header />
       <PageHeader 
-        titleKey="pageHeader.academicTeam.title"
-        subtitleKey="pageHeader.academicTeam.subtitle"
+        title="Academic Team"
+        subtitle="World-class faculty advancing knowledge and innovation"
         backgroundImage="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1600&q=80"
       />
       
@@ -184,7 +182,9 @@ export default function AcademicTeamPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              {t('academicTeamPage.introText')}
+              Our distinguished faculty members are leaders in their fields, combining deep academic expertise 
+              with practical industry experience. They are dedicated to nurturing the next generation of 
+              engineers and technologists through innovative teaching and groundbreaking research.
             </p>
           </div>
           
@@ -200,12 +200,12 @@ export default function AcademicTeamPage() {
       
       <section className="py-20 bg-gradient-to-br from-teal-50 to-purple-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-4xl font-bold text-gray-900 mb-6">{t('academicTeamPage.joinFacultyTitle')}</h2>
+          <h2 className="text-4xl font-bold text-gray-900 mb-6">Join Our Faculty</h2>
           <p className="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
-            {t('academicTeamPage.joinFacultySubtitle')}
+            We're always looking for exceptional educators and researchers to join our team
           </p>
           <button className="bg-gradient-to-r from-teal-600 to-teal-700 hover:from-teal-700 hover:to-teal-800 text-white px-8 py-3 rounded-full font-semibold transition-all transform hover:scale-105 shadow-lg">
-            {t('academicTeamPage.viewOpenPositions')}
+            View Open Positions
           </button>
         </div>
       </section>

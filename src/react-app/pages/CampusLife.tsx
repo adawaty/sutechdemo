@@ -3,79 +3,80 @@ import Footer from '@/react-app/components/Footer';
 import PageHeader from '@/react-app/components/PageHeader';
 import { Users, Trophy, Music, Heart, BookOpen, Coffee, Activity } from 'lucide-react';
 import { Link } from 'react-router';
-import { useTranslation } from 'react-i18next';
 
 const clubs = [
-  { nameKey: 'campusLifePage.roboticsClub.name', categoryKey: 'campusLifePage.roboticsClub.category', membersKey: 'campusLifePage.roboticsClub.members' },
-  { nameKey: 'campusLifePage.aiMlSociety.name', categoryKey: 'campusLifePage.aiMlSociety.category', membersKey: 'campusLifePage.aiMlSociety.members' },
-  { nameKey: 'campusLifePage.codingClub.name', categoryKey: 'campusLifePage.codingClub.category', membersKey: 'campusLifePage.codingClub.members' },
-  { nameKey: 'campusLifePage.dramaSociety.name', categoryKey: 'campusLifePage.dramaSociety.category', membersKey: 'campusLifePage.dramaSociety.members' },
-  { nameKey: 'campusLifePage.musicBand.name', categoryKey: 'campusLifePage.musicBand.category', membersKey: 'campusLifePage.musicBand.members' },
-  { nameKey: 'campusLifePage.photographyClub.name', categoryKey: 'campusLifePage.photographyClub.category', membersKey: 'campusLifePage.photographyClub.members' },
-  { nameKey: 'campusLifePage.danceTeam.name', categoryKey: 'campusLifePage.danceTeam.category', membersKey: 'campusLifePage.danceTeam.members' },
-  { nameKey: 'campusLifePage.entrepreneurshipCell.name', categoryKey: 'campusLifePage.entrepreneurshipCell.category', membersKey: 'campusLifePage.entrepreneurshipCell.members' },
-  { nameKey: 'campusLifePage.environmentalClub.name', categoryKey: 'campusLifePage.environmentalClub.category', membersKey: 'campusLifePage.environmentalClub.members' },
-  { nameKey: 'campusLifePage.literarySociety.name', categoryKey: 'campusLifePage.literarySociety.category', membersKey: 'campusLifePage.literarySociety.members' },
-  { nameKey: 'campusLifePage.sportsCommittee.name', categoryKey: 'campusLifePage.sportsCommittee.category', membersKey: 'campusLifePage.sportsCommittee.members' },
-  { nameKey: 'campusLifePage.debateClub.name', categoryKey: 'campusLifePage.debateClub.category', membersKey: 'campusLifePage.debateClub.members' }
+  { name: 'Robotics Club', category: 'Technical', members: '120+' },
+  { name: 'AI & ML Society', category: 'Technical', members: '150+' },
+  { name: 'Coding Club', category: 'Technical', members: '200+' },
+  { name: 'Drama Society', category: 'Cultural', members: '80+' },
+  { name: 'Music Band', category: 'Cultural', members: '60+' },
+  { name: 'Photography Club', category: 'Arts', members: '90+' },
+  { name: 'Dance Team', category: 'Cultural', members: '70+' },
+  { name: 'Entrepreneurship Cell', category: 'Professional', members: '100+' },
+  { name: 'Environmental Club', category: 'Social', members: '85+' },
+  { name: 'Literary Society', category: 'Cultural', members: '65+' },
+  { name: 'Sports Committee', category: 'Sports', members: '180+' },
+  { name: 'Debate Club', category: 'Academic', members: '75+' }
 ];
 
 const facilities = [
   {
     icon: BookOpen,
-    nameKey: 'campusLifePage.modernLibrary.name',
-    descriptionKey: 'campusLifePage.modernLibrary.description',
+    name: 'Modern Library',
+    description: '100,000+ books, digital resources, and 24/7 study spaces',
     image: 'https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=800&q=80'
   },
   {
     icon: Trophy,
-    nameKey: 'campusLifePage.sportsComplex.name',
-    descriptionKey: 'campusLifePage.sportsComplex.description',
+    name: 'Sports Complex',
+    description: 'Olympic-size pool, basketball courts, gym, and athletic facilities',
     image: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80'
   },
   {
     icon: Coffee,
-    nameKey: 'campusLifePage.studentCenter.name',
-    descriptionKey: 'campusLifePage.studentCenter.description',
+    name: 'Student Center',
+    description: 'Cafeterias, lounges, and collaborative spaces for student activities',
     image: 'https://images.unsplash.com/photo-1567521464027-f127ff144326?w=800&q=80'
   },
   {
     icon: Heart,
-    nameKey: 'campusLifePage.healthWellness.name',
-    descriptionKey: 'campusLifePage.healthWellness.description',
+    name: 'Health & Wellness',
+    description: 'Medical center, counseling services, and fitness programs',
     image: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&q=80'
   },
   {
     icon: Users,
-    nameKey: 'campusLifePage.dormitories.name',
-    descriptionKey: 'campusLifePage.dormitories.description',
+    name: 'Dormitories',
+    description: 'Modern on-campus housing with study rooms and common areas',
     image: 'https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=800&q=80'
   },
   {
     icon: Music,
-    nameKey: 'campusLifePage.auditorium.name',
-    descriptionKey: 'campusLifePage.auditorium.description',
+    name: 'Auditorium',
+    description: '1,000-seat venue for concerts, lectures, and cultural events',
     image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80'
   }
 ];
 
 export default function CampusLifePage() {
-  const { t } = useTranslation();
   return (
     <div className="min-h-screen bg-gray-50">
       <Header />
       <PageHeader 
-        titleKey="pageHeader.campusLife.title"
-        subtitleKey="pageHeader.campusLife.subtitle"
+        title="Campus Life"
+        subtitle="A vibrant community where learning meets living"
         backgroundImage="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1600&q=80"
       />
       
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">{t('campusLifePage.experienceSUTLifeTitle')}</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">Experience SUT Life</h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              {t('campusLifePage.experienceSUTLifeSubtitle')}
+              Beyond academics, SUT offers a rich campus experience with diverse activities, 
+              state-of-the-art facilities, and a supportive community that fosters personal growth. 
+              The campus houses modern academic buildings, labs, innovation and entrepreneurship centers, 
+              sports fields, and recreational spaces designed for collaborative learning and personal growth.
             </p>
           </div>
           
@@ -88,7 +89,7 @@ export default function CampusLifePage() {
                 <div className="h-48 overflow-hidden">
                   <img 
                     src={facility.image}
-                    alt={t(facility.nameKey)}
+                    alt={facility.name}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                 </div>
@@ -96,17 +97,19 @@ export default function CampusLifePage() {
                   <div className="inline-flex items-center justify-center w-12 h-12 bg-gradient-to-br from-teal-500 to-teal-600 rounded-full mb-4">
                     <facility.icon className="w-6 h-6 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold text-gray-900 mb-2">{t(facility.nameKey)}</h3>
-                  <p className="text-gray-600">{t(facility.descriptionKey)}</p>
+                  <h3 className="text-xl font-bold text-gray-900 mb-2">{facility.name}</h3>
+                  <p className="text-gray-600">{facility.description}</p>
                 </div>
               </div>
             ))}
           </div>
           
           <div className="bg-gradient-to-br from-teal-50 to-purple-50 rounded-2xl p-12 mb-20">
-            <h2 className="text-4xl font-bold text-gray-900 mb-8 text-center">{t('campusLifePage.studentClubsOrganizationsTitle')}</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-8 text-center">Student Clubs & Organizations</h2>
             <p className="text-lg text-gray-600 text-center mb-12 max-w-3xl mx-auto">
-              {t('campusLifePage.studentClubsOrganizationsSubtitle')}
+              Join one of our 50+ student clubs and organizations to pursue your passions, 
+              develop leadership skills, and build lasting friendships. Sports and extracurriculars are integral, 
+              with clubs, organizations, and events fostering a vibrant university community.
             </p>
             
             <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
@@ -115,9 +118,9 @@ export default function CampusLifePage() {
                   key={index}
                   className="bg-white p-6 rounded-xl shadow hover:shadow-lg transition-all"
                 >
-                  <h3 className="font-bold text-gray-900 mb-1">{t(club.nameKey)}</h3>
-                  <p className="text-sm text-teal-600 mb-2">{t(club.categoryKey)}</p>
-                  <p className="text-sm text-gray-600">{t(club.membersKey)}</p>
+                  <h3 className="font-bold text-gray-900 mb-1">{club.name}</h3>
+                  <p className="text-sm text-teal-600 mb-2">{club.category}</p>
+                  <p className="text-sm text-gray-600">{club.members} members</p>
                 </div>
               ))}
             </div>
@@ -125,37 +128,38 @@ export default function CampusLifePage() {
           
           <div className="grid md:grid-cols-2 gap-12 items-center mb-20">
             <div>
-              <h2 className="text-4xl font-bold text-gray-900 mb-6">{t('campusLifePage.culturalEventsActivitiesTitle')}</h2>
+              <h2 className="text-4xl font-bold text-gray-900 mb-6">Cultural Events & Activities</h2>
               <p className="text-lg text-gray-600 mb-6">
-                {t('campusLifePage.culturalEventsActivitiesSubtitle')}
+                SUT's calendar is filled with exciting cultural events, technical festivals, 
+                sports competitions, and guest lectures throughout the year.
               </p>
               <ul className="space-y-4">
                 <li className="flex items-start space-x-3">
                   <Activity className="w-6 h-6 text-teal-600 flex-shrink-0 mt-1" />
                   <div>
-                    <p className="font-semibold text-gray-900">{t('campusLifePage.techFest.name')}</p>
-                    <p className="text-gray-600">{t('campusLifePage.techFest.description')}</p>
+                    <p className="font-semibold text-gray-900">TechFest</p>
+                    <p className="text-gray-600">Annual technical symposium with competitions and workshops</p>
                   </div>
                 </li>
                 <li className="flex items-start space-x-3">
                   <Activity className="w-6 h-6 text-purple-600 flex-shrink-0 mt-1" />
                   <div>
-                    <p className="font-semibold text-gray-900">{t('campusLifePage.culturalFest.name')}</p>
-                    <p className="text-gray-600">{t('campusLifePage.culturalFest.description')}</p>
+                    <p className="font-semibold text-gray-900">Cultural Fest</p>
+                    <p className="text-gray-600">Showcase of music, dance, drama, and arts</p>
                   </div>
                 </li>
                 <li className="flex items-start space-x-3">
                   <Activity className="w-6 h-6 text-coral-600 flex-shrink-0 mt-1" />
                   <div>
-                    <p className="font-semibold text-gray-900">{t('campusLifePage.sportsWeek.name')}</p>
-                    <p className="text-gray-600">{t('campusLifePage.sportsWeek.description')}</p>
+                    <p className="font-semibold text-gray-900">Sports Week</p>
+                    <p className="text-gray-600">Inter-department tournaments and athletic competitions</p>
                   </div>
                 </li>
                 <li className="flex items-start space-x-3">
                   <Activity className="w-6 h-6 text-blue-600 flex-shrink-0 mt-1" />
                   <div>
-                    <p className="font-semibold text-gray-900">{t('campusLifePage.industryTalks.name')}</p>
-                    <p className="text-gray-600">{t('campusLifePage.industryTalks.description')}</p>
+                    <p className="font-semibold text-gray-900">Industry Talks</p>
+                    <p className="text-gray-600">Guest lectures from industry leaders and innovators</p>
                   </div>
                 </li>
               </ul>
@@ -174,12 +178,13 @@ export default function CampusLifePage() {
       
       <section className="py-20 bg-gradient-to-br from-teal-600 to-purple-600 text-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-4xl font-bold mb-6">{t('campusLifePage.bePartOfCommunityTitle')}</h2>
+          <h2 className="text-4xl font-bold mb-6">Be Part of Our Community</h2>
           <p className="text-xl mb-8 opacity-90">
-            {t('campusLifePage.bePartOfCommunitySubtitle')}
+            Join a diverse and inclusive community of students, faculty, and staff 
+            committed to excellence, innovation, and personal growth.
           </p>
           <Link to="/contact" className="bg-white text-teal-600 hover:bg-gray-100 px-10 py-4 rounded-full font-semibold transition-all transform hover:scale-105 shadow-lg">
-            {t('admissionsPage.scheduleCampusVisit')}
+            Schedule a Campus Visit
           </Link>
         </div>
       </section>

@@ -1,14 +1,10 @@
-import { useTranslation } from 'react-i18next';
-
 interface PageHeaderProps {
-  titleKey: string;
-  subtitleKey: string;
+  title: string;
+  subtitle: string;
   backgroundImage?: string;
 }
 
-export default function PageHeader({ titleKey, subtitleKey, backgroundImage }: PageHeaderProps) {
-  const { t } = useTranslation();
-
+export default function PageHeader({ title, subtitle, backgroundImage }: PageHeaderProps) {
   return (
     <div className="relative h-96 flex items-center justify-center mt-16 overflow-hidden">
       <div 
@@ -24,10 +20,10 @@ export default function PageHeader({ titleKey, subtitleKey, backgroundImage }: P
       
       <div className="relative z-10 text-center px-4 max-w-4xl animate-fade-in">
         <h1 className="text-5xl md:text-6xl font-bold text-white mb-4">
-          {t(titleKey)}
+          {title}
         </h1>
         <p className="text-xl md:text-2xl text-white/90">
-          {t(subtitleKey)}
+          {subtitle}
         </p>
       </div>
     </div>

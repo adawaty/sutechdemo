@@ -3,10 +3,8 @@ import Header from '@/react-app/components/Header';
 import Footer from '@/react-app/components/Footer';
 import PageHeader from '@/react-app/components/PageHeader';
 import { Mail, Phone, MapPin, Clock } from 'lucide-react';
-import { useTranslation } from 'react-i18next';
 
 export default function ContactPage() {
-  const { t } = useTranslation();
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -18,7 +16,7 @@ export default function ContactPage() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     console.log('Form submitted:', formData);
-    alert(t('brochureForm.thankYouMessage')); // Reusing a generic thank you message
+    alert('Thank you for your message. We will get back to you soon!');
     setFormData({ name: '', email: '', phone: '', subject: '', message: '' });
   };
 
@@ -26,8 +24,8 @@ export default function ContactPage() {
     <div className="min-h-screen bg-gray-50">
       <Header />
       <PageHeader 
-        titleKey="pageHeader.contactUs.title"
-        subtitleKey="pageHeader.contactUs.subtitle"
+        title="Contact Us"
+        subtitle="Get in touch with our team"
         backgroundImage="https://images.unsplash.com/photo-1423666639041-f56000c27a9a?w=1600&q=80"
       />
       
@@ -35,15 +33,16 @@ export default function ContactPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-2 gap-12 mb-20">
             <div>
-              <h2 className="text-3xl font-bold text-gray-900 mb-6">{t('contactPage.sendMessageTitle')}</h2>
+              <h2 className="text-3xl font-bold text-gray-900 mb-6">Send Us a Message</h2>
               <p className="text-gray-600 mb-8">
-                {t('contactPage.sendMessageSubtitle')}
+                Have questions about admissions, programs, or campus life? Fill out the form 
+                and our team will respond within 24 hours.
               </p>
               
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div>
                   <label className="block text-sm font-semibold text-gray-700 mb-2">
-                    {t('contactPage.fullName')}
+                    Full Name *
                   </label>
                   <input
                     type="text"
@@ -56,7 +55,7 @@ export default function ContactPage() {
                 
                 <div>
                   <label className="block text-sm font-semibold text-gray-700 mb-2">
-                    {t('contactPage.emailAddress')}
+                    Email Address *
                   </label>
                   <input
                     type="email"
@@ -69,7 +68,7 @@ export default function ContactPage() {
                 
                 <div>
                   <label className="block text-sm font-semibold text-gray-700 mb-2">
-                    {t('contactPage.phoneNumber')}
+                    Phone Number
                   </label>
                   <input
                     type="tel"
@@ -81,7 +80,7 @@ export default function ContactPage() {
                 
                 <div>
                   <label className="block text-sm font-semibold text-gray-700 mb-2">
-                    {t('contactPage.subject')}
+                    Subject *
                   </label>
                   <select
                     value={formData.subject}
@@ -89,19 +88,19 @@ export default function ContactPage() {
                     className="w-full px-4 py-3 rounded-lg border-2 border-gray-200 focus:border-teal-500 focus:outline-none transition-colors"
                     required
                   >
-                    <option value="">{t('contactPage.selectSubject')}</option>
-                    <option value="admissions">{t('contactPage.admissionsInquiry')}</option>
-                    <option value="programs">{t('contactPage.academicPrograms')}</option>
-                    <option value="research">{t('contactPage.researchOpportunities')}</option>
-                    <option value="partnerships">{t('contactPage.partnerships')}</option>
-                    <option value="campus">{t('contactPage.campusVisit')}</option>
-                    <option value="other">{t('contactPage.other')}</option>
+                    <option value="">Select a subject</option>
+                    <option value="admissions">Admissions Inquiry</option>
+                    <option value="programs">Academic Programs</option>
+                    <option value="research">Research Opportunities</option>
+                    <option value="partnerships">Partnerships</option>
+                    <option value="campus">Campus Visit</option>
+                    <option value="other">Other</option>
                   </select>
                 </div>
                 
                 <div>
                   <label className="block text-sm font-semibold text-gray-700 mb-2">
-                    {t('contactPage.message')}
+                    Message *
                   </label>
                   <textarea
                     value={formData.message}
@@ -116,13 +115,13 @@ export default function ContactPage() {
                   type="submit"
                   className="w-full bg-gradient-to-r from-teal-600 to-purple-600 hover:from-teal-700 hover:to-purple-700 text-white px-8 py-4 rounded-full font-semibold transition-all transform hover:scale-105 shadow-lg"
                 >
-                  {t('contactPage.sendMessage')}
+                  Send Message
                 </button>
               </form>
             </div>
             
             <div>
-              <h2 className="text-3xl font-bold text-gray-900 mb-6">{t('contactPage.contactInformationTitle')}</h2>
+              <h2 className="text-3xl font-bold text-gray-900 mb-6">Contact Information</h2>
               
               <div className="space-y-6 mb-10">
                 <div className="flex items-start space-x-4 p-6 bg-white rounded-xl shadow-lg">
@@ -130,9 +129,10 @@ export default function ContactPage() {
                     <MapPin className="w-6 h-6 text-white" />
                   </div>
                   <div>
-                    <h3 className="font-semibold text-gray-900 mb-1">{t('contactPage.addressTitle')}</h3>
-                    <p className="text-gray-600 whitespace-pre-line">
-                      {t('contactPage.addressDetails')}
+                    <h3 className="font-semibold text-gray-900 mb-1">Address</h3>
+                    <p className="text-gray-600">
+                      Elsewedy University of Technology<br />
+                      Badr City, Cairo Governorate, Egypt
                     </p>
                   </div>
                 </div>
@@ -142,9 +142,9 @@ export default function ContactPage() {
                     <Phone className="w-6 h-6 text-white" />
                   </div>
                   <div>
-                    <h3 className="font-semibold text-gray-900 mb-1">{t('contactPage.phoneTitle')}</h3>
+                    <h3 className="font-semibold text-gray-900 mb-1">Phone</h3>
                     <p className="text-gray-600">
-                      {t('contactPage.phoneDetails')}
+                      Main: +20 15 5555 0515
                     </p>
                   </div>
                 </div>
@@ -154,9 +154,10 @@ export default function ContactPage() {
                     <Mail className="w-6 h-6 text-white" />
                   </div>
                   <div>
-                    <h3 className="font-semibold text-gray-900 mb-1">{t('contactPage.emailTitle')}</h3>
-                    <p className="text-gray-600 whitespace-pre-line">
-                      {t('contactPage.emailDetails')}
+                    <h3 className="font-semibold text-gray-900 mb-1">Email</h3>
+                    <p className="text-gray-600">
+                      General: info@sut.edu.eg<br />
+                      Admissions: admissions@sut.edu.eg
                     </p>
                   </div>
                 </div>
@@ -166,16 +167,18 @@ export default function ContactPage() {
                     <Clock className="w-6 h-6 text-white" />
                   </div>
                   <div>
-                    <h3 className="font-semibold text-gray-900 mb-1">{t('contactPage.officeHoursTitle')}</h3>
-                    <p className="text-gray-600 whitespace-pre-line">
-                      {t('contactPage.officeHoursDetails')}
+                    <h3 className="font-semibold text-gray-900 mb-1">Office Hours</h3>
+                    <p className="text-gray-600">
+                      Monday - Friday: 8:00 AM - 6:00 PM<br />
+                      Saturday: 9:00 AM - 1:00 PM<br />
+                      Sunday: Closed
                     </p>
                   </div>
                 </div>
               </div>
               
               <div className="bg-gradient-to-br from-teal-50 to-purple-50 rounded-2xl p-8">
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">{t('contactPage.campusMapTitle')}</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4">Campus Map</h3>
                 <div className="aspect-video bg-gray-200 rounded-xl overflow-hidden">
                   <img 
                     src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=800&q=80"
@@ -184,7 +187,7 @@ export default function ContactPage() {
                   />
                 </div>
                 <a href="/campus-life" className="w-full mt-4 bg-teal-600 hover:bg-teal-700 text-white px-6 py-3 rounded-full font-semibold transition-all text-center inline-block">
-                  {t('contactPage.viewInteractiveMap')}
+                  View Interactive Map
                 </a>
               </div>
             </div>
