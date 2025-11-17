@@ -5,100 +5,85 @@ import TeamMemberCard from '@/react-app/components/TeamMemberCard';
 
 const leaders = [
   {
-    name: 'Dr. Sarah Chen',
-    title: 'President & Vice Chancellor',
-    bio: 'Dr. Chen brings over 25 years of academic leadership and innovation to PTU. Her vision has transformed the university into a leading polytechnic institution recognized globally for excellence in technology education.',
-    image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80',
-    email: 's.chen@ptu.edu',
+    name: 'Ms. Hanan ElRihany',
+    title: 'CEO of Elsewedy Edtech',
+    bio: 'Ms. ElRihany leads Elsewedy Edtech with a vision to transform education through innovative technology and strategic partnerships, driving the university towards global recognition.',
+    image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80', // Placeholder image
+    email: 'h.elrihany@sut.edu.eg',
     qualifications: [
-      'Ph.D. in Engineering Management, MIT',
-      'M.Sc. in Computer Science, Stanford University',
-      'B.Eng. in Electrical Engineering, UC Berkeley'
+      'MBA, Harvard Business School',
+      'B.Sc. in Business Administration'
     ],
     research: [
-      'Educational Technology Innovation',
-      'STEM Leadership Development',
-      'Industry-Academia Collaboration'
+      'Educational Technology',
+      'Strategic Management',
+      'Innovation in Edtech'
     ]
   },
   {
-    name: 'Prof. Michael Anderson',
-    title: 'Vice President for Academic Affairs',
-    bio: 'Professor Anderson oversees all academic programs and curriculum development at PTU. His expertise in engineering education has shaped our innovative approach to technology-focused learning.',
-    image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=800&q=80',
-    email: 'm.anderson@ptu.edu',
+    name: 'Prof. Ahmed Hassan',
+    title: 'President',
+    bio: 'Professor Hassan brings extensive academic and leadership experience, guiding the university\'s academic excellence and strategic growth as its President.',
+    image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=800&q=80', // Placeholder image
+    email: 'a.hassan@sut.edu.eg',
     qualifications: [
-      'Ph.D. in Mechanical Engineering, Cambridge University',
-      'M.Eng. in Robotics, ETH Zurich',
-      'B.Sc. in Engineering Physics, Imperial College'
+      'Ph.D. in Engineering, University of Cambridge',
+      'M.Sc. in Electrical Engineering, ETH Zurich',
+      'B.Sc. in Engineering'
     ],
     research: [
-      'Curriculum Innovation',
-      'Advanced Manufacturing',
-      'Engineering Pedagogy'
+      'Higher Education Leadership',
+      'Engineering Education',
+      'Sustainable Development'
     ]
   },
   {
-    name: 'Dr. Amina Patel',
-    title: 'Dean of Research & Innovation',
-    bio: 'Dr. Patel leads PTU\'s research initiatives and industry partnerships. Her work has brought millions in research funding and established PTU as a hub for technological innovation.',
-    image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=800&q=80',
-    email: 'a.patel@ptu.edu',
+    name: 'Ms. Shimae Khamis',
+    title: 'Secretary General',
+    bio: 'Ms. Khamis oversees the administrative and operational functions of the university, ensuring smooth and efficient processes across all departments.',
+    image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=800&q=80', // Placeholder image
+    email: 's.khamis@sut.edu.eg',
     qualifications: [
-      'Ph.D. in Artificial Intelligence, Oxford University',
-      'M.Sc. in Data Science, Carnegie Mellon',
-      'B.Tech. in Computer Engineering, IIT Delhi'
+      'M.A. in Public Administration',
+      'B.A. in Business Management'
+    ],
+    research: [
+      'Organizational Management',
+      'Higher Education Administration'
+    ]
+  },
+  {
+    name: 'Dr. Ahmed Radwan',
+    title: 'Dean of Arts and Design',
+    bio: 'Dr. Radwan leads the Faculty of Arts and Design, fostering creativity and innovation in design engineering, digital arts, and architectural studies.',
+    image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=800&q=80', // Placeholder image
+    email: 'a.radwan@sut.edu.eg',
+    qualifications: [
+      'Ph.D. in Design, Royal College of Art',
+      'M.Arch., Architectural Association School of Architecture',
+      'B.A. in Industrial Design'
+    ],
+    research: [
+      'Sustainable Design',
+      'Digital Fabrication',
+      'User Experience Design'
+    ]
+  },
+  {
+    name: 'Dr. Mohamed Sobh',
+    title: 'Dean of Engineering and Computer Science',
+    bio: 'Dr. Sobh is at the helm of the Engineering and Computer Science faculty, driving advancements in AI, software engineering, and various engineering disciplines.',
+    image: 'https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=800&q=80', // Placeholder image
+    email: 'm.sobh@sut.edu.eg',
+    qualifications: [
+      'Ph.D. in Computer Science, Stanford University',
+      'M.S. in Artificial Intelligence, Carnegie Mellon',
+      'B.Tech. in Computer Engineering'
     ],
     research: [
       'Artificial Intelligence',
-      'Machine Learning Applications',
-      'Technology Transfer'
-    ]
-  },
-  {
-    name: 'Prof. James Wilson',
-    title: 'Vice President for Student Affairs',
-    bio: 'Professor Wilson ensures that PTU students receive comprehensive support throughout their academic journey. His student-centered approach has significantly improved retention and success rates.',
-    image: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=800&q=80',
-    email: 'j.wilson@ptu.edu',
-    qualifications: [
-      'Ed.D. in Higher Education Leadership, Harvard',
-      'M.A. in Student Affairs, Columbia University',
-      'B.A. in Psychology, Yale University'
-    ],
-    research: [
-      'Student Success Strategies',
-      'Campus Culture Development',
-      'Mental Health in Higher Education'
-    ]
-  },
-  {
-    name: 'Dr. Elena Rodriguez',
-    title: 'Chief Financial Officer',
-    bio: 'Dr. Rodriguez manages PTU\'s financial operations and strategic planning. Her fiscal leadership has enabled significant infrastructure investments while maintaining financial sustainability.',
-    image: 'https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=800&q=80',
-    email: 'e.rodriguez@ptu.edu',
-    qualifications: [
-      'Ph.D. in Finance, Wharton School',
-      'MBA, INSEAD',
-      'B.Sc. in Economics, LSE'
-    ]
-  },
-  {
-    name: 'Prof. David Kim',
-    title: 'Director of International Programs',
-    bio: 'Professor Kim oversees PTU\'s global engagement and international student programs. His work has established partnerships with leading universities worldwide.',
-    image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80',
-    email: 'd.kim@ptu.edu',
-    qualifications: [
-      'Ph.D. in International Relations, Georgetown',
-      'M.A. in Global Studies, NYU',
-      'B.A. in Political Science, Seoul National University'
-    ],
-    research: [
-      'International Education',
-      'Cross-Cultural Learning',
-      'Global University Partnerships'
+      'Machine Learning',
+      'Cybersecurity'
     ]
   }
 ];
@@ -109,7 +94,7 @@ export default function LeadershipPage() {
       <Header />
       <PageHeader 
         title="Leadership Team"
-        subtitle="Meet the visionaries driving PTU's excellence and innovation"
+        subtitle="Meet the visionaries driving SUT's excellence and innovation"
         backgroundImage="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1600&q=80"
       />
       
@@ -118,7 +103,7 @@ export default function LeadershipPage() {
           <div className="text-center mb-16">
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
               Our leadership team brings together decades of experience in academia, research, and industry. 
-              They are committed to advancing PTU's mission of delivering world-class polytechnic education 
+              They are committed to advancing SUT's mission of delivering world-class polytechnic education 
               and fostering innovation that shapes the future.
             </p>
           </div>
