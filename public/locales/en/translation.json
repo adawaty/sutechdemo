@@ -1,0 +1,839 @@
+{
+  "universityName": "Elsewedy University of Technology",
+  "slogan": "Innovate. Educate. Lead.",
+  "pageHeader": {
+    "aboutSUT": {
+      "title": "About SUT",
+      "subtitle": "Egypt's pioneering polytechnic university: Innovate. Educate. Lead."
+    },
+    "admissions": {
+      "title": "Admissions",
+      "subtitle": "Join the next generation of technology leaders"
+    },
+    "academics": {
+      "title": "Academic Programs",
+      "subtitle": "Innovative B.Tech programs designed for the future"
+    },
+    "research": {
+      "title": "Research & Innovation",
+      "subtitle": "Advancing knowledge through cutting-edge research"
+    },
+    "partnerships": {
+      "title": "Partnerships",
+      "subtitle": "Collaborating with industry and academia to drive innovation and global impact"
+    },
+    "campusLife": {
+      "title": "Campus Life",
+      "subtitle": "A vibrant community where learning meets living"
+    },
+    "contactUs": {
+      "title": "Contact Us",
+      "subtitle": "Get in touch with our team"
+    },
+    "leadershipTeam": {
+      "title": "Leadership Team",
+      "subtitle": "Meet the visionaries driving SUT's excellence and innovation"
+    },
+    "academicTeam": {
+      "title": "Academic Team",
+      "subtitle": "World-class faculty advancing knowledge and innovation"
+    },
+    "registrarOffice": {
+      "title": "Registrar's Office",
+      "subtitle": "Your essential resource for academic records and policies"
+    },
+    "innovationCenter": {
+      "title": "Innovation Center",
+      "subtitle": "Fostering entrepreneurship and groundbreaking ideas"
+    },
+    "events": {
+      "title": "Events",
+      "subtitle": "Discover upcoming conferences, workshops, and campus activities"
+    }
+  },
+  "header": {
+    "about": "About",
+    "aboutSUT": "About SUT",
+    "leadership": "Leadership",
+    "academicTeam": "Academic Team",
+    "academics": "Academics",
+    "admissions": "Admissions",
+    "registrar": "Registrar",
+    "innovation": "Innovation",
+    "events": "Events",
+    "partners": "Partners",
+    "contact": "Contact"
+  },
+  "footer": {
+    "quickLinks": "Quick Links",
+    "aboutUs": "About Us",
+    "academicPrograms": "Academic Programs",
+    "research": "Research",
+    "innovationCenter": "Innovation Center",
+    "resources": "Resources",
+    "faculty": "Faculty",
+    "partnerships": "Partnerships",
+    "campusLife": "Campus Life",
+    "studentLife": "Student Life",
+    "sportsClubs": "Sports & Clubs",
+    "housing": "Housing",
+    "facilities": "Facilities",
+    "contactUs": "Contact Us",
+    "address": "Badr City, Cairo Governorate, Egypt",
+    "phone": "+20 15 5555 0515",
+    "email": "info@sut.edu.eg",
+    "copyright": "© 2025 Elsewedy University of Technology. All rights reserved."
+  },
+  "hero": {
+    "slide1": {
+      "highlight": "60% Practical Training",
+      "title": "Egypt's First Polytechnic University",
+      "subtitle": "AI-Driven, Hands-On Education for Global Careers"
+    },
+    "slide2": {
+      "highlight": "100+ Industry Partners",
+      "title": "Industry-Ready B.Tech Programs",
+      "subtitle": "Accredited by NAQAAE & Internationally Recognized"
+    },
+    "slide3": {
+      "highlight": "AI Integration Across All Programs",
+      "title": "Innovation at the Core",
+      "subtitle": "State-of-the-Art Labs & Research Centers"
+    },
+    "slide4": {
+      "highlight": "95% Employment Rate",
+      "title": "Global Career Pathways",
+      "subtitle": "International Faculty & Study Abroad Opportunities"
+    },
+    "applyNow": "Apply Now",
+    "requestInformation": "Request Information",
+    "visitCampus": "Visit Campus"
+  },
+  "quickAccess": {
+    "title": "Quick Access",
+    "subtitle": "Navigate quickly to key sections of our university",
+    "academics": {
+      "title": "Academics",
+      "description": "Explore our diverse B.Tech programs"
+    },
+    "admissions": {
+      "title": "Admissions",
+      "description": "Apply now and start your journey"
+    },
+    "studentLife": {
+      "title": "Student Life",
+      "description": "Discover a vibrant campus community"
+    },
+    "innovation": {
+      "title": "Innovation",
+      "description": "Explore our research and innovation center"
+    },
+    "events": {
+      "title": "Events",
+      "description": "Check out upcoming university events"
+    }
+  },
+  "academicProgramsOverview": {
+    "title": "Our Academic Programs",
+    "subtitle": "Explore our diverse range of over 19 specialized engineering and technology programs designed for the future, integrating AI-driven learning and extensive practical experience in advanced facilities like IoT labs.",
+    "aiComputerEngineering": {
+      "name": "AI & Computer Engineering",
+      "description": "Master AI, machine learning, and software engineering."
+    },
+    "artDesignTechnology": {
+      "name": "Art & Design Technology",
+      "description": "Blend creativity with design engineering and digital arts."
+    },
+    "electricalEngineering": {
+      "name": "Electrical Engineering",
+      "description": "Innovate in power systems, electronics, and control."
+    },
+    "environmentSustainability": {
+      "name": "Environment & Sustainability",
+      "description": "Develop solutions for a greener, sustainable future."
+    },
+    "mechanicalRobotics": {
+      "name": "Mechanical Engineering & Robotics",
+      "description": "Design mechanical systems, robotics, and automation solutions."
+    },
+    "dataScienceAnalytics": {
+      "name": "Data Science & Analytics",
+      "description": "Transform data into insights using statistics and ML."
+    },
+    "learnMore": "Learn More",
+    "viewAllPrograms": "View All Programs"
+  },
+  "admissionCriteriaSection": {
+    "title": "Admission Criteria",
+    "subtitle": "We seek motivated students ready to excel in a technology-driven environment.",
+    "criteria1": "High school diploma or equivalent",
+    "criteria2": "Minimum 75% in science and mathematics",
+    "criteria3": "Entrance assessment (technical aptitude test & interview)",
+    "criteria4": "Personal statement demonstrating passion for technology",
+    "criteria5": "Two letters of recommendation",
+    "learnMoreAdmissions": "Learn More About Admissions"
+  },
+  "innovationCenterSection": {
+    "highlight": "IIEC - Innovation, Incubation & Entrepreneurship Center",
+    "title": "Empowering the Next Generation of Entrepreneurs",
+    "subtitle": "Our Innovation Center provides comprehensive startup support, expert mentorship, and cutting-edge innovation programs to transform ideas into reality.",
+    "item1": "Startup Incubation Programs & Seed Funding",
+    "item2": "Expert Mentorship & Guidance from Industry Leaders",
+    "item3": "Technology Transfer Services & Innovation Workshops",
+    "successStories": "Success Stories",
+    "startupsLaunched": "Startups Launched",
+    "jobsCreated": "Jobs Created",
+    "fundingRaised": "Funding Raised",
+    "joinInnovationPrograms": "Join Innovation Programs"
+  },
+  "upcomingEventsSection": {
+    "title": "Upcoming Events",
+    "subtitle": "Discover conferences, workshops, and campus activities.",
+    "event1": {
+      "title": "Annual Tech Conference 2025",
+      "date": "October 15, 2025",
+      "time": "9:00 AM - 5:00 PM",
+      "location": "SUT Convention Center",
+      "description": "Join industry leaders for keynotes, workshops, and networking opportunities in the latest technology trends."
+    },
+    "event2": {
+      "title": "AI & Robotics Workshop",
+      "date": "November 5, 2025",
+      "time": "10:00 AM - 4:00 PM",
+      "location": "Innovation Lab 3",
+      "description": "Hands-on workshop exploring the fundamentals of AI and robotics."
+    },
+    "event3": {
+      "title": "Sustainable Design Seminar",
+      "date": "November 20, 2025",
+      "time": "2:00 PM - 5:00 PM",
+      "location": "Auditorium A",
+      "description": "A seminar on sustainable design principles and practices."
+    },
+    "viewAllEvents": "View All Events"
+  },
+  "strategicPartnershipsSection": {
+    "title": "Strategic Partnerships",
+    "subtitle": "Discover our collaborative ecosystem of industry-leading partners driving innovation and growth together.",
+    "industryPartnersIntro": "We collaborate with leading companies like Capgemini Egypt, ExxonMobil Egypt, Afreximbank, and IARS to provide students with practical training, cutting-edge research, and real-world experience aligned with modern industry demands.",
+    "activePartners": "Active Partners",
+    "countries": "Countries",
+    "collaborations": "Collaborations",
+    "jointProjectsValue": "Joint Projects Value",
+    "partnerWithUs": "Partner With Us"
+  },
+  "testimonialsSection": {
+    "title": "Student & Alumni Testimonials",
+    "subtitle": "Hear directly from our students and alumni about their transformative experiences at SUT.",
+    "testimonial1": {
+      "quote": "SUT's hands-on approach and AI integration prepared me perfectly for my career. I felt ready to contribute from day one!",
+      "author": "Ahmed Zaki",
+      "title": "Software Engineer, TechCorp Global"
+    },
+    "testimonial2": {
+      "quote": "The faculty at SUT are truly exceptional. Their industry experience and dedication to student success are unmatched.",
+      "author": "Laila Hassan",
+      "title": "Data Scientist, InnovateAI"
+    },
+    "testimonial3": {
+      "quote": "The Innovation Center helped me launch my startup. The mentorship and resources were invaluable.",
+      "author": "Omar Sharif",
+      "title": "Founder, GreenTech Solutions"
+    },
+    "testimonial4": {
+      "quote": "Campus life at SUT is vibrant and inclusive. I made lifelong friends and developed leadership skills through various clubs.",
+      "author": "Nour El-Sherif",
+      "title": "Environmental Engineer"
+    }
+  },
+  "achievementsSection": {
+    "title": "University Achievements & Recognition",
+    "subtitle": "Celebrating our milestones in education, innovation, and student success.",
+    "activeStudents": "Active Students",
+    "academicPrograms": "Academic Programs",
+    "globalUniversityRanking": "Global University Ranking",
+    "employmentRate": "Employment Rate"
+  },
+  "homepageCampusLife": {
+    "title": "Campus Life & Student Experience",
+    "subtitle": "Discover vibrant campus life with modern facilities, diverse activities, and endless opportunities for growth and connection.",
+    "studentActivities": "Student Activities",
+    "activity1": "150+ Student Organizations",
+    "activity2": "Cultural Events & Festivals",
+    "activity3": "Leadership Programs",
+    "activity4": "Community Service Projects",
+    "activity5": "International Exchange",
+    "campusFacilities": "Campus Facilities",
+    "facility1": "Modern Library & Study Spaces",
+    "facility2": "State-of-the-Art Laboratories",
+    "facility3": "Fitness Center & Sports Complex",
+    "facility4": "Student Housing & Dining",
+    "facility5": "Innovation & Technology Centers",
+    "takeVirtualTour": "Take a Virtual Tour"
+  },
+  "newsAnnouncementsSection": {
+    "title": "Latest News & Announcements",
+    "subtitle": "Stay up-to-date with the latest news, breakthroughs, and events at SUT.",
+    "news1": {
+      "date": "March 15, 2025",
+      "title": "SUT Launches New AI-Driven Programs",
+      "description": "Elsewedy University of Technology unveils cutting-edge educational programs in Artificial Intelligence and Data Science."
+    },
+    "news2": {
+      "date": "March 12, 2025",
+      "title": "Strategic Partnership with Global Tech Leader",
+      "description": "SUT announces a new collaboration with TechCorp Global for student internships and joint research projects."
+    },
+    "news3": {
+      "date": "March 10, 2025",
+      "title": "Research Grant Awarded for Sustainable Energy",
+      "description": "Our Sustainable Energy Laboratory receives a significant grant to develop innovative renewable energy solutions."
+    },
+    "readMore": "Read More",
+    "viewAllNews": "View All News"
+  },
+  "homepageContactSection": {
+    "title": "Get In Touch",
+    "subtitle": "We're here to help you with any questions about SUT.",
+    "contactInformation": "Contact Information",
+    "address": "Badr City, Cairo Governorate, Egypt",
+    "phone": "+20 15 5555 0515",
+    "email": "info@sut.edu.eg",
+    "stayConnected": "Stay Connected",
+    "followUs": "Follow us on social media for the latest updates.",
+    "newsletterSignup": "Newsletter Signup",
+    "newsletterPrompt": "Get the latest news and updates delivered to your inbox.",
+    "emailPlaceholder": "Enter your email address",
+    "subscribe": "Subscribe",
+    "readyToConnect": "Ready to Connect?",
+    "contactUsBtn": "Contact Us",
+    "visitCampusBtn": "Visit Campus",
+    "applyNowBtn": "Apply Now",
+    "scheduleTour": "Schedule Tour"
+  },
+  "universityPreloader": {
+    "title": "Elsewedy University of Technology",
+    "subtitle": "Innovate. Educate. Lead."
+  },
+  "contentLoader": {
+    "loading": "Loading content..."
+  },
+  "aboutPage": {
+    "firstPolytechnicHighlight": "Egypt's First Polytechnic University",
+    "whoWeAreTitle": "Who We Are: Bridging Education and Industry",
+    "whoWeArePara1": "Elsewedy University of Technology (SUT) is Egypt’s pioneering polytechnic university, offering a global-standard education that uniquely blends rigorous theory with unmatched practical experience. Established to transform higher education, SUT introduced the \"B.Tech\" degree, preparing graduates for successful global careers through business-relevant, hands-on, and AI-driven learning.",
+    "whoWeArePara2": "Accredited by NAQAAE and recognized internationally, our 4-year B.Tech programs integrate 60% practical training, cutting-edge AI tools, and real-world industry projects. Our growth is marked by strategic tie-ups with globally reputed institutions like Amity University, Dubai, ensuring our curriculum is aligned with international standards and industry demands.",
+    "meetLeadership": "Meet Our Leadership",
+    "visionMissionTitle": "Our Vision & Mission",
+    "ourVisionTitle": "Our Vision",
+    "ourVisionText": "To empower graduates with practical AI-driven skills, innovation mindsets, and business acumen, ensuring seamless entry into both regional and international workforce and leading Egypt's technological future.",
+    "ourMissionTitle": "Our Mission",
+    "ourMissionText": "To transform Egypt's higher education landscape by delivering polytechnic programs that combine rigorous academics with extensive practical experience, AI integration, and strong industry connections—producing graduates who are immediately ready to contribute to Egypt's and the world's technological advancement.",
+    "coreValuesTitle": "Our Core Values",
+    "aiDrivenLearningTitle": "AI-Driven Learning",
+    "aiDrivenLearningText": "Market-leading adoption of AI tools across all programs, preparing students for the technology-driven future of work and enhancing productivity.",
+    "handsOnExperienceTitle": "Hands-On Experience",
+    "handsOnExperienceText": "60% practical training through industry projects, internships, and state-of-the-art labs with real-world applications, ensuring immediate job readiness.",
+    "industryAlignmentTitle": "Industry Alignment",
+    "industryAlignmentText": "100+ partnerships with leading companies ensuring our curriculum meets current and future industry demands, providing unparalleled career opportunities.",
+    "accreditedExcellenceTitle": "Accredited Excellence",
+    "accreditedExcellenceText": "Fully accredited by NAQAAE with international recognition, ensuring our degrees are valued worldwide and provide a strong foundation for global careers.",
+    "globalPerspectiveTitle": "Global Perspective",
+    "globalPerspectiveText": "International faculty, study abroad programs, and global partnerships preparing students for worldwide careers and fostering a diverse learning environment.",
+    "innovationHubTitle": "Innovation Hub",
+    "innovationHubText": "Dedicated innovation centers where students transform ideas into market-ready solutions and startups, supported by mentorship and resources.",
+    "sutByNumbersTitle": "SUT By Numbers",
+    "studentsEnrolled": "Students Enrolled",
+    "industryPartners": "Industry Partners",
+    "practicalTraining": "Practical Training",
+    "employmentRate": "Employment Rate",
+    "whyChooseSUTProgramsTitle": "Why Choose SUT Programs?",
+    "whyChooseSUTProgramsText": "Compared to other private universities in Egypt, SUT uniquely positions itself as Egypt's first polytechnic university. We emphasize a hands-on, industry-driven education model combining practical training with theoretical studies, underpinned by partnerships with major industrial players. Graduates are equipped to enter the job market immediately, benefiting from extensive part-time or freelance work opportunities during their studies. With more than 19 specialized programs, advanced facilities like IoT labs, and an educational model aligned with global standards, SUT provides a distinctive edge in employability and technical skill development, surpassing many traditional private universities in Egypt.",
+    "viewPrograms": "View Programs"
+  },
+  "leadershipPage": {
+    "introText": "Our leadership team brings together decades of experience in academia, research, and industry. They are committed to advancing SUT's mission of delivering world-class polytechnic education and fostering innovation that shapes the future."
+  },
+  "academicTeamPage": {
+    "introText": "Our distinguished faculty members are leaders in their fields, combining deep academic expertise with practical industry experience. They are dedicated to nurturing the next generation of engineers and technologists through innovative teaching and groundbreaking research.",
+    "joinFacultyTitle": "Join Our Faculty",
+    "joinFacultySubtitle": "We're always looking for exceptional educators and researchers to join our team",
+    "viewOpenPositions": "View Open Positions"
+  },
+  "academicsPage": {
+    "introText": "SUT offers comprehensive 4-year Bachelor of Technology (B.Tech) degrees and is expanding into graduate and continuing education programs. All programs combine theoretical knowledge with 60% hands-on experience, industry partnerships, and cutting-edge research opportunities, integrating artificial intelligence concepts and practical laboratory work.",
+    "aiComputerEngineering": {
+      "name": "Artificial Intelligence & Computer Engineering",
+      "degree": "B.Tech in AI & CE",
+      "duration": "4 Years",
+      "description": "Master the foundations of AI, deep learning, natural language processing, and computer vision. Build intelligent systems that solve real-world problems.",
+      "curriculum": ["Neural Networks", "Deep Learning", "NLP", "Computer Vision", "Reinforcement Learning", "Software Engineering"],
+      "careers": ["AI Engineer", "Machine Learning Scientist", "Data Scientist", "Software Developer"]
+    },
+    "artDesignTechnology": {
+      "name": "Art and Design Technology",
+      "degree": "B.Tech in ADT",
+      "duration": "4 Years",
+      "description": "Blend creativity with design engineering, digital arts, and architecture. Focus on product design, animation, media, and visual design.",
+      "curriculum": ["Design Engineering", "Digital Arts", "Architecture", "Product Design", "Animation & Media"],
+      "careers": ["Design Engineer", "Digital Artist", "Architectural Designer", "Product Designer"]
+    },
+    "electricalElectronicEngineeringTechnology": {
+      "name": "Electrical & Electronic Engineering Technology",
+      "degree": "B.Tech in EEET",
+      "duration": "4 Years",
+      "description": "Study power systems, electronics, control systems, and embedded systems. Design solutions for energy and electronics challenges with Power and Electronic Tracks.",
+      "curriculum": ["Circuit Theory", "Power Systems", "Electronics", "Control Systems", "Embedded Systems", "VLSI Design"],
+      "careers": ["Electrical Engineer", "Power Systems Engineer", "Electronics Designer"]
+    },
+    "environmentalEngineeringTechnology": {
+      "name": "Environmental Engineering Technology",
+      "degree": "B.Tech in EET",
+      "duration": "4 Years",
+      "description": "Focus on sustainable solutions, water treatment, air quality, and environmental impact assessment. Build a greener future, including industrial safety.",
+      "curriculum": ["Water Treatment", "Air Quality", "Waste Management", "Environmental Impact", "Sustainability", "Industrial Safety"],
+      "careers": ["Environmental Engineer", "Sustainability Consultant", "Water Resources Engineer", "Safety Officer"]
+    },
+    "informationTechnology": {
+      "name": "Information Technology",
+      "degree": "B.Tech in IT",
+      "duration": "4 Years",
+      "description": "Comprehensive program covering software development, algorithms, data structures, and system design. Prepare for diverse tech industry roles.",
+      "curriculum": ["Data Structures", "Algorithms", "Software Engineering", "Web Development", "Cloud Computing", "Database Management"],
+      "careers": ["Software Engineer", "Full Stack Developer", "Systems Architect", "IT Consultant"]
+    },
+    "networkCyberSecurityTechnology": {
+      "name": "Network and Cyber Security Technology",
+      "degree": "B.Tech in NCST",
+      "duration": "4 Years",
+      "description": "Protect digital infrastructure through cutting-edge security research and solutions. Focus on network security, cryptography, and threat intelligence.",
+      "curriculum": ["Network Security", "Cryptography", "Ethical Hacking", "Digital Forensics", "Cyber Law"],
+      "careers": ["Cybersecurity Analyst", "Network Engineer", "Security Consultant"]
+    },
+    "industrialSafetyEnvironmentalEngineering": {
+      "name": "Industrial Safety & Environmental Engineering",
+      "degree": "B.Tech in ISEE",
+      "duration": "4 Years",
+      "description": "Specialized program focusing on safety protocols, risk management, and environmental protection in industrial settings.",
+      "curriculum": ["Occupational Safety", "Risk Assessment", "Environmental Regulations", "Hazard Management", "Ergonomics"],
+      "careers": ["Industrial Safety Engineer", "Environmental Health Specialist", "Compliance Officer"]
+    },
+    "chemicalEngineeringTechnology": {
+      "name": "Chemical Engineering Technology",
+      "degree": "B.Tech in CET",
+      "duration": "4 Years",
+      "description": "Apply principles of chemistry, biology, physics, and math to solve problems involving the production or use of chemicals, fuel, drugs, food, and more.",
+      "curriculum": ["Process Design", "Thermodynamics", "Reaction Engineering", "Separation Processes", "Materials Science"],
+      "careers": ["Chemical Engineer", "Process Engineer", "Materials Scientist"]
+    },
+    "weldingFabricationTechnology": {
+      "name": "Welding & Fabrication Technology",
+      "degree": "B.Tech in WFT",
+      "duration": "4 Years",
+      "description": "Hands-on training in advanced welding techniques, metal fabrication, and quality control for various industries.",
+      "curriculum": ["Welding Processes", "Metal Fabrication", "Material Science", "Quality Control", "CAD/CAM"],
+      "careers": ["Welding Engineer", "Fabrication Specialist", "Quality Inspector"]
+    },
+    "applyNow": "Apply Now",
+    "whyChooseSUTProgramsTitle": "Why Choose SUT Programs?",
+    "industryCollaboration": "Industry Collaboration",
+    "researchLabs": "Research Labs",
+    "placementRate": "Placement Rate"
+  },
+  "admissionsPage": {
+    "admissionProcessTitle": "Admission Process",
+    "admissionProcessSubtitle": "Our comprehensive admission process ensures we select motivated students who are ready to excel in our rigorous technology programs. Prospective students can apply through an online portal.",
+    "step1Title": "Submit Application",
+    "step1Description": "Complete our online application form with your academic records and personal statement",
+    "step2Title": "Upload Documents",
+    "step2Description": "Provide transcripts, test scores, recommendation letters, and required certificates",
+    "step3Title": "Application Review",
+    "step3Description": "Our admissions team carefully evaluates your application and qualifications",
+    "step4Title": "Entrance Assessment",
+    "step4Description": "Complete our technical aptitude test and interview process",
+    "step5Title": "Admission Decision",
+    "step5Description": "Receive your admission decision and enrollment information",
+    "step6Title": "Enrollment & Payment",
+    "step6Description": "Confirm your enrollment and complete registration formalities",
+    "importantDatesTitle": "Important Dates",
+    "applicationOpens": "Application Opens",
+    "applicationDeadline": "Application Deadline",
+    "entranceTest": "Entrance Test",
+    "resultsAnnounced": "Results Announced",
+    "enrollmentDeadline": "Enrollment Deadline",
+    "orientationWeek": "Orientation Week",
+    "classesBegin": "Classes Begin",
+    "admissionRequirementsTitle": "Admission Requirements",
+    "academicExcellenceTitle": "Academic Excellence",
+    "academicExcellenceDescription": "Strong academic record with minimum 75% in science and mathematics",
+    "englishProficiencyTitle": "English Proficiency",
+    "englishProficiencyDescription": "TOEFL (80+) or IELTS (6.5+) for international students",
+    "entranceExaminationTitle": "Entrance Examination",
+    "entranceExaminationDescription": "Pass PTU's technical aptitude assessment",
+    "personalStatementTitle": "Personal Statement",
+    "personalStatementDescription": "Compelling essay demonstrating passion for technology",
+    "recommendationsTitle": "Recommendations",
+    "recommendationsDescription": "Two letters from teachers or mentors",
+    "tuitionFeesTitle": "Tuition Fees",
+    "perAcademicYear": "per academic year",
+    "scholarshipsTitle": "Scholarships",
+    "meritBasedAwards": "merit-based awards, including a broad range of options for those in financial difficulty.",
+    "programDurationTitle": "Program Duration",
+    "btechDegree": "B.Tech degree",
+    "forCurrentStudentsTitle": "For Current Students",
+    "forCurrentStudentsSubtitle": "Current students have access to a dedicated portal for course information, academic records, transcripts, schedules, and registrar policies.",
+    "studentPortal": "Student Portal",
+    "registrarServices": "Registrar Services",
+    "haveQuestionsTitle": "Have Questions?",
+    "haveQuestionsSubtitle": "Our admissions team is here to help you through every step of the application process",
+    "contactAdmissions": "Contact Admissions",
+    "scheduleCampusVisit": "Schedule Campus Visit"
+  },
+  "campusLifePage": {
+    "experienceSUTLifeTitle": "Experience SUT Life",
+    "experienceSUTLifeSubtitle": "Beyond academics, SUT offers a rich campus experience with diverse activities, state-of-the-art facilities, and a supportive community that fosters personal growth. The campus houses modern academic buildings, labs, innovation and entrepreneurship centers, sports fields, and recreational spaces designed for collaborative learning and personal growth.",
+    "modernLibrary": {
+      "name": "Modern Library",
+      "description": "100,000+ books, digital resources, and 24/7 study spaces"
+    },
+    "sportsComplex": {
+      "name": "Sports Complex",
+      "description": "Olympic-size pool, basketball courts, gym, and athletic facilities"
+    },
+    "studentCenter": {
+      "name": "Student Center",
+      "description": "Cafeterias, lounges, and collaborative spaces for student activities"
+    },
+    "healthWellness": {
+      "name": "Health & Wellness",
+      "description": "Medical center, counseling services, and fitness programs"
+    },
+    "dormitories": {
+      "name": "Dormitories",
+      "description": "Modern on-campus housing with study rooms and common areas"
+    },
+    "auditorium": {
+      "name": "Auditorium",
+      "description": "1,000-seat venue for concerts, lectures, and cultural events"
+    },
+    "studentClubsOrganizationsTitle": "Student Clubs & Organizations",
+    "studentClubsOrganizationsSubtitle": "Join one of our 50+ student clubs and organizations to pursue your passions, develop leadership skills, and build lasting friendships. Sports and extracurriculars are integral, with clubs, organizations, and events fostering a vibrant university community.",
+    "roboticsClub": { "name": "Robotics Club", "category": "Technical", "members": "120+ members" },
+    "aiMlSociety": { "name": "AI & ML Society", "category": "Technical", "members": "150+ members" },
+    "codingClub": { "name": "Coding Club", "category": "Technical", "members": "200+ members" },
+    "dramaSociety": { "name": "Drama Society", "category": "Cultural", "members": "80+ members" },
+    "musicBand": { "name": "Music Band", "category": "Cultural", "members": "60+ members" },
+    "photographyClub": { "name": "Photography Club", "category": "Arts", "members": "90+ members" },
+    "danceTeam": { "name": "Dance Team", "category": "Cultural", "members": "70+ members" },
+    "entrepreneurshipCell": { "name": "Entrepreneurship Cell", "category": "Professional", "members": "100+ members" },
+    "environmentalClub": { "name": "Environmental Club", "category": "Social", "members": "85+ members" },
+    "literarySociety": { "name": "Literary Society", "category": "Cultural", "members": "65+ members" },
+    "sportsCommittee": { "name": "Sports Committee", "category": "Sports", "members": "180+ members" },
+    "debateClub": { "name": "Debate Club", "category": "Academic", "members": "75+ members" },
+    "culturalEventsActivitiesTitle": "Cultural Events & Activities",
+    "culturalEventsActivitiesSubtitle": "SUT's calendar is filled with exciting cultural events, technical festivals, sports competitions, and guest lectures throughout the year.",
+    "techFest": { "name": "TechFest", "description": "Annual technical symposium with competitions and workshops" },
+    "culturalFest": { "name": "Cultural Fest", "description": "Showcase of music, dance, drama, and arts" },
+    "sportsWeek": { "name": "Sports Week", "description": "Inter-department tournaments and athletic competitions" },
+    "industryTalks": { "name": "Industry Talks", "description": "Guest lectures from industry leaders and innovators" },
+    "bePartOfCommunityTitle": "Be Part of Our Community",
+    "bePartOfCommunitySubtitle": "Join a diverse and inclusive community of students, faculty, and staff committed to excellence, innovation, and personal growth."
+  },
+  "contactPage": {
+    "sendMessageTitle": "Send Us a Message",
+    "sendMessageSubtitle": "Have questions about admissions, programs, or campus life? Fill out the form and our team will respond within 24 hours.",
+    "fullName": "Full Name *",
+    "emailAddress": "Email Address *",
+    "phoneNumber": "Phone Number",
+    "subject": "Subject *",
+    "selectSubject": "Select a subject",
+    "admissionsInquiry": "Admissions Inquiry",
+    "academicPrograms": "Academic Programs",
+    "researchOpportunities": "Research Opportunities",
+    "partnerships": "Partnerships",
+    "campusVisit": "Campus Visit",
+    "other": "Other",
+    "message": "Message *",
+    "sendMessage": "Send Message",
+    "contactInformationTitle": "Contact Information",
+    "addressTitle": "Address",
+    "addressDetails": "Elsewedy University of Technology\nBadr City, Cairo Governorate, Egypt",
+    "phoneTitle": "Phone",
+    "phoneDetails": "Main: +20 15 5555 0515",
+    "emailTitle": "Email",
+    "emailDetails": "General: info@sut.edu.eg\nAdmissions: admissions@sut.edu.eg",
+    "officeHoursTitle": "Office Hours",
+    "officeHoursDetails": "Monday - Friday: 8:00 AM - 6:00 PM\nSaturday: 9:00 AM - 1:00 PM\nSunday: Closed",
+    "campusMapTitle": "Campus Map",
+    "viewInteractiveMap": "View Interactive Map"
+  },
+  "eventsPage": {
+    "upcomingEventsTitle": "Upcoming Events",
+    "upcomingEventsSubtitle": "Stay informed about the latest happenings at SUT, including academic conferences, student workshops, cultural festivals, and guest lectures.",
+    "learnMore": "Learn More",
+    "viewAllEvents": "View All Events"
+  },
+  "innovationPage": {
+    "empoweringInnovatorsTitle": "Empowering Future Innovators",
+    "empoweringInnovatorsSubtitle": "Our Innovation Center is a dynamic hub for students and faculty to transform ideas into impactful startups and solutions. We provide resources, mentorship, and a collaborative environment to nurture entrepreneurial talent.",
+    "startupIncubation": "Startup Incubation",
+    "startupIncubationDescription": "Comprehensive support for launching new ventures",
+    "mentorshipGuidance": "Mentorship & Guidance",
+    "mentorshipGuidanceDescription": "Expert advice from industry leaders and entrepreneurs",
+    "collaborativeLabs": "Collaborative Labs",
+    "collaborativeLabsDescription": "State-of-the-art facilities for prototyping and development",
+    "fundingOpportunities": "Funding Opportunities",
+    "fundingOpportunitiesDescription": "Access to seed funding and investor networks",
+    "joinInnovationPrograms": "Join Our Innovation Programs"
+  },
+  "partnersPage": {
+    "industryPartnersTitle": "Industry Partners",
+    "industryPartnersSubtitle": "We collaborate with leading companies like Capgemini Egypt, ExxonMobil Egypt, Afreximbank, and IARS to provide students with practical training, cutting-edge research, and real-world experience aligned with modern industry demands.",
+    "academicPartnersTitle": "Academic Partners",
+    "academicPartnersSubtitle": "Our global network of university partnerships, notably with Amity University, Dubai, enables student exchange, joint research, and collaborative degree programs, ensuring internationally aligned curriculum and expanded educational opportunities.",
+    "becomePartnerTitle": "Become a Partner",
+    "becomePartnerSubtitle": "Interested in partnering with SUT? We welcome collaboration opportunities with industry leaders and academic institutions worldwide to drive innovation and growth.",
+    "industryPartnerships": "Industry Partnerships",
+    "academicCollaborations": "Academic Collaborations"
+  },
+  "registrarPage": {
+    "welcomeRegistrarTitle": "Welcome to the Registrar's Office",
+    "welcomeRegistrarSubtitle": "The Registrar's Office is committed to providing efficient and accurate services to students, faculty, and alumni. We manage academic records, course registration, degree verification, and ensure compliance with university policies.",
+    "registrationTitle": "Registration",
+    "registrationDescription": "Find information on course registration dates, steps, and deadlines for all academic terms.",
+    "viewRegistrationGuide": "View Registration Guide",
+    "recordsTranscriptsTitle": "Records & Transcripts",
+    "recordsTranscriptsDescription": "Request official transcripts, verify degrees, and access your academic records securely.",
+    "requestTranscripts": "Request Transcripts",
+    "academicCalendarTitle": "Academic Calendar",
+    "academicCalendarDescription": "Stay informed about important academic dates, holidays, and examination periods.",
+    "viewCalendar": "View Calendar",
+    "formsDocumentsTitle": "Forms & Documents",
+    "formsDocumentsDescription": "Access frequently used forms for academic petitions, withdrawals, and other requests.",
+    "downloadForms": "Download Forms",
+    "newsAnnouncementsTitle": "News & Announcements",
+    "newsAnnouncementsDescription": "Latest updates and important announcements from the Registrar's Office.",
+    "viewAllNews": "View All News",
+    "contactInformationTitle": "Contact Information",
+    "contactInformationDescription": "Reach out to our team for personalized assistance and inquiries.",
+    "contactUs": "Contact Us",
+    "furtherAssistanceTitle": "Need Further Assistance?",
+    "furtherAssistanceSubtitle": "Our dedicated team is here to support you. Don't hesitate to reach out with any questions or concerns.",
+    "contactRegistrar": "Contact Registrar",
+    "studentPortal": "Student Portal"
+  },
+  "researchPage": {
+    "researchExcellenceTitle": "Research Excellence",
+    "researchExcellenceSubtitle": "PTU's research programs drive innovation and technological advancement, addressing global challenges and creating solutions for tomorrow's world. We encourage publication and further academic growth through grants, research programs, and workshops.",
+    "bestInnovationAward": {
+      "title": "Best Innovation Award",
+      "description": "National Technology Excellence Awards 2024",
+      "year": "2024"
+    },
+    "patentsFiled": {
+      "title": "15 Patents Filed",
+      "description": "Breakthrough technologies patented this year",
+      "year": "2024"
+    },
+    "topResearchUniversity": {
+      "title": "Top 10 Research University",
+      "description": "Ranked in engineering research output",
+      "year": "2024"
+    },
+    "startupsIncubated": {
+      "title": "5 Startups Incubated",
+      "description": "Student-led tech ventures launched",
+      "year": "2024"
+    },
+    "researchCentersTitle": "Research Centers",
+    "aiResearchCenter": {
+      "name": "Center for Artificial Intelligence Research",
+      "description": "Advanced research in machine learning, deep learning, and AI applications across industries",
+      "focus": ["Neural Networks", "Computer Vision", "NLP", "Reinforcement Learning"],
+      "funding": "$2.5M",
+      "publications": "150+ papers"
+    },
+    "sustainableEnergyLab": {
+      "name": "Sustainable Energy Laboratory",
+      "description": "Pioneering renewable energy technologies and smart grid solutions for sustainable future",
+      "focus": ["Solar Energy", "Wind Power", "Energy Storage", "Smart Grids"],
+      "funding": "$3.2M",
+      "publications": "120+ papers"
+    },
+    "roboticsAutomationInstitute": {
+      "name": "Robotics & Automation Institute",
+      "description": "Developing next-generation robots and automation systems for manufacturing and services",
+      "focus": ["Autonomous Robots", "Industrial Automation", "Human-Robot Interaction", "Drones"],
+      "funding": "$2.8M",
+      "publications": "100+ papers"
+    },
+    "advancedMaterialsResearchCenter": {
+      "name": "Advanced Materials Research Center",
+      "description": "Innovative materials science research for aerospace, electronics, and biomedical applications",
+      "focus": ["Nanomaterials", "Composites", "Biomaterials", "Smart Materials"],
+      "funding": "$2.0M",
+      "publications": "90+ papers"
+    },
+    "cybersecurityResearchLab": {
+      "name": "Cybersecurity Research Lab",
+      "description": "Protecting digital infrastructure through cutting-edge security research and solutions",
+      "focus": ["Network Security", "Cryptography", "Blockchain", "Threat Detection"],
+      "funding": "$1.8M",
+      "publications": "80+ papers"
+    },
+    "biomedicalEngineeringResearchGroup": {
+      "name": "Biomedical Engineering Research Group",
+      "description": "Medical device innovation and healthcare technology development",
+      "focus": ["Medical Devices", "Tissue Engineering", "Bioimaging", "Healthcare AI"],
+      "funding": "$2.2M",
+      "publications": "95+ papers"
+    },
+    "industrialSafetyEnvironmentalResearch": {
+      "name": "Industrial Safety & Environmental Research",
+      "description": "Research on safety protocols, risk management, and environmental protection in industrial settings.",
+      "focus": ["Occupational Safety", "Risk Assessment", "Environmental Regulations", "Hazard Management"],
+      "funding": "$1.5M",
+      "publications": "70+ papers"
+    },
+    "chemicalEngineeringResearchUnit": {
+      "name": "Chemical Engineering Research Unit",
+      "description": "Advanced research in chemical processes, materials, and sustainable chemical technologies.",
+      "focus": ["Process Design", "Catalysis", "Green Chemistry", "Biochemical Engineering"],
+      "funding": "$1.9M",
+      "publications": "85+ papers"
+    },
+    "annualFunding": "Annual Funding",
+    "publications": "Publications",
+    "studentResearchOpportunitiesTitle": "Student Research Opportunities",
+    "studentResearchOpportunitiesSubtitle": "Undergraduate students can participate in cutting-edge research projects, working alongside faculty and graduate students on real-world challenges.",
+    "studentResearchers": "Student Researchers",
+    "activeProjects": "Active Projects",
+    "researchFunding": "Research Funding",
+    "exploreResearchOpportunities": "Explore Research Opportunities"
+  },
+  "degreeSection": {
+    "btechProgramsHighlight": "4-Year B.Tech Programs",
+    "industryReadyDegreesTitle": "Industry-Ready Bachelor's Degrees",
+    "industryReadyDegreesSubtitle": "Earn your B.Tech degree through a unique blend of 60% practical training, AI-powered learning, and real industry projects",
+    "accreditedBTechTitle": "Accredited B.Tech",
+    "accreditedBTechText": "NAQAAE accredited degrees recognized internationally for academic excellence",
+    "practical60Title": "60% Practical",
+    "practical60Text": "Hands-on training through labs, projects, and industry internships",
+    "aiIntegrationTitle": "AI Integration",
+    "aiIntegrationText": "Market-leading AI tools embedded across all programs and courses",
+    "careerReadyTitle": "Career Ready",
+    "careerReadyText": "95% employment rate with graduates joining top local and global companies",
+    "whatMakesSUTDifferentTitle": "What Makes SUT Different?",
+    "industryDesignedCurriculum": {
+      "strong": "Industry-Designed Curriculum:",
+      "text": "Developed with input from 100+ leading companies, ensuring business-relevant skills."
+    },
+    "aiFirstApproach": {
+      "strong": "AI-First Approach:",
+      "text": "Every student learns to leverage AI tools from day one, enhancing productivity and innovation."
+    },
+    "realProjects": {
+      "strong": "Real Projects:",
+      "text": "Work on actual industry challenges, not just case studies, gaining invaluable practical experience."
+    },
+    "internationalStandards": {
+      "strong": "International Standards:",
+      "text": "Faculty trained globally, curriculum benchmarked internationally for world-class education."
+    },
+    "guaranteedInternships": {
+      "strong": "Guaranteed Internships:",
+      "text": "Every student completes industry internships before graduation, ensuring job readiness."
+    },
+    "programStructureTitle": "Program Structure",
+    "year1Foundation": "Year 1: Foundation",
+    "coreEngineering": "Core Engineering",
+    "year2Specialization": "Year 2: Specialization",
+    "fieldFocusAI": "Field Focus + AI",
+    "year3Application": "Year 3: Application",
+    "projectsInternship": "Projects + Internship",
+    "year4Mastery": "Year 4: Mastery",
+    "capstoneCareer": "Capstone + Career",
+    "theoreticalLearning": "Theoretical Learning",
+    "practicalTraining": "Practical Training"
+  },
+  "aiEducation": {
+    "highlight": "AI-Powered Education",
+    "title": "Leading Egypt in AI-Driven Learning",
+    "subtitle": "SUT is at the forefront of AI integration in education, ensuring every graduate is proficient in using artificial intelligence to enhance their work and drive innovation",
+    "aiAcrossProgramsTitle": "AI Across All Programs",
+    "aiAcrossProgramsText": "Every student learns to leverage ChatGPT, Copilot, and other AI tools regardless of their specialization, making them more productive and innovative",
+    "dedicatedAILabsTitle": "Dedicated AI Labs",
+    "dedicatedAILabsText": "State-of-the-art AI research facilities equipped with latest hardware and software for machine learning, computer vision, and natural language processing",
+    "industryAIProjectsTitle": "Industry AI Projects",
+    "industryAIProjectsText": "Students work on real AI implementation projects with partner companies, gaining practical experience in applying AI to solve business challenges",
+    "whyAIMattersTitle": "Why AI Matters at SUT",
+    "futureProofSkillsTitle": "Future-Proof Skills",
+    "futureProofSkillsText": "AI is transforming every industry. Our graduates enter the workforce already proficient in tools that will define the next decade of technology",
+    "enhancedProductivityTitle": "Enhanced Productivity",
+    "enhancedProductivityText": "Students learn to work smarter, using AI assistants for coding, design, research, and problem-solving—skills that multiply their output",
+    "competitiveAdvantageTitle": "Competitive Advantage",
+    "competitiveAdvantageText": "SUT graduates stand out in the job market with demonstrated AI expertise, making them highly sought after by leading employers",
+    "aiToolsMasterTitle": "AI Tools Students Master",
+    "chatGPT": { "name": "ChatGPT", "description": "AI Assistant" },
+    "githubCopilot": { "name": "GitHub Copilot", "description": "Code Generation" },
+    "midjourney": { "name": "Midjourney", "description": "Design Tools" },
+    "tensorflow": { "name": "TensorFlow", "description": "ML Framework" },
+    "pytorch": { "name": "PyTorch", "description": "Deep Learning" },
+    "analyticsAI": { "name": "Analytics AI", "description": "Data Science" },
+    "exploreAIPrograms": "Explore AI Programs"
+  },
+  "excellence": {
+    "title": "Pillars of Excellence",
+    "subtitle": "Excellence is built on solid foundations. We pride ourselves on our core values and commitment to quality education, innovation, and technology, skills, and competencies.",
+    "centerOfExcellenceTitle": "Center of Excellence",
+    "centerOfExcellenceText": "Leading research centers focused on innovation and technological advancement in key engineering disciplines.",
+    "studentLifeTitle": "Student Life",
+    "studentLifeText": "A vibrant campus community with clubs, sports, cultural events, and leadership opportunities for holistic development.",
+    "ourPartnersTitle": "Our Partners",
+    "ourPartnersText": "Strong industry partnerships providing internships, research collaboration, and career opportunities for students."
+  },
+  "campus": {
+    "title": "Our Campus",
+    "para1": "Our state-of-the-art 150-acre campus serves as the perfect environment for academic excellence and personal growth. Equipped with modern laboratories, innovation centers, and collaborative spaces, we provide students with everything they need to excel.",
+    "para2": "From advanced research facilities to comfortable dormitories, our campus infrastructure supports a vibrant learning community where students can pursue their academic goals while enjoying a rich campus life filled with cultural, sports, and social activities.",
+    "exploreCampusLife": "Explore Campus Life"
+  },
+  "brochureForm": {
+    "title": "Get Our Brochure",
+    "subtitle": "Download our comprehensive brochure to learn more about our programs and facilities",
+    "fullNamePlaceholder": "Full Name",
+    "emailAddressPlaceholder": "Email Address",
+    "phoneNumberPlaceholder": "Phone Number",
+    "downloadBrochure": "Download Brochure",
+    "thankYouMessage": "Thank you! We will send you the brochure shortly."
+  },
+  "fieldsOfStudy": {
+    "title": "PTU Fields",
+    "subtitle": "Explore our diverse range of engineering and technology programs designed for the future",
+    "artDesignTechnology": {
+      "name": "Field of Art and Design Technology",
+      "programs": ["Design Engineering", "Digital Arts", "Architecture"]
+    },
+    "aiComputerEngineering": {
+      "name": "Field of Artificial Intelligence & Computer Engineering",
+      "programs": ["AI & Machine Learning", "Software Engineering", "Data Science"]
+    },
+    "electricalEngineeringTechnology": {
+      "name": "Field of Electrical Engineering Technology",
+      "programs": ["Power Systems", "Electronics", "Control Systems"]
+    },
+    "environmentSustainability": {
+      "name": "Field of Environment & Sustainability",
+      "programs": ["Environmental Engineering", "Sustainable Design", "Green Technology"]
+    },
+    "explorePrograms": "Explore Programs"
+  },
+  "statsSection": {
+    "title": "PTU at a Glance",
+    "subtitle": "Leading the way in polytechnic technology education",
+    "studentsEnrolled": "Students Enrolled",
+    "expertFaculty": "Expert Faculty",
+    "globalPartners": "Global Partners",
+    "placementRate": "Placement Rate"
+  }
+}
